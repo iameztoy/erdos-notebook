@@ -1,0 +1,62 @@
+<section class="hero" aria-labelledby="title">
+  <div class="intro">
+    <p class="eyebrow">Mathematical research</p>
+    <h1 id="title">The Erdős<br><em>Notebook<span>.</span></em></h1>
+    <p class="deck">An exploration of Paul Erdős’s problems through consecutive sums, finite constructions and formal proofs in Lean.</p>
+    <div class="buttons"><a class="action" href="#results">Explore results <span aria-hidden="true">↓</span></a><a class="textlink" href="$profile">MathMining profile $external</a></div>
+  </div>
+  <figure class="plate">
+    <div class="drawing">
+      <img id="knot" width="454" height="422" src="assets/knot-1.svg" alt="Trefoil torus knot drawn as a bundle of fine curves">
+      <span class="cross a"></span><span class="cross b"></span><span class="cross c"></span><span class="cross d"></span>
+    </div>
+    <figcaption>
+      <button type="button" class="round" data-change="-1" aria-label="Previous figure" hidden>←</button>
+      <span id="legend" aria-live="polite"><b>Fig. 01</b> Torus knot (2, 3)</span>
+      <button type="button" class="round" data-change="1" aria-label="Next figure" hidden>→</button>
+    </figcaption>
+  </figure>
+</section>
+<section id="results" class="section">
+  <div class="heading"><h2>Published results <sup>[$count]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day $external</a></div>
+  <div class="cards">$cards</div>
+  <p class="caption">VERIFIED is EPAD’s AI review verdict on each partial result. The linked notes explain what was checked.</p>
+</section>
+<section id="lab" class="section split">
+  <div>
+    <p class="eyebrow">Playground</p>
+    <h2>What counts as consecutive?</h2>
+    <p>Pick a set of integers. Two numbers are consecutive in the set if you selected nothing between them. A run can include more than two numbers.</p>
+    <p>Try switching rules on the starting set. The first four selected numbers add up to the fifth. Only one of the two rules catches that run.</p>
+  </div>
+  <div class="experiment">
+    <noscript>For {1, 2, 4, 8, 15}, the four-term sum 1 + 2 + 4 + 8 = 15 violates the rule in #867. Turn on JavaScript to try other sets.</noscript>
+    <div id="interactive" hidden>
+      <fieldset><legend>Forbidden run lengths</legend>
+        <label><input type="radio" name="mode" value="all" checked><span>#867 · Two or more</span></label>
+        <label><input type="radio" name="mode" value="short"><span>#839 · Two or three</span></label>
+      </fieldset>
+      <div id="numbers" role="group" aria-label="Select integers from 1 to 16"></div>
+      <div role="status" id="answer" aria-atomic="true"></div>
+      <div class="labtools"><button id="restart">Reset example</button><button id="clear">Clear set</button></div>
+    </div>
+  </div>
+</section>
+<section id="journal" class="section split">
+  <div><p class="eyebrow">Publication history</p><h2>Journal</h2><p>Entries follow the publication dates of the reviews. <a href="feed.xml">Subscribe via Atom</a>.</p></div>
+  <ol class="timeline">$timeline</ol>
+</section>
+<section id="about" class="section split">
+  <div><p class="eyebrow">About the project</p><h2>How to read these notes</h2></div>
+  <div class="prose">
+    <p>Iban Ameztoy directs this project and sets the research questions. OpenAI Codex (GPT-6) developed and wrote the arguments, code, internal checks and exposition.</p>
+    <p>Each entry separates the original question from the contribution. Lean checks the formal proof. A separate calculation or written argument checks the same conclusion by a different route. The external reviews on Erdős Problem a Day use AI. No human peer review or priority is claimed.</p>
+    <p>Use <a href="https://www.erdosproblems.com/">Erdős Problems</a> for the questions, <a href="https://erdosproblemaday.com/">Erdős Problem a Day</a> for the reviews and <a href="https://mathmining.xyz/">MathMining</a> for attribution. The <a href="$profile">contributor profile</a> tracks the published entries.</p>
+    <details><summary>Earlier public discussions</summary>
+      <p>These GitHub conversations are historical references. They are outside the verified result count.</p>
+      <ul><li><a href="https://github.com/dotcsv/ErdosProblems/issues/1#issuecomment-7873715424">#839 · Separate discussion of the additive constant</a></li>
+      <li><a href="https://github.com/dotcsv/ErdosProblems/issues/2">#1170 · Archived discussion on colourings</a></li>
+      <li><a href="https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7873772743">#1192 · Comment in the community discussion</a></li></ul>
+    </details>
+  </div>
+</section>

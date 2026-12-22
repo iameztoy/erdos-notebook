@@ -1,0 +1,127 @@
+"""Build the English notebook from curated public records. Works offline."""
+from datetime import date
+from html import escape
+from pathlib import Path
+from string import Template
+from xml.etree import ElementTree as ET
+import argparse
+import hashlib
+import json
+import re
+import figures
+
+SITE = "https://iameztoy.github.io/erdos-notebook/"
+REPO = "https://github.com/iameztoy/erdos-notebook"
+PROFILE = "https://mathmining.xyz/m/iban-ameztoy/"
+ARROW = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg>'
+BADGE = '<span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>'
+FIELDS = set("problem published review title category summary statement formula math scope method reading verification theorem later references journal".split())
+
+
+def template(name, **values):
+    return Template((Path("templates") / name).read_text(encoding="utf-8")).substitute(
+        site=SITE, repo=REPO, profile=PROFILE, external=ARROW, badge=BADGE, **values)
+
+
+def validate(rows):
+    if not rows or len({r["problem"] for r in rows}) != len(rows):
+        raise ValueError("Include one entry per problem.")
+    if len({r["review"] for r in rows}) != len(rows):
+        raise ValueError("Duplicate review.")
+    for row in rows:
+        number = row["problem"]
+        if set(row) != FIELDS or type(number) is not int or number < 1:
+            raise ValueError(f"Check record fields for {number}")
+        date.fromisoformat(row["published"])
+        if not re.fullmatch(r"https://erdosproblemaday[.]com/submission/[a-z0-9]{6}", row["review"]):
+            raise ValueError("Expected an individual EPAD review.")
+        for label, url in row["references"]:
+            if not label or not url.startswith("https://"):
+                raise ValueError("Invalid reference")
+        for el in ET.fromstring("<math>" + row["math"] + "</math>").iter():
+            tags = {"math", "mo", "mi", "mn", "mfrac", "mrow", "munder", "msup", "msub"}
+            if el.tag not in tags or el.attrib not in ({}, {"mathvariant": "normal"}):
+                raise ValueError("Unexpected MathML element.")
+
+
+def page(path, title, description, body):
+    return template("layout.html", home="index.html" if path else "", canonical=SITE+path,
+                    title=escape(title), description=escape(description), body=body)
+
+
+def generate():
+    rows = sorted(json.loads(Path("records.json").read_text(encoding="utf-8")),
+                  key=lambda r: r["published"], reverse=True)
+    validate(rows)
+    files = figures.generate()
+    cards, journal, table, entries = [], [], [], []
+    for row in rows:
+        r = {k: escape(str(v)) for k, v in row.items()}
+        n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
+        day = date.fromisoformat(published).strftime("%d %b %Y").lstrip("0")
+        path = f"{n}.html"
+        equation = f'<div class="equation"><math display="block" aria-label="{r["formula"]}">{row["math"]}</math></div>'
+        references = [("Erdős Problems · Original question", "https://www.erdosproblems.com/"+n),
+                      ("EPAD · Problem and community contributions", "https://erdosproblemaday.com/problem/"+n),
+                      ("EPAD · Individual review", review), *row["references"]]
+        links = "".join(f'<li><a href="{escape(url)}">{escape(label)} {ARROW}</a></li>' for label, url in references)
+        checker = ""
+        if n == "839":
+            checker = f"""<p>Run the <a href="{REPO}/blob/main/checks/certificate839.py">public certificate checker</a> to test 68,340 transitions on 18,720 states. The analytic transfer requires the written argument linked below.</p>"""
+        body = template("note.html", **r, date=day, equation=equation, links=links, checker=checker)
+        files[Path("docs") / path] = page(path, f"Erdős #{n} · {title}", r["summary"], body)
+        cards.append(f"""
+    <article class="card" id="result-{n}">
+      <div class="meta"><span class="number">#{n}</span><span class="category">{r["category"]}</span>{BADGE}</div>
+      <h3><a href="{path}">{title}</a></h3>
+      <p>{r["summary"]}</p>{equation}
+      <div class="cardfoot"><a class="read" href="{path}" aria-label="Read the note on problem {n}">Read note <span>→</span></a>
+      <a class="review" href="{review}" aria-label="EPAD review of problem {n}">EPAD review {ARROW}</a></div>
+    </article>""")
+        journal.append(f"""
+    <li><time datetime="{published}">{day}</time>
+      <h3><a href="{path}">#{n} · {title} <span>→</span></a></h3><p>{r["journal"]}</p></li>""")
+        table.append(f'| [#{n}](https://www.erdosproblems.com/{n}) | [{title}]({SITE}{path}) | {day} | [VERIFIED]({review}) |')
+        entries.append(f"""  <entry>
+    <title>#{n} · {title}</title><id>{SITE}{path}</id><link href="{SITE}{path}"/>
+    <updated>{published}T00:00:00Z</updated><summary>{r["journal"]}</summary>
+  </entry>""")
+    files[Path("README.md")] = template("README.md", rows="\n".join(table))
+    body = template("index.html", cards="".join(cards), timeline="".join(journal), count=f"{len(rows):02d}")
+    files[Path("docs/index.html")] = page("", "The Erdős Notebook · Iban Ameztoy",
+        "Published partial results on Erdős problems, with interactive examples, formal verification notes and public reviews.", body)
+    files[Path("docs/feed.xml")] = f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Erdős Notebook</title><link href="{SITE}"/><id>{SITE}</id>
+  <link rel="self" href="{SITE}feed.xml"/><author><name>Iban Ameztoy</name></author>
+  <updated>{rows[0]['published']}T00:00:00Z</updated>
+{chr(10).join(entries)}
+</feed>
+"""
+    return files
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Verify generated files and certificate identity without writing")
+    args = parser.parse_args()
+    digest = hashlib.sha256(Path("checks/certificate839.py").read_bytes()).hexdigest()
+    if digest != "369f7d56c0114943a0e70b9438e8133f9dc8bc257aceb68386f3236a64e3986c":
+        raise SystemExit("The checker differs from the original public code.")
+    files = generate()
+    for path, content in files.items():
+        if path.suffix in {".xml", ".svg"}:
+            ET.fromstring(content)
+        if args.check:
+            if not path.is_file() or path.read_bytes() != content.encode("utf-8"):
+                raise SystemExit(f"Missing or outdated file {path}")
+        else:
+            path.write_text(content, encoding="utf-8")
+    stale = set(Path("docs").glob("*.html")) - set(files)
+    if stale:
+        raise SystemExit(f"Unexpected HTML files in docs {stale}")
+    print("Checked" if args.check else "Built", len(files), "files.")
+
+
+if __name__ == "__main__":
+    main()

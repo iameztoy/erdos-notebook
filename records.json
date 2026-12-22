@@ -1,0 +1,51 @@
+[
+  {
+    "problem": 867,
+    "published": "2026-12-22",
+    "review": "https://erdosproblemaday.com/submission/sw6jhv",
+    "title": "A 37-interval construction",
+    "category": "Finite sets",
+    "summary": "How many positive integers below N can we keep if no run of two or more may sum to a member of the set?",
+    "statement": "For every positive integer N, there is a set B of integers in [1, N) such that no sum of two or more consecutive members of B, taken in increasing order, belongs to B. Its size satisfies",
+    "formula": "|B| ≥ (1061819/1935360) N − 3900",
+    "math": "<mrow><mo>|</mo><mi>B</mi><mo>|</mo></mrow><mo>≥</mo><mfrac><mn>1061819</mn><mn>1935360</mn></mfrac><mi>N</mi><mo>−</mo><mn>3900</mn>",
+    "scope": "The original conjecture asked whether half the integers, up to a bounded error, was the most one could keep. Freud had already disproved it. This construction improves a lower bound for the finite problem. It leaves the optimal size undetermined.",
+    "method": "Choose 37 disjoint intervals within [N/7, N). In each one, keep integers in selected residue classes. The choices in different intervals work together. Places left empty to avoid a pair sum can also absorb a triple sum. A final deletion step handles runs across interval boundaries.",
+    "reading": "The fraction is about 0.54864. The estimate allows a loss of 2,401 for rounding and 1,499 for deletions. The leading coefficient increases from 151247/276480 in cakirmert’s 28-interval construction, with a larger fixed loss. For small N the displayed bound can be negative.",
+    "verification": "EPAD rebuilt the Lean proof and ran separate numerical checks. The local proof covers every N. A second computation enumerated the overlapping residue patterns and checked the count. The written argument also accounts for deletions caused by runs crossing interval boundaries.",
+    "theorem": "Erdos867.lower",
+    "later": "EPAD also published a bound by Jordi Lores with OpenAI Codex that gives a larger leading coefficient for the finite extremal function.",
+    "references": [
+      ["Coppersmith and Phillips · Earlier construction, zbMATH Open", "https://zbmath.org/0851.11006"],
+      ["cakirmert · The 28-interval bound", "https://github.com/cakirmert/erdos-867-lower-bound/blob/05773d34c467675a0907499086dfb8b703fc7d36/PROOF.md"],
+      ["Juanfran Alcántara · Periodic blocks, section 3", "https://github.com/juanfran/erdos-839-consecutive-sums/blob/6f62e33ce7cc100e674bcdb74a7821a81c2f48e2/proof.md#3-a-periodic-block-with-a-larger-density"],
+      ["Jordi Lores · Stronger finite bound", "https://erdosproblemaday.com/submission/q33ekd"]
+    ],
+    "journal": "EPAD published the 37-interval bound after rebuilding the Lean proof. The result concerns finite sets of integers."
+  },
+  {
+    "problem": 839,
+    "published": "2026-12-21",
+    "review": "https://erdosproblemaday.com/submission/yf4s68",
+    "title": "An upper bound on reciprocal sums",
+    "category": "Increasing sequences",
+    "summary": "If consecutive pairs and triples never sum to a member of the sequence, how fast can the sum of reciprocals grow?",
+    "statement": "Let A be a strictly increasing sequence of positive integers, finite or infinite. Suppose no sum of two or three consecutive entries belongs to A. For all real endpoints 1 ≤ X < Y,",
+    "formula": "∑_{a ∈ A ∩ [X,Y)} 1/a ≤ (730/1149) log(Y/X) + 4",
+    "math": "<munder><mo>∑</mo><mrow><mi>a</mi><mo>∈</mo><mi>A</mi><mo>∩</mo><mo>[</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo>)</mo></mrow></munder><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>≤</mo><mfrac><mn>730</mn><mn>1149</mn></mfrac><mo>log</mo><mrow><mo>(</mo><mi>Y</mi><mo>/</mo><mi>X</mi><mo>)</mo></mrow><mo>+</mo><mn>4</mn>",
+    "scope": "Erdős asked about sequences avoiding sums of consecutive entries of every length from two onwards. This bound uses only pairs and triples. The estimate leaves open whether every sequence satisfying the full restriction has zero lower natural density and zero logarithmic density.",
+    "method": "Mark the positions forced to stay empty by pair and triple sums. Look at seven adjacent integer positions at a time. Their pattern, together with the residue modulo six, determines a local score. A bounded potential on six-position overlaps controls the accumulated error after reciprocal weighting.",
+    "reading": "Each entry contributes its reciprocal, so smaller entries count more. The logarithm is natural. The estimate lowers the coefficient from DotCSV’s 9/14 to 730/1149. Yi Yu bounded upper logarithmic density by 137/215 under weaker restrictions. With four-term sums excluded as well, Yu’s earlier bound of 0.6328503976 already applies to the original problem.",
+    "verification": "EPAD checked the written transfer argument and repeated the finite calculation with a separate program. The project later formalized the complete interval inequality in Lean. EPAD’s review covered the written proof and certificate only.",
+    "theorem": "Erdos839.Bridge.logarithmic_bound",
+    "later": "EPAD also published a bound by Jordi Lores with OpenAI Codex that gives a smaller leading coefficient under the same pair and triple restriction.",
+    "references": [
+      ["DotCSV · The transfer argument, theorem 1", "https://github.com/dotcsv/ErdosProblems/blob/dcc6c1990afdccfd7a7821337142e60a53f01f01/problems/839/u73rwx/submission.md"],
+      ["Yi Yu · Related bounds, theorems 22 and 27", "https://zenodo.org/records/25100983"],
+      ["Iban Ameztoy · Original proof and certificate", "https://github.com/dotcsv/ErdosProblems/issues/1"],
+      ["EPAD · Review of the surrounding work", "https://erdosproblemaday.com/day/839-consecutive-sums-reciprocal-growth-both-directions-refereed"],
+      ["Jordi Lores · Stronger interval bound", "https://erdosproblemaday.com/submission/vgx48d"]
+    ],
+    "journal": "EPAD published the interval estimate and placed it alongside other work on reciprocal sums. The public GitHub proof dates from 19 December."
+  }
+]

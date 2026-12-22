@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Erdős Notebook</title><link href="https://iameztoy.github.io/erdos-notebook/"/><id>https://iameztoy.github.io/erdos-notebook/</id>
+  <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <entry>
+    <title>#867 · A 37-interval construction</title><id>https://iameztoy.github.io/erdos-notebook/867.html</id><link href="https://iameztoy.github.io/erdos-notebook/867.html"/>
+    <updated>2026-12-22T00:00:00Z</updated><summary>EPAD published the 37-interval bound after rebuilding the Lean proof. The result concerns finite sets of integers.</summary>
+  </entry>
+  <entry>
+    <title>#839 · An upper bound on reciprocal sums</title><id>https://iameztoy.github.io/erdos-notebook/839.html</id><link href="https://iameztoy.github.io/erdos-notebook/839.html"/>
+    <updated>2026-12-21T00:00:00Z</updated><summary>EPAD published the interval estimate and placed it alongside other work on reciprocal sums. The public GitHub proof dates from 19 December.</summary>
+  </entry>
+</feed>

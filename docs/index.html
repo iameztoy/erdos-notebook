@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Erdős Notebook · Iban Ameztoy</title>
+  <meta name="description" content="Published partial results on Erdős problems, with interactive examples, formal verification notes and public reviews.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/">
+  <meta property="og:title" content="The Erdős Notebook · Iban Ameztoy">
+  <meta property="og:description" content="Published partial results on Erdős problems, with interactive examples, formal verification notes and public reviews.">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="#results">Results</a><a href="#lab">Playground</a><a href="#journal">Journal</a><a href="#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="title">
+  <div class="intro">
+    <p class="eyebrow">Mathematical research</p>
+    <h1 id="title">The Erdős<br><em>Notebook<span>.</span></em></h1>
+    <p class="deck">An exploration of Paul Erdős’s problems through consecutive sums, finite constructions and formal proofs in Lean.</p>
+    <div class="buttons"><a class="action" href="#results">Explore results <span aria-hidden="true">↓</span></a><a class="textlink" href="https://mathmining.xyz/m/iban-ameztoy/">MathMining profile <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+  </div>
+  <figure class="plate">
+    <div class="drawing">
+      <img id="knot" width="454" height="422" src="assets/knot-1.svg" alt="Trefoil torus knot drawn as a bundle of fine curves">
+      <span class="cross a"></span><span class="cross b"></span><span class="cross c"></span><span class="cross d"></span>
+    </div>
+    <figcaption>
+      <button type="button" class="round" data-change="-1" aria-label="Previous figure" hidden>←</button>
+      <span id="legend" aria-live="polite"><b>Fig. 01</b> Torus knot (2, 3)</span>
+      <button type="button" class="round" data-change="1" aria-label="Next figure" hidden>→</button>
+    </figcaption>
+  </figure>
+</section>
+<section id="results" class="section">
+  <div class="heading"><h2>Published results <sup>[02]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+  <div class="cards">
+    <article class="card" id="result-867">
+      <div class="meta"><span class="number">#867</span><span class="category">Finite sets</span><span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span></div>
+      <h3><a href="867.html">A 37-interval construction</a></h3>
+      <p>How many positive integers below N can we keep if no run of two or more may sum to a member of the set?</p><div class="equation"><math display="block" aria-label="|B| ≥ (1061819/1935360) N − 3900"><mrow><mo>|</mo><mi>B</mi><mo>|</mo></mrow><mo>≥</mo><mfrac><mn>1061819</mn><mn>1935360</mn></mfrac><mi>N</mi><mo>−</mo><mn>3900</mn></math></div>
+      <div class="cardfoot"><a class="read" href="867.html" aria-label="Read the note on problem 867">Read note <span>→</span></a>
+      <a class="review" href="https://erdosproblemaday.com/submission/sw6jhv" aria-label="EPAD review of problem 867">EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+    </article>
+    <article class="card" id="result-839">
+      <div class="meta"><span class="number">#839</span><span class="category">Increasing sequences</span><span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span></div>
+      <h3><a href="839.html">An upper bound on reciprocal sums</a></h3>
+      <p>If consecutive pairs and triples never sum to a member of the sequence, how fast can the sum of reciprocals grow?</p><div class="equation"><math display="block" aria-label="∑_{a ∈ A ∩ [X,Y)} 1/a ≤ (730/1149) log(Y/X) + 4"><munder><mo>∑</mo><mrow><mi>a</mi><mo>∈</mo><mi>A</mi><mo>∩</mo><mo>[</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo>)</mo></mrow></munder><mfrac><mn>1</mn><mi>a</mi></mfrac><mo>≤</mo><mfrac><mn>730</mn><mn>1149</mn></mfrac><mo>log</mo><mrow><mo>(</mo><mi>Y</mi><mo>/</mo><mi>X</mi><mo>)</mo></mrow><mo>+</mo><mn>4</mn></math></div>
+      <div class="cardfoot"><a class="read" href="839.html" aria-label="Read the note on problem 839">Read note <span>→</span></a>
+      <a class="review" href="https://erdosproblemaday.com/submission/yf4s68" aria-label="EPAD review of problem 839">EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+    </article></div>
+  <p class="caption">VERIFIED is EPAD’s AI review verdict on each partial result. The linked notes explain what was checked.</p>
+</section>
+<section id="lab" class="section split">
+  <div>
+    <p class="eyebrow">Playground</p>
+    <h2>What counts as consecutive?</h2>
+    <p>Pick a set of integers. Two numbers are consecutive in the set if you selected nothing between them. A run can include more than two numbers.</p>
+    <p>Try switching rules on the starting set. The first four selected numbers add up to the fifth. Only one of the two rules catches that run.</p>
+  </div>
+  <div class="experiment">
+    <noscript>For {1, 2, 4, 8, 15}, the four-term sum 1 + 2 + 4 + 8 = 15 violates the rule in #867. Turn on JavaScript to try other sets.</noscript>
+    <div id="interactive" hidden>
+      <fieldset><legend>Forbidden run lengths</legend>
+        <label><input type="radio" name="mode" value="all" checked><span>#867 · Two or more</span></label>
+        <label><input type="radio" name="mode" value="short"><span>#839 · Two or three</span></label>
+      </fieldset>
+      <div id="numbers" role="group" aria-label="Select integers from 1 to 16"></div>
+      <div role="status" id="answer" aria-atomic="true"></div>
+      <div class="labtools"><button id="restart">Reset example</button><button id="clear">Clear set</button></div>
+    </div>
+  </div>
+</section>
+<section id="journal" class="section split">
+  <div><p class="eyebrow">Publication history</p><h2>Journal</h2><p>Entries follow the publication dates of the reviews. <a href="feed.xml">Subscribe via Atom</a>.</p></div>
+  <ol class="timeline">
+    <li><time datetime="2026-12-22">22 Dec 2026</time>
+      <h3><a href="867.html">#867 · A 37-interval construction <span>→</span></a></h3><p>EPAD published the 37-interval bound after rebuilding the Lean proof. The result concerns finite sets of integers.</p></li>
+    <li><time datetime="2026-12-21">21 Dec 2026</time>
+      <h3><a href="839.html">#839 · An upper bound on reciprocal sums <span>→</span></a></h3><p>EPAD published the interval estimate and placed it alongside other work on reciprocal sums. The public GitHub proof dates from 19 December.</p></li></ol>
+</section>
+<section id="about" class="section split">
+  <div><p class="eyebrow">About the project</p><h2>How to read these notes</h2></div>
+  <div class="prose">
+    <p>Iban Ameztoy directs this project and sets the research questions. OpenAI Codex (GPT-6) developed and wrote the arguments, code, internal checks and exposition.</p>
+    <p>Each entry separates the original question from the contribution. Lean checks the formal proof. A separate calculation or written argument checks the same conclusion by a different route. The external reviews on Erdős Problem a Day use AI. No human peer review or priority is claimed.</p>
+    <p>Use <a href="https://www.erdosproblems.com/">Erdős Problems</a> for the questions, <a href="https://erdosproblemaday.com/">Erdős Problem a Day</a> for the reviews and <a href="https://mathmining.xyz/">MathMining</a> for attribution. The <a href="https://mathmining.xyz/m/iban-ameztoy/">contributor profile</a> tracks the published entries.</p>
+    <details><summary>Earlier public discussions</summary>
+      <p>These GitHub conversations are historical references. They are outside the verified result count.</p>
+      <ul><li><a href="https://github.com/dotcsv/ErdosProblems/issues/1#issuecomment-7873715424">#839 · Separate discussion of the additive constant</a></li>
+      <li><a href="https://github.com/dotcsv/ErdosProblems/issues/2">#1170 · Archived discussion on colourings</a></li>
+      <li><a href="https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7873772743">#1192 · Comment in the community discussion</a></li></ul>
+    </details>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

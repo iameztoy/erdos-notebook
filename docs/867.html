@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #867 · A 37-interval construction</title>
+  <meta name="description" content="How many positive integers below N can we keep if no run of two or more may sum to a member of the set?">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/867.html">
+  <meta property="og:title" content="Erdős #867 · A 37-interval construction">
+  <meta property="og:description" content="How many positive integers below N can we keep if no run of two or more may sum to a member of the set?">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/867.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #867</span><time datetime="2026-12-22">22 Dec 2026</time></div>
+  <h1>A 37-interval construction</h1>
+  <p class="deck">How many positive integers below N can we keep if no run of two or more may sum to a member of the set?</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/sw6jhv">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/867">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>For every positive integer N, there is a set B of integers in [1, N) such that no sum of two or more consecutive members of B, taken in increasing order, belongs to B. Its size satisfies</p>
+      <div class="equation"><math display="block" aria-label="|B| ≥ (1061819/1935360) N − 3900"><mrow><mo>|</mo><mi>B</mi><mo>|</mo></mrow><mo>≥</mo><mfrac><mn>1061819</mn><mn>1935360</mn></mfrac><mi>N</mi><mo>−</mo><mn>3900</mn></math></div>
+    </div>
+    <p>The fraction is about 0.54864. The estimate allows a loss of 2,401 for rounding and 1,499 for deletions. The leading coefficient increases from 151247/276480 in cakirmert’s 28-interval construction, with a larger fixed loss. For small N the displayed bound can be negative.</p>
+    <h2>The idea</h2><p>Choose 37 disjoint intervals within [N/7, N). In each one, keep integers in selected residue classes. The choices in different intervals work together. Places left empty to avoid a pair sum can also absorb a triple sum. A final deletion step handles runs across interval boundaries.</p>
+    <h2>What this answers</h2><p>The original conjecture asked whether half the integers, up to a bounded error, was the most one could keep. Freud had already disproved it. This construction improves a lower bound for the finite problem. It leaves the optimal size undetermined.</p><p>EPAD also published a bound by Jordi Lores with OpenAI Codex that gives a larger leading coefficient for the finite extremal function.</p>
+    <h2>Verification</h2><p>EPAD rebuilt the Lean proof and ran separate numerical checks. The local proof covers every N. A second computation enumerated the overlapping residue patterns and checked the count. The written argument also accounts for deletions caused by runs crossing interval boundaries.</p>
+    <p>The local Lean 4.32.0 theorem is <code>Erdos867.lower</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/867">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/867">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/sw6jhv">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://zbmath.org/0851.11006">Coppersmith and Phillips · Earlier construction, zbMATH Open <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/cakirmert/erdos-867-lower-bound/blob/05773d34c467675a0907499086dfb8b703fc7d36/PROOF.md">cakirmert · The 28-interval bound <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/juanfran/erdos-839-consecutive-sums/blob/6f62e33ce7cc100e674bcdb74a7821a81c2f48e2/proof.md#3-a-periodic-block-with-a-larger-density">Juanfran Alcántara · Periodic blocks, section 3 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/q33ekd">Jordi Lores · Stronger finite bound <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
