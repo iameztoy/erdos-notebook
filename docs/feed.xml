@@ -2,7 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Erdős Notebook</title><link href="https://iameztoy.github.io/erdos-notebook/"/><id>https://iameztoy.github.io/erdos-notebook/</id>
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <entry>
+    <title>#1086 · Equal-area triangles on eleven points</title><id>https://iameztoy.github.io/erdos-notebook/1086.html</id><link href="https://iameztoy.github.io/erdos-notebook/1086.html"/>
+    <updated>2026-12-24T00:00:00Z</updated><summary>EPAD verified the exact maximum of 60 for eleven points. Its reviewers rebuilt the Lean proof and checked the result against the definitions in Formal Conjectures.</summary>
+  </entry>
   <entry>
     <title>#867 · A 37-interval construction</title><id>https://iameztoy.github.io/erdos-notebook/867.html</id><link href="https://iameztoy.github.io/erdos-notebook/867.html"/>
     <updated>2026-12-22T00:00:00Z</updated><summary>EPAD published the 37-interval bound after rebuilding the Lean proof. The result concerns finite sets of integers.</summary>

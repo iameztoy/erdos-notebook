@@ -1,9 +1,33 @@
-"""Generate line drawings of torus knots for the notebook and GitHub cover."""
+"""Generate the notebook's geometric examples and torus knot illustrations."""
+from itertools import combinations
 from math import cos, sin, tau, pi
 from pathlib import Path
 
 ASSETS = Path("docs/assets")
 KNOTS = [(2, 3), (2, 5), (3, 4)]
+
+
+def example1086() -> str:
+    """Draw Marquardt's eleven points from small_n.json, linked in records.json."""
+    points = [(0, 0), (1, 0), (2, 0), (3, 0), (0, 1), (2, 1), (4, 1),
+              (0, 2), (1, 2), (2, 2), (3, 2)]
+    selected = ((1, 0), (2, 1), (1, 2))
+    def unit_area(triple):
+        (x, y), (a, b), (c, d) = triple
+        return abs((a-x)*(d-y) - (b-y)*(c-x)) == 2
+
+    unit = [triple for triple in combinations(points, 3) if unit_area(triple)]
+    if len(set(points)) != 11 or len(unit) != 60 or selected not in unit:
+        raise ValueError("Check the eleven-point example and highlighted unit triangle.")
+    triangle = " ".join(f"{x},{y}" for x, y in selected)
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r=".102"/>' for x, y in points)
+    return f"""<svg class="points" role="img" viewBox="-.25 -.25 4.5 2.5"
+      aria-label="Max Marquardt’s eleven points. One of the 60 triangles of area one is shaded.">
+      <g transform="translate(0 2) scale(1 -1)">
+        <path d="M0 0H4V2H0ZM0 1H4M1 0V2M2 0V2M3 0V2" fill="none" stroke="#cdd7cb" stroke-width=".023"/>
+        <polygon points="{triangle}" fill="#f3c5a6" stroke="#b54423" stroke-width=".043"/>
+        <g fill="#005e50" stroke="#f3f5ef" stroke-width=".032">{dots}</g>
+      </g></svg>"""
 
 
 def knot(p: int, q: int) -> str:

@@ -29,7 +29,7 @@
   <div class="intro">
     <p class="eyebrow">Mathematical research</p>
     <h1 id="title">The Erdős<br><em>Notebook<span>.</span></em></h1>
-    <p class="deck">An exploration of Paul Erdős’s problems through consecutive sums, finite constructions and formal proofs in Lean.</p>
+    <p class="deck">Exploring Paul Erdős’s questions about equal-area triangles and consecutive sums, with formal proofs in Lean.</p>
     <div class="buttons"><a class="action" href="#results">Explore results <span aria-hidden="true">↓</span></a><a class="textlink" href="https://mathmining.xyz/m/iban-ameztoy/">MathMining profile <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
   </div>
   <figure class="plate">
@@ -45,8 +45,21 @@
   </figure>
 </section>
 <section id="results" class="section">
-  <div class="heading"><h2>Published results <sup>[02]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+  <div class="heading"><h2>Published results <sup>[03]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
   <div class="cards">
+    <article class="card" id="result-1086">
+      <div class="meta"><span class="number">#1086</span><span class="category">Plane geometry</span><span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span></div>
+      <h3><a href="1086.html">Equal-area triangles on eleven points</a></h3>
+      <p>Eleven points give 165 ways to choose three vertices. How many of those triples can form triangles of the same positive area?</p><div class="equation"><svg class="points" role="img" viewBox="-.25 -.25 4.5 2.5"
+      aria-label="Max Marquardt’s eleven points. One of the 60 triangles of area one is shaded.">
+      <g transform="translate(0 2) scale(1 -1)">
+        <path d="M0 0H4V2H0ZM0 1H4M1 0V2M2 0V2M3 0V2" fill="none" stroke="#cdd7cb" stroke-width=".023"/>
+        <polygon points="1,0 2,1 1,2" fill="#f3c5a6" stroke="#b54423" stroke-width=".043"/>
+        <g fill="#005e50" stroke="#f3f5ef" stroke-width=".032"><circle cx="0" cy="0" r=".102"/><circle cx="1" cy="0" r=".102"/><circle cx="2" cy="0" r=".102"/><circle cx="3" cy="0" r=".102"/><circle cx="0" cy="1" r=".102"/><circle cx="2" cy="1" r=".102"/><circle cx="4" cy="1" r=".102"/><circle cx="0" cy="2" r=".102"/><circle cx="1" cy="2" r=".102"/><circle cx="2" cy="2" r=".102"/><circle cx="3" cy="2" r=".102"/></g>
+      </g></svg><math display="block" aria-label="g(11) = 60"><mi>g</mi><mo>(</mo><mn>11</mn><mo>)</mo><mo>=</mo><mn>60</mn></math></div>
+      <div class="cardfoot"><a class="read" href="1086.html" aria-label="Read the note on problem 1086">Read note <span>→</span></a>
+      <a class="review" href="https://erdosproblemaday.com/submission/pe8poh" aria-label="EPAD review of problem 1086">EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+    </article>
     <article class="card" id="result-867">
       <div class="meta"><span class="number">#867</span><span class="category">Finite sets</span><span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span></div>
       <h3><a href="867.html">A 37-interval construction</a></h3>
@@ -67,7 +80,7 @@
   <div>
     <p class="eyebrow">Playground</p>
     <h2>What counts as consecutive?</h2>
-    <p>Pick a set of integers. Two numbers are consecutive in the set if you selected nothing between them. A run can include more than two numbers.</p>
+    <p>Explore <a href="867.html">#867</a> and <a href="839.html">#839</a> by picking a set of integers. Two numbers are consecutive in the set if you selected nothing between them. A run can include more than two numbers.</p>
     <p>Try switching rules on the starting set. The first four selected numbers add up to the fifth. Only one of the two rules catches that run.</p>
   </div>
   <div class="experiment">
@@ -86,6 +99,8 @@
 <section id="journal" class="section split">
   <div><p class="eyebrow">Publication history</p><h2>Journal</h2><p>Entries follow the publication dates of the reviews. <a href="feed.xml">Subscribe via Atom</a>.</p></div>
   <ol class="timeline">
+    <li><time datetime="2026-12-24">24 Dec 2026</time>
+      <h3><a href="1086.html">#1086 · Equal-area triangles on eleven points <span>→</span></a></h3><p>EPAD verified the exact maximum of 60 for eleven points. Its reviewers rebuilt the Lean proof and checked the result against the definitions in Formal Conjectures.</p></li>
     <li><time datetime="2026-12-22">22 Dec 2026</time>
       <h3><a href="867.html">#867 · A 37-interval construction <span>→</span></a></h3><p>EPAD published the 37-interval bound after rebuilding the Lean proof. The result concerns finite sets of integers.</p></li>
     <li><time datetime="2026-12-21">21 Dec 2026</time>

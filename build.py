@@ -60,7 +60,8 @@ def generate():
         n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
         day = date.fromisoformat(published).strftime("%d %b %Y").lstrip("0")
         path = f"{n}.html"
-        equation = f'<div class="equation"><math display="block" aria-label="{r["formula"]}">{row["math"]}</math></div>'
+        diagram = figures.example1086() if n == "1086" else ""
+        equation = f'<div class="equation">{diagram}<math display="block" aria-label="{r["formula"]}">{row["math"]}</math></div>'
         references = [("Erdős Problems · Original question", "https://www.erdosproblems.com/"+n),
                       ("EPAD · Problem and community contributions", "https://erdosproblemaday.com/problem/"+n),
                       ("EPAD · Individual review", review), *row["references"]]

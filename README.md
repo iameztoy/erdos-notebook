@@ -2,12 +2,13 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-What happens if adding consecutive members of an ordered set must always take you outside it? The notes below explore how large such sets can be and how quickly their reciprocal sums can grow.
+How many triangles with the same area can eleven points determine? How large can a set of integers be if no sum of two or more consecutive members lies in the set? These notes explore both questions and the growth of reciprocal sums.
 
 ## Published results
 
 | Problem | Contribution | Published | Review |
 | --- | --- | --- | --- |
+| [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on eleven points](https://iameztoy.github.io/erdos-notebook/1086.html) | 24 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/pe8poh) |
 | [#867](https://www.erdosproblems.com/867) | [A 37-interval construction](https://iameztoy.github.io/erdos-notebook/867.html) | 22 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/sw6jhv) |
 | [#839](https://www.erdosproblems.com/839) | [An upper bound on reciprocal sums](https://iameztoy.github.io/erdos-notebook/839.html) | 21 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/yf4s68) |
 
@@ -35,7 +36,7 @@ python3 build.py --check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ~~~
 
-Open [localhost:8000](http://127.0.0.1:8000/). The [figure generator](figures.py) projects bundles of torus curves. These illustrations are independent of the mathematical results.
+Open [localhost:8000](http://127.0.0.1:8000/). The [figure generator](figures.py) draws Max Marquardt’s eleven points and checks all 165 triples for #1086. It highlights one of the 60 unit-area triangles. This checks attainment. See [EPAD’s review](https://erdosproblemaday.com/submission/pe8poh) for the universal upper bound. The torus knot illustrations are independent of the results.
 
 To test the playground with Node.js 20 or newer, run `node checks/playground.cjs`. It compares all 65,536 sets under both rules with a second implementation using prefix sums.
 ## Credit

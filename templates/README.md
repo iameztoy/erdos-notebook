@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗]($site)** · [Play with consecutive sums](${site}#lab) · [Publication journal](${site}#journal) · [MathMining profile]($profile)
 
-What happens if adding consecutive members of an ordered set must always take you outside it? The notes below explore how large such sets can be and how quickly their reciprocal sums can grow.
+How many triangles with the same area can eleven points determine? How large can a set of integers be if no sum of two or more consecutive members lies in the set? These notes explore both questions and the growth of reciprocal sums.
 
 ## Published results
 
@@ -34,7 +34,7 @@ python3 build.py --check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ~~~
 
-Open [localhost:8000](http://127.0.0.1:8000/). The [figure generator](figures.py) projects bundles of torus curves. These illustrations are independent of the mathematical results.
+Open [localhost:8000](http://127.0.0.1:8000/). The [figure generator](figures.py) draws Max Marquardt’s eleven points and checks all 165 triples for #1086. It highlights one of the 60 unit-area triangles. This checks attainment. See [EPAD’s review](https://erdosproblemaday.com/submission/pe8poh) for the universal upper bound. The torus knot illustrations are independent of the results.
 
 To test the playground with Node.js 20 or newer, run `node checks/playground.cjs`. It compares all 65,536 sets under both rules with a second implementation using prefix sums.
 ## Credit
