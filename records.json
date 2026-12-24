@@ -19,6 +19,7 @@
       ["Max Marquardt · Earlier bounds for small sets", "https://github.com/incrediblecrab/armchair-mathematics/blob/76e191117130441805a5d3f68c1e4c34c4b7c325/results/erdos-1086/notes.md#L177-L203"],
       ["Max Marquardt · Coordinates of the eleven points", "https://github.com/incrediblecrab/armchair-mathematics/blob/76e191117130441805a5d3f68c1e4c34c4b7c325/results/erdos-1086/results/small_n.json#L375-L425"],
       ["EPAD · How the eleven-point proof works", "https://erdosproblemaday.com/day/1086-eleven-points-at-most-sixty-equal-area-triangles-lean"],
+      ["Iban Ameztoy · Lean 4.32.0 sources, proof guide and checks (ZIP, 250 KiB)", "https://github.com/pw/erdosproblemaday-verification/raw/main/1086/ameztoy-eleven-points-sixty/author-package/Erdos1086-Exact11-EN.zip"],
       ["EPAD · Statement comparison, verification logs and recount", "https://github.com/pw/erdosproblemaday-verification/tree/main/1086/ameztoy-eleven-points-sixty"],
       ["Fernando Moreno Ruiz · Ten-point classification and the bound of 64", "https://erdosproblemaday.com/submission/ggcd2g"]
     ],
