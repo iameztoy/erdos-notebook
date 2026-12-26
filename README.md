@@ -2,17 +2,18 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-How many triangles with the same area can eleven points determine? How large can a set of integers be if no sum of two or more consecutive members lies in the set? These notes explore both questions and the growth of reciprocal sums.
+How many triangles with the same positive area can eleven or twelve points determine? How large can a set of integers be if no sum of two or more consecutive members lies in the set? These notes explore both questions and the growth of reciprocal sums.
 
 ## Published results
 
 | Problem | Contribution | Published | Review |
 | --- | --- | --- | --- |
+| [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on twelve points](https://iameztoy.github.io/erdos-notebook/1086.html#twelve) | 25 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/0lw120) |
 | [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on eleven points](https://iameztoy.github.io/erdos-notebook/1086.html) | 24 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/pe8poh) |
 | [#867](https://www.erdosproblems.com/867) | [A 37-interval construction](https://iameztoy.github.io/erdos-notebook/867.html) | 22 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/sw6jhv) |
 | [#839](https://www.erdosproblems.com/839) | [An upper bound on reciprocal sums](https://iameztoy.github.io/erdos-notebook/839.html) | 21 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/yf4s68) |
 
-Each entry is a partial result. VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
+The two entries for #1086 give exact values for fixed numbers of points. The general growth problem remains open. VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
 ## Reproduce the finite check for #839
 
@@ -36,7 +37,7 @@ python3 build.py --check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ~~~
 
-Open [localhost:8000](http://127.0.0.1:8000/). The [figure generator](figures.py) draws Max Marquardt’s eleven points and checks all 165 triples for #1086. It highlights one of the 60 unit-area triangles. This checks attainment. See [EPAD’s review](https://erdosproblemaday.com/submission/pe8poh) for the universal upper bound. The torus knot illustrations are independent of the results.
+Open [localhost:8000](http://127.0.0.1:8000/). The [figure generator](figures.py) draws Max Marquardt’s two examples for #1086 and tests all 165 and 220 triples respectively. It checks that adding the twelfth point creates 14 new unit-area triangles, taking the count from 60 to 74. This checks attainment. EPAD reviewed the upper bounds for [eleven](https://erdosproblemaday.com/submission/pe8poh) and [twelve](https://erdosproblemaday.com/submission/0lw120) points separately. The torus knot illustrations are independent of the results.
 
 To test the playground with Node.js 20 or newer, run `node checks/playground.cjs`. It compares all 65,536 sets under both rules with a second implementation using prefix sums.
 ## Credit

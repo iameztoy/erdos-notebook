@@ -7,22 +7,33 @@ ASSETS = Path("docs/assets")
 KNOTS = [(2, 3), (2, 5), (3, 4)]
 
 
-def example1086() -> str:
-    """Draw Marquardt's eleven points from small_n.json, linked in records.json."""
+def example1086(size: int) -> str:
+    """Draw Marquardt's sets from small_n.json, linked in records.json."""
     points = [(0, 0), (1, 0), (2, 0), (3, 0), (0, 1), (2, 1), (4, 1),
               (0, 2), (1, 2), (2, 2), (3, 2)]
-    selected = ((1, 0), (2, 1), (1, 2))
+    if size == 11:
+        selected = ((1, 0), (2, 1), (1, 2))
+        expected = 60
+    elif size == 12:
+        points.insert(4, (4, 0))
+        selected = ((3, 0), (4, 0), (3, 2))
+        expected = 74
+    else:
+        raise ValueError("No illustration available for this size.")
+
     def unit_area(triple):
         (x, y), (a, b), (c, d) = triple
         return abs((a-x)*(d-y) - (b-y)*(c-x)) == 2
 
     unit = [triple for triple in combinations(points, 3) if unit_area(triple)]
-    if len(set(points)) != 11 or len(unit) != 60 or selected not in unit:
-        raise ValueError("Check the eleven-point example and highlighted unit triangle.")
+    if len(set(points)) != size or len(unit) != expected or selected not in unit:
+        raise ValueError(f"Check the {size}-point example and highlighted unit triangle.")
+    if size == 12 and sum((4, 0) in triple for triple in unit) != 14:
+        raise ValueError("Check the contribution of the twelfth point.")
     triangle = " ".join(f"{x},{y}" for x, y in selected)
     dots = "".join(f'<circle cx="{x}" cy="{y}" r=".102"/>' for x, y in points)
     return f"""<svg class="points" role="img" viewBox="-.25 -.25 4.5 2.5"
-      aria-label="Max Marquardt’s eleven points. One of the 60 triangles of area one is shaded.">
+      aria-label="Max Marquardt’s {size} points. One of the {expected} triangles of area one is shaded.">
       <g transform="translate(0 2) scale(1 -1)">
         <path d="M0 0H4V2H0ZM0 1H4M1 0V2M2 0V2M3 0V2" fill="none" stroke="#cdd7cb" stroke-width=".023"/>
         <polygon points="{triangle}" fill="#f3c5a6" stroke="#b54423" stroke-width=".043"/>

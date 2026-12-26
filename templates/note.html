@@ -1,5 +1,5 @@
-<article class="note">
-  <a href="index.html#results" class="back">← All results</a>
+<article class="note"$article_id>
+  <a href="index.html#results" class="back">← All results</a>$jump
   <div class="meta"><span class="eyebrow">Erdős #$problem</span><time datetime="$published">$date</time></div>
   <h1>$title</h1>
   <p class="deck">$summary</p>
@@ -17,7 +17,7 @@
     <h2>The idea</h2><p>$method</p>
     <h2>What this answers</h2><p>$scope</p><p>$later</p>
     <h2>Verification</h2><p>$verification</p>
-    <p>The local Lean 4.32.0 theorem is <code>$theorem</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+    <p>The local Lean $lean theorem is <code>$theorem</code>. EPAD’s VERIFIED verdict applies to the $scope_label above. Its review was conducted by AI.</p>
 $checker
     <h2>Sources and further reading</h2>
     <ul class="sources">$links</ul>

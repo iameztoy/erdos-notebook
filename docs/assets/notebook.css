@@ -132,6 +132,8 @@ footer{border-top:1px solid var(--line)}
 footer .wrap{padding:28px 0;gap:25px;font-size:.915rem;color:var(--text);flex-wrap:wrap}
 footer span{margin-right:auto}
 .note{max-width:780px;margin:0 auto;padding:42px 0 75px}
+.note + .note{border-top:1px solid var(--line)}
+.note > .back + .back{float:right}
 .note .meta{margin-top:46px;justify-content:space-between}
 .note h1{font-size:clamp(2.6rem,5vw,4.6rem);line-height:1.05;margin:22px 0;letter-spacing:-.06em}
 .note .deck{max-width:38em}

@@ -15,23 +15,33 @@ REPO = "https://github.com/iameztoy/erdos-notebook"
 PROFILE = "https://mathmining.xyz/m/iban-ameztoy/"
 ARROW = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg>'
 BADGE = '<span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>'
-FIELDS = set("problem published review title category summary statement formula math scope method reading verification theorem later references journal".split())
+FIELDS = set("problem published review title category summary statement formula math scope method reading verification lean theorem later references journal".split())
 
 
 def template(name, **values):
     return Template((Path("templates") / name).read_text(encoding="utf-8")).substitute(
-        site=SITE, repo=REPO, profile=PROFILE, external=ARROW, badge=BADGE, **values)
+        site=SITE, repo=REPO, profile=PROFILE, external=ARROW, **values)
 
 
 def validate(rows):
-    if not rows or len({r["problem"] for r in rows}) != len(rows):
-        raise ValueError("Include one entry per problem.")
+    if not rows:
+        raise ValueError("Missing records.")
+    seen = set()
     if len({r["review"] for r in rows}) != len(rows):
         raise ValueError("Duplicate review.")
     for row in rows:
         number = row["problem"]
-        if set(row) != FIELDS or type(number) is not int or number < 1:
+        if set(row) - {"points", "anchor"} != FIELDS or type(number) is not int or number < 1:
             raise ValueError(f"Check record fields for {number}")
+        anchor = row.get("anchor", "")
+        if number == 1086:
+            if (row.get("points"), anchor) not in {(11, ""), (12, "twelve")}:
+                raise ValueError("Check geometry example and anchor.")
+        elif {"anchor", "points"} & row.keys():
+            raise ValueError("Unexpected geometry fields.")
+        if (number, anchor) in seen or not re.fullmatch(r"4[.]\d+[.]\d+", row["lean"]):
+            raise ValueError("Duplicate note or invalid Lean version.")
+        seen.add((number, anchor))
         date.fromisoformat(row["published"])
         if not re.fullmatch(r"https://erdosproblemaday[.]com/submission/[a-z0-9]{6}", row["review"]):
             raise ValueError("Expected an individual EPAD review.")
@@ -55,12 +65,18 @@ def generate():
     validate(rows)
     files = figures.generate()
     cards, journal, table, entries = [], [], [], []
+    geometry = {}
     for row in rows:
         r = {k: escape(str(v)) for k, v in row.items()}
         n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
         day = date.fromisoformat(published).strftime("%d %b %Y").lstrip("0")
         path = f"{n}.html"
-        diagram = figures.example1086() if n == "1086" else ""
+        diagram = figures.example1086(row["points"]) if n == "1086" else ""
+        anchor = row.get("anchor", "")
+        suffix = "-" + anchor if anchor else ""
+        if anchor:
+            path += "#" + anchor
+        badge = BADGE.replace("Verified partial", "Verified value") if diagram else BADGE
         equation = f'<div class="equation">{diagram}<math display="block" aria-label="{r["formula"]}">{row["math"]}</math></div>'
         references = [("Erdős Problems · Original question", "https://www.erdosproblems.com/"+n),
                       ("EPAD · Problem and community contributions", "https://erdosproblemaday.com/problem/"+n),
@@ -69,15 +85,25 @@ def generate():
         checker = ""
         if n == "839":
             checker = f"""<p>Run the <a href="{REPO}/blob/main/checks/certificate839.py">public certificate checker</a> to test 68,340 transitions on 18,720 states. The analytic transfer requires the written argument linked below.</p>"""
-        body = template("note.html", **r, date=day, equation=equation, links=links, checker=checker)
-        files[Path("docs") / path] = page(path, f"Erdős #{n} · {title}", r["summary"], body)
+        jump = article_id = ""
+        if diagram:
+            current, other = ("twelve", "eleven") if anchor else ("eleven", "twelve")
+            article_id = f' id="{current}"'
+            jump = f'<a class="back" href="#{other}">See {other} points {"↑" if anchor else "↓"}</a>'
+        body = template("note.html", **r, date=day, equation=equation, links=links,
+                        checker=checker, badge=badge, jump=jump, article_id=article_id,
+                        scope_label="exact value" if diagram else "partial result")
+        if diagram:
+            geometry[current] = body
+        else:
+            files[Path("docs") / path] = page(path, f"Erdős #{n} · {title}", row["summary"], body)
         cards.append(f"""
-    <article class="card" id="result-{n}">
-      <div class="meta"><span class="number">#{n}</span><span class="category">{r["category"]}</span>{BADGE}</div>
+    <article class="card" id="result-{n}{suffix}">
+      <div class="meta"><span class="number">#{n}</span><span class="category">{r["category"]}</span>{badge}</div>
       <h3><a href="{path}">{title}</a></h3>
       <p>{r["summary"]}</p>{equation}
-      <div class="cardfoot"><a class="read" href="{path}" aria-label="Read the note on problem {n}">Read note <span>→</span></a>
-      <a class="review" href="{review}" aria-label="EPAD review of problem {n}">EPAD review {ARROW}</a></div>
+      <div class="cardfoot"><a class="read" href="{path}" aria-label="Read the note on problem {n} · {title}">Read note <span>→</span></a>
+      <a class="review" href="{review}" aria-label="EPAD review of problem {n} · {title}">EPAD review {ARROW}</a></div>
     </article>""")
         journal.append(f"""
     <li><time datetime="{published}">{day}</time>
@@ -87,6 +113,11 @@ def generate():
     <title>#{n} · {title}</title><id>{SITE}{path}</id><link href="{SITE}{path}"/>
     <updated>{published}T00:00:00Z</updated><summary>{r["journal"]}</summary>
   </entry>""")
+    if geometry:
+        files[Path("docs/1086.html")] = page(
+            "1086.html", "Erdős #1086 · Equal-area triangles on eleven and twelve points",
+            "The exact maxima are 60 for eleven points and 74 for twelve. The general growth question remains open.",
+            geometry["eleven"] + geometry["twelve"])
     files[Path("README.md")] = template("README.md", rows="\n".join(table))
     body = template("index.html", cards="".join(cards), timeline="".join(journal), count=f"{len(rows):02d}")
     files[Path("docs/index.html")] = page("", "The Erdős Notebook · Iban Ameztoy",

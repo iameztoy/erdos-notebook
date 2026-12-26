@@ -1,6 +1,36 @@
 [
   {
     "problem": 1086,
+    "anchor": "twelve",
+    "points": 12,
+    "published": "2026-12-25",
+    "review": "https://erdosproblemaday.com/submission/0lw120",
+    "title": "Equal-area triangles on twelve points",
+    "category": "Plane geometry",
+    "summary": "Adding one point to Marquardt’s eleven-point example creates 14 more triangles of area one. Can any twelve points do better?",
+    "statement": "Fix any real area A > 0. Among twelve distinct points in the plane, at most 74 unordered triples form triangles of area A. For each A there is a configuration attaining 74. Collinear points are allowed. Taking the maximum over all positive areas as well gives",
+    "formula": "g(12) = 74",
+    "math": "<mi>g</mi><mo>(</mo><mn>12</mn><mo>)</mo><mo>=</mo><mn>74</mn>",
+    "scope": "The upper bound of 74 matches Max Marquardt’s construction. His table gave an upper bound of 88. Fernando Moreno Ruiz brought that down to 85. Aleznox used the eleven-point result to obtain 80 by averaging. Each triangle survives nine of the twelve possible point deletions.",
+    "method": "Suppose at least 75 triangles have the prescribed area. The proof finds eleven of the points giving 57 to 59 such triangles, with at most 44 on any ten of those eleven. Selecting smaller subsets in turn leads to two cases. One starts with a finite list of eight-point configurations. The other lets a point move continuously. Neither case can extend to twelve points with the required count.",
+    "reading": "In Max Marquardt’s example the extra point sits at the bottom right. The shaded triangle is one of the 14 new ones. Its base is one unit long and its height is two. Together with the original 60, this gives 74 triangles of area one among 220 triples. Multiplying each horizontal coordinate by A gives the same count for area A.",
+    "verification": "EPAD compiled all 423 Lean modules from source, checked the axioms and replayed the proof in a fresh kernel. Using a copy of the definitions from Google DeepMind’s Formal Conjectures, the reviewer derived g(12) = 74. Changing 74 to 73 or twelve points to eleven failed as expected. Separate programs recounted the example and checked both final cases. The review did not cover the written guide line by line.",
+    "lean": "4.35.0",
+    "theorem": "Erdos1086.twelve_greatest",
+    "later": "The two exact values settle the cases of eleven and twelve points. How fast g(n) grows with n remains open.",
+    "references": [
+      ["Max Marquardt · Earlier bounds for small sets", "https://github.com/incrediblecrab/armchair-mathematics/blob/76e191117130441805a5d3f68c1e4c34c4b7c325/results/erdos-1086/notes.md#L177-L203"],
+      ["Max Marquardt · Coordinates of the twelve points", "https://github.com/incrediblecrab/armchair-mathematics/blob/76e191117130441805a5d3f68c1e4c34c4b7c325/results/erdos-1086/results/small_n.json#L439-L493"],
+      ["Fernando Moreno Ruiz · The upper bound of 85", "https://erdosproblemaday.com/submission/ggcd2g"],
+      ["Aleznox · Averaging to obtain 80", "https://erdosproblemaday.com/submission/mu94df"],
+      ["David Balsa · Another count of 74", "https://erdosproblemaday.com/submission/9q9htq"],
+      ["EPAD · Review of the eleven-point result", "https://erdosproblemaday.com/submission/pe8poh"]
+    ],
+    "journal": "EPAD verified the maximum of 74 for twelve points. Its reviewer rebuilt all 423 Lean modules, recounted Marquardt’s example and independently checked the two final cases."
+  },
+  {
+    "problem": 1086,
+    "points": 11,
     "published": "2026-12-24",
     "review": "https://erdosproblemaday.com/submission/pe8poh",
     "title": "Equal-area triangles on eleven points",
@@ -13,13 +43,14 @@
     "method": "Suppose there were at least 61 triangles of the chosen area. Deleting points one at a time leaves nested sets of ten, nine and eight points with at least 45, 32 and 22 such triangles, respectively. The key is to choose the eight points so that six of them already give at least nine triangles. A geometric case analysis rules out every such chain, including a family where a point can move continuously.",
     "reading": "Max Marquardt’s configuration above has 60 triangles of area one. The shaded triangle has a vertical base of length two and a height of one. Multiplying every horizontal coordinate by A scales all areas by A, so the same construction works for any prescribed positive area. His table gave a range of 60 to 66. The contribution here is the matching upper bound of 60.",
     "verification": "EPAD rebuilt the Lean proof from source, checked its axioms, replayed it in a fresh kernel and independently recounted the example. The reviewers also derived g(11) = 60 using a copy of the definitions from Google DeepMind’s Formal Conjectures. A control that replaced 60 with 59 failed as expected. The review focused on the formal proof and did not check the written guide line by line.",
+    "lean": "4.32.0",
     "theorem": "Erdos1086.eleven_exact",
     "later": "In a separate contribution, Fernando Moreno Ruiz obtained an upper bound of 64 by a different argument and proved that every ten-point configuration attaining 48 triangles is an affine image of a single example.",
     "references": [
       ["Max Marquardt · Earlier bounds for small sets", "https://github.com/incrediblecrab/armchair-mathematics/blob/76e191117130441805a5d3f68c1e4c34c4b7c325/results/erdos-1086/notes.md#L177-L203"],
       ["Max Marquardt · Coordinates of the eleven points", "https://github.com/incrediblecrab/armchair-mathematics/blob/76e191117130441805a5d3f68c1e4c34c4b7c325/results/erdos-1086/results/small_n.json#L375-L425"],
       ["EPAD · How the eleven-point proof works", "https://erdosproblemaday.com/day/1086-eleven-points-at-most-sixty-equal-area-triangles-lean"],
-      ["Iban Ameztoy · Lean 4.32.0 sources, proof guide and checks (ZIP, 250 KiB)", "https://github.com/pw/erdosproblemaday-verification/raw/main/1086/ameztoy-eleven-points-sixty/author-package/Erdos1086-Exact11-EN.zip"],
+      ["Iban Ameztoy · Eleven-point Lean 4.32.0 sources, proof guide and checks (ZIP, 250 KiB)", "https://github.com/pw/erdosproblemaday-verification/raw/main/1086/ameztoy-eleven-points-sixty/author-package/Erdos1086-Exact11-EN.zip"],
       ["EPAD · Statement comparison, verification logs and recount", "https://github.com/pw/erdosproblemaday-verification/tree/main/1086/ameztoy-eleven-points-sixty"],
       ["Fernando Moreno Ruiz · Ten-point classification and the bound of 64", "https://erdosproblemaday.com/submission/ggcd2g"]
     ],
@@ -39,6 +70,7 @@
     "method": "Choose 37 disjoint intervals within [N/7, N). In each one, keep integers in selected residue classes. The choices in different intervals work together. Places left empty to avoid a pair sum can also absorb a triple sum. A final deletion step handles runs across interval boundaries.",
     "reading": "The fraction is about 0.54864. The estimate allows a loss of 2,401 for rounding and 1,499 for deletions. The leading coefficient increases from 151247/276480 in cakirmert’s 28-interval construction, with a larger fixed loss. For small N the displayed bound can be negative.",
     "verification": "EPAD rebuilt the Lean proof and ran separate numerical checks. The local proof covers every N. A second computation enumerated the overlapping residue patterns and checked the count. The written argument also accounts for deletions caused by runs crossing interval boundaries.",
+    "lean": "4.32.0",
     "theorem": "Erdos867.lower",
     "later": "EPAD also published a bound by Jordi Lores with OpenAI Codex that gives a larger leading coefficient for the finite extremal function.",
     "references": [
@@ -63,6 +95,7 @@
     "method": "Mark the positions forced to stay empty by pair and triple sums. Look at seven adjacent integer positions at a time. Their pattern, together with the residue modulo six, determines a local score. A bounded potential on six-position overlaps controls the accumulated error after reciprocal weighting.",
     "reading": "Each entry contributes its reciprocal, so smaller entries count more. The logarithm is natural. The estimate lowers the coefficient from DotCSV’s 9/14 to 730/1149. Yi Yu bounded upper logarithmic density by 137/215 under weaker restrictions. With four-term sums excluded as well, Yu’s earlier bound of 0.6328503976 already applies to the original problem.",
     "verification": "EPAD checked the written transfer argument and repeated the finite calculation with a separate program. The project later formalized the complete interval inequality in Lean. EPAD’s review covered the written proof and certificate only.",
+    "lean": "4.32.0",
     "theorem": "Erdos839.Bridge.logarithmic_bound",
     "later": "EPAD also published a bound by Jordi Lores with OpenAI Codex that gives a smaller leading coefficient under the same pair and triple restriction.",
     "references": [
