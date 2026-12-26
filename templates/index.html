@@ -17,10 +17,25 @@
     </figcaption>
   </figure>
 </section>
-<section id="results" class="section">
-  <div class="heading"><h2>Published results <sup>[$count]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day $external</a></div>
+<section id="results" class="section" aria-labelledby="results-title">
+  <div class="heading">
+    <div>
+      <h2 id="results-title">Published results</h2>
+      <p class="overview"><span><strong>$results</strong> verified results across <strong>$problems</strong> problems</span>
+        <a href="#journal">Latest review <b>$latest</b></a></p>
+    </div>
+    <fieldset class="view-choice">
+      <legend>Result layout</legend>
+      <label><input type="radio" name="view" value="cards" checked><span>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="1.5" width="5" height="5" rx=".8"/><rect x="9.5" y="1.5" width="5" height="5" rx=".8"/><rect x="1.5" y="9.5" width="5" height="5" rx=".8"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>
+        Cards</span></label>
+      <label><input type="radio" name="view" value="list"><span>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 3h.3M5.5 3h9M1.5 8h.3M5.5 8h9M1.5 13h.3M5.5 13h9"/></svg>
+        List</span></label>
+    </fieldset>
+  </div>
   <div class="cards">$cards</div>
-  <p class="caption">VERIFIED is EPAD’s AI review verdict on each stated result. The linked notes explain what was checked.</p>
+  <p class="caption"><a href="https://erdosproblemaday.com/">Erdős Problem a Day $external</a> uses AI to review each contribution. VERIFIED applies to the stated result. For <a href="1086.html">#1086</a>, two reviews cover eleven and twelve points separately. The general growth question remains open.</p>
 </section>
 <section id="lab" class="section split">
   <div>

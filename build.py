@@ -59,6 +59,10 @@ def page(path, title, description, body):
                     title=escape(title), description=escape(description), body=body)
 
 
+def display_date(iso_date):
+    return date.fromisoformat(iso_date).strftime("%d %b %Y").lstrip("0")
+
+
 def generate():
     rows = sorted(json.loads(Path("records.json").read_text(encoding="utf-8")),
                   key=lambda r: r["published"], reverse=True)
@@ -69,7 +73,7 @@ def generate():
     for row in rows:
         r = {k: escape(str(v)) for k, v in row.items()}
         n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
-        day = date.fromisoformat(published).strftime("%d %b %Y").lstrip("0")
+        day = display_date(published)
         path = f"{n}.html"
         diagram = figures.example1086(row["points"]) if n == "1086" else ""
         anchor = row.get("anchor", "")
@@ -101,6 +105,7 @@ def generate():
     <article class="card" id="result-{n}{suffix}">
       <div class="meta"><span class="number">#{n}</span><span class="category">{r["category"]}</span>{badge}</div>
       <h3><a href="{path}">{title}</a></h3>
+      <time datetime="{published}">{day}</time>
       <p>{r["summary"]}</p>{equation}
       <div class="cardfoot"><a class="read" href="{path}" aria-label="Read the note on problem {n} · {title}">Read note <span>→</span></a>
       <a class="review" href="{review}" aria-label="EPAD review of problem {n} · {title}">EPAD review {ARROW}</a></div>
@@ -108,7 +113,8 @@ def generate():
         journal.append(f"""
     <li><time datetime="{published}">{day}</time>
       <h3><a href="{path}">#{n} · {title} <span>→</span></a></h3><p>{r["journal"]}</p></li>""")
-        table.append(f'| [#{n}](https://www.erdosproblems.com/{n}) | [{title}]({SITE}{path}) | {day} | [VERIFIED]({review}) |')
+        scope = "Exact value" if diagram else "Partial result"
+        table.append(f'| [#{n}](https://www.erdosproblems.com/{n}) | [{title}]({SITE}{path}) | {scope} | {day} | [VERIFIED]({review}) |')
         entries.append(f"""  <entry>
     <title>#{n} · {title}</title><id>{SITE}{path}</id><link href="{SITE}{path}"/>
     <updated>{published}T00:00:00Z</updated><summary>{r["journal"]}</summary>
@@ -118,8 +124,10 @@ def generate():
             "1086.html", "Erdős #1086 · Equal-area triangles on eleven and twelve points",
             "The exact maxima are 60 for eleven points and 74 for twelve. The general growth question remains open.",
             geometry["eleven"] + geometry["twelve"])
-    files[Path("README.md")] = template("README.md", rows="\n".join(table))
-    body = template("index.html", cards="".join(cards), timeline="".join(journal), count=f"{len(rows):02d}")
+    overview = dict(results=len(rows), problems=len({row["problem"] for row in rows}),
+                    latest=display_date(rows[0]["published"]))
+    files[Path("README.md")] = template("README.md", rows="\n".join(table), **overview)
+    body = template("index.html", cards="".join(cards), timeline="".join(journal), **overview)
     files[Path("docs/index.html")] = page("", "The Erdős Notebook · Iban Ameztoy",
         "Published partial results on Erdős problems, with interactive examples, formal verification notes and public reviews.", body)
     files[Path("docs/feed.xml")] = f"""<?xml version="1.0" encoding="utf-8"?>

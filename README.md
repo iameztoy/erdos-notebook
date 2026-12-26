@@ -2,23 +2,25 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-Which integers can be written as sums of powers of four bases? Can two numbers give the same answer when each is multiplied by the sum of its divisors? How many triangles of equal area can eleven or twelve points determine? These notes also explore additive energy in cyclic groups, consecutive sums and the growth of reciprocal sums.
+**7 verified results across 6 Erdős problems** · [Latest review · 26 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+
+Explore sums of powers, divisor sums, additive energy, equal-area triangles and consecutive sums. The [online index](https://iameztoy.github.io/erdos-notebook/#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
 ## Published results
 
-| Problem | Contribution | Published | Review |
-| --- | --- | --- | --- |
-| [#124](https://www.erdosproblems.com/124) | [The last gap in sums of powers of four bases](https://iameztoy.github.io/erdos-notebook/124.html) | 26 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/va8fx0) |
-| [#1060](https://www.erdosproblems.com/1060) | [When a large prime changes the solution count](https://iameztoy.github.io/erdos-notebook/1060.html) | 26 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/9b8rfz) |
-| [#1192](https://www.erdosproblems.com/1192) | [Additive energy with prescribed factor sizes](https://iameztoy.github.io/erdos-notebook/1192.html) | 26 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/m2c06h) |
-| [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on twelve points](https://iameztoy.github.io/erdos-notebook/1086.html#twelve) | 25 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/0lw120) |
-| [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on eleven points](https://iameztoy.github.io/erdos-notebook/1086.html) | 24 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/pe8poh) |
-| [#867](https://www.erdosproblems.com/867) | [A 37-interval construction](https://iameztoy.github.io/erdos-notebook/867.html) | 22 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/sw6jhv) |
-| [#839](https://www.erdosproblems.com/839) | [An upper bound on reciprocal sums](https://iameztoy.github.io/erdos-notebook/839.html) | 21 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/yf4s68) |
+| Problem | Contribution | Scope | Published | EPAD review |
+| --- | --- | --- | --- | --- |
+| [#124](https://www.erdosproblems.com/124) | [The last gap in sums of powers of four bases](https://iameztoy.github.io/erdos-notebook/124.html) | Partial result | 26 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/va8fx0) |
+| [#1060](https://www.erdosproblems.com/1060) | [When a large prime changes the solution count](https://iameztoy.github.io/erdos-notebook/1060.html) | Partial result | 26 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/9b8rfz) |
+| [#1192](https://www.erdosproblems.com/1192) | [Additive energy with prescribed factor sizes](https://iameztoy.github.io/erdos-notebook/1192.html) | Partial result | 26 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/m2c06h) |
+| [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on twelve points](https://iameztoy.github.io/erdos-notebook/1086.html#twelve) | Exact value | 25 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/0lw120) |
+| [#1086](https://www.erdosproblems.com/1086) | [Equal-area triangles on eleven points](https://iameztoy.github.io/erdos-notebook/1086.html) | Exact value | 24 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/pe8poh) |
+| [#867](https://www.erdosproblems.com/867) | [A 37-interval construction](https://iameztoy.github.io/erdos-notebook/867.html) | Partial result | 22 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/sw6jhv) |
+| [#839](https://www.erdosproblems.com/839) | [An upper bound on reciprocal sums](https://iameztoy.github.io/erdos-notebook/839.html) | Partial result | 21 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/yf4s68) |
 
 For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
-VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
+VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. Each review counts once. The two reviews for [#1086](https://iameztoy.github.io/erdos-notebook/1086.html) share a single problem page. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
 ## Reproduce the finite check for #839
 

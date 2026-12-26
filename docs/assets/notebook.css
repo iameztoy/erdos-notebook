@@ -67,7 +67,20 @@ figcaption b{font-weight:500;color:var(--red);margin-right:9px;text-transform:up
 #results{padding-top:37px}
 .heading,.cardfoot,.bottom{justify-content:space-between;gap:18px}
 .heading{margin-bottom:26px}
-.heading .textlink{font-size:.945rem}
+.overview{display:flex;align-items:baseline;gap:4px 16px;flex-wrap:wrap;font-size:.95rem;margin-top:8px}
+.overview strong,.overview b{font-weight:620;color:var(--teal)}
+.overview b{margin-left:4px}
+.overview a{border-left:1px solid #bcc9be;padding-left:16px;line-height:1.15}
+.overview a:hover b{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.view-choice,.card>time{display:none}
+@supports selector(:has(input:checked)){
+  .view-choice{display:flex;flex-shrink:0;gap:2px;background:#eef0e9;border:1px solid #cbd4c8;padding:3px;border-radius:10px}
+}
+.view-choice legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.view-choice span{display:flex;align-items:center;justify-content:center;gap:8px;padding:0 15px;min-height:39px;background:none;font-size:.92rem}
+.view-choice input{inset:0;width:100%;height:100%;margin:0}
+.view-choice label:hover span{color:var(--teal);background:var(--paper)}
+.view-choice input:checked+span{background:var(--teal);color:white;box-shadow:none}
 h2{font-size:clamp(2rem,3.15vw,2.85rem)}
 sup{font-size:.875rem;vertical-align:super;letter-spacing:0;color:var(--red);margin-left:.22em}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
@@ -92,6 +105,24 @@ math{font-family:"STIX Two Math","Cambria Math",math}
 .cardfoot{padding-top:18px;border-top:1px solid var(--line)}
 .review{font-weight:530;color:var(--muted);font-size:.92rem}
 .caption{margin-top:19px;color:var(--muted);font-size:.93rem}
+.caption a{color:var(--teal);font-weight:580}
+.caption a:hover{color:var(--red)}
+.caption svg{width:13px;height:13px;vertical-align:-1px}
+/* Keep the same links in both layouts, including when scripts are disabled. */
+#results:has([value="list"]:checked) .cards{display:block;border-top:1px solid #bdc7ba}
+#results:has([value="list"]:checked) .card{
+  display:grid;grid-template-columns:4.7rem 1fr 8.5rem 7rem auto;align-items:center;gap:16px;
+  padding:18px 4px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none
+}
+#results:has([value="list"]:checked) .card:hover{background:#f1f3eb}
+#results:has([value="list"]:checked) :is(.meta,.cardfoot){display:contents}
+#results:has([value="list"]:checked) .card :is(.category,.equation,p,.read){display:none}
+#results:has([value="list"]:checked) .number{font-size:1.45rem}
+#results:has([value="list"]:checked) .card h3{grid-area:1/2;font-size:1.3rem;letter-spacing:-.03em;line-height:1.3;margin:0}
+#results:has([value="list"]:checked) .badge{grid-area:1/3;justify-self:start;margin:0}
+#results:has([value="list"]:checked) .card time{display:block;grid-area:1/4;font-size:.77rem;letter-spacing:.015em}
+#results:has([value="list"]:checked) .review{grid-area:1/5;justify-self:end;padding-block:6px;color:var(--teal)}
+#results:has([value="list"]:checked) .review:hover{color:var(--red)}
 .split{display:grid;grid-template-columns:.87fr 1.13fr;gap:9%}
 .split h2{margin:15px 0 23px}
 .split>div>p:not(.eyebrow),.prose{font-size:1.08rem}
@@ -163,6 +194,13 @@ aside{font-size:.95rem;color:var(--muted)}
   label span{font-size:.83rem}#knot{height:34vw}
 }
 @media(max-width:810px){
+  #results:has([value="list"]:checked) .card{grid-template-columns:1fr auto;gap:9px 5px;padding:17px 0}
+  #results:has([value="list"]:checked) .card h3{grid-area:2/1/3/-1;font-size:1.29rem}
+  #results:has([value="list"]:checked) .badge{grid-area:3/1}
+  #results:has([value="list"]:checked) .card time{grid-area:1/2;justify-self:end}
+  #results:has([value="list"]:checked) .review{grid-area:3/2}
+  .overview{display:block}
+  .overview a{display:block;border-left:0;padding:0;margin-top:5px;width:fit-content}
   .hero{grid-template-columns:1.06fr .94fr;gap:0}
   .plate{margin-left:0}.buttons{gap:14px}.buttons .action,.buttons .textlink{font-size:.84rem;gap:6px}
   .intro h1{font-size:9vw}.round{width:34px;height:34px}figcaption{gap:10px;font-size:.73rem}
@@ -184,7 +222,8 @@ aside{font-size:.95rem;color:var(--muted)}
   .buttons,.notelinks{margin-top:22px;gap:22px}.buttons .action,.buttons .textlink{font-size:.91rem;gap:9px}
   .plate{width:min(100%,420px);justify-self:center}#knot{height:clamp(220px,67vw,295px)}
   figcaption{font-size:.745rem;gap:15px;margin-top:8px}.round{width:38px;height:38px}
-  .heading{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:20px}.heading .textlink{font-size:.91rem}
+  .heading{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:20px}
+  .overview{font-size:.92rem}.view-choice{width:100%}.view-choice label{flex:1}
   #results{padding-top:27px}.cards{grid-template-columns:1fr;gap:18px}.card{padding:22px}
   .category{display:inline}.card h3{font-size:1.55rem}.card p{font-size:1rem}
   .equation{font-size:clamp(1rem,4.7vw,1.35rem)}.statement .equation{font-size:clamp(1rem,4.65vw,1.4rem)}
@@ -210,7 +249,7 @@ aside{font-size:.95rem;color:var(--muted)}
   .read,.review,.bottom a{font-size:.85rem}nav{font-size:.835rem}
 }
 @media print{
-  nav,.buttons,.gh,.plate,.round,.bottom,.labtools,footer,#lab,.back{display:none}
+  nav,.buttons,.gh,.plate,.round,.bottom,.labtools,footer,#lab,.back,.view-choice{display:none}
   .hero,.split,.cards{display:block}.wrap{width:100%}.hero{padding:30px 0}.intro h1{font-size:50pt}
   .section,.note{padding:22px 0}.card,.statement,.timeline li{break-inside:avoid}
   .card{margin-bottom:15px}.action{color:inherit;background:none;padding:0}

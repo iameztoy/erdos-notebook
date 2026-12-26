@@ -2,17 +2,19 @@
 
 **[Open the notebook ↗]($site)** · [Play with consecutive sums](${site}#lab) · [Publication journal](${site}#journal) · [MathMining profile]($profile)
 
-Which integers can be written as sums of powers of four bases? Can two numbers give the same answer when each is multiplied by the sum of its divisors? How many triangles of equal area can eleven or twelve points determine? These notes also explore additive energy in cyclic groups, consecutive sums and the growth of reciprocal sums.
+**$results verified results across $problems Erdős problems** · [Latest review · $latest](${site}#journal)
+
+Explore sums of powers, divisor sums, additive energy, equal-area triangles and consecutive sums. The [online index](${site}#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
 ## Published results
 
-| Problem | Contribution | Published | Review |
-| --- | --- | --- | --- |
+| Problem | Contribution | Scope | Published | EPAD review |
+| --- | --- | --- | --- | --- |
 $rows
 
 For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
-VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
+VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. Each review counts once. The two reviews for [#1086](${site}1086.html) share a single problem page. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
 ## Reproduce the finite check for #839
 
