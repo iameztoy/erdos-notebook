@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗]($site)** · [Play with consecutive sums](${site}#lab) · [Publication journal](${site}#journal) · [MathMining profile]($profile)
 
-How often must sums agree in a finite cyclic group? How many triangles with the same positive area can eleven or twelve points determine? These notes also explore consecutive sums and the growth of reciprocal sums.
+Can two numbers give the same answer when each is multiplied by the sum of its divisors? How many triangles of equal area can eleven or twelve points determine? These notes also explore additive energy in cyclic groups, consecutive sums and the growth of reciprocal sums.
 
 ## Published results
 
@@ -10,7 +10,7 @@ How often must sums agree in a finite cyclic group? How many triangles with the 
 | --- | --- | --- | --- |
 $rows
 
-The #1192 estimate concerns cyclic groups of prime-power order. The infinite additive-basis question remains open. The two entries for #1086 give exact values for fixed numbers of points. The general growth problem remains open.
+The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
 VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 

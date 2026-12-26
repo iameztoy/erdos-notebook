@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #1060 · When a large prime changes the solution count</title>
+  <meta name="description" content="Multiply a number by the sum of its divisors. Two different inputs can give the same answer. When does scaling the target create extra solutions?">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/1060.html">
+  <meta property="og:title" content="Erdős #1060 · When a large prime changes the solution count">
+  <meta property="og:description" content="Multiply a number by the sum of its divisors. Two different inputs can give the same answer. When does scaling the target create extra solutions?">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/1060.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #1060</span><time datetime="2026-12-26">26 Dec 2026</time></div>
+  <h1>When a large prime changes the solution count</h1>
+  <p class="deck">Multiply a number by the sum of its divisors. Two different inputs can give the same answer. When does scaling the target create extra solutions?</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/9b8rfz">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/1060">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Let σ(k) denote the sum of all positive divisors of k, including k itself. Write h(k) = kσ(k). For any positive integer n and any prime q &gt; n² + 2n, consider the positive integer solutions of</p>
+      <div class="equation"><math display="block" aria-label="h(k) = nq(q + 1)"><mi>h</mi><mo>(</mo><mi>k</mi><mo>)</mo><mo>=</mo><mi>n</mi><mi>q</mi><mo>(</mo><mi>q</mi><mo>+</mo><mn>1</mn><mo>)</mo></math></div>
+    </div>
+    <p>First take k = qx for every positive integer x with h(x) = n. If q is a Mersenne prime, meaning q = 2ᵃ⁺¹ − 1 for an integer a ≥ 1, also take k = 2ᵃd for every odd positive integer d with h(d) = 2n. The two lists are disjoint. The second can be empty. There are no other solutions.</p>
+    <h2>The idea</h2><p>The proof separates multiples of q from the other inputs. For example, take n = 6 and q = 127. Since h(2) = 6, the first list gives 127 × 2 = 254. Here 127 = 2⁷ − 1 and h(3) = 12, so the second list gives 2⁶ × 3 = 192. Both inputs produce 97,536.</p>
+    <h2>What this answers</h2><p>Scott Duke Kominers showed how coprime multiplication carries old solutions to a new target. Mąkowski used Mersenne primes to construct examples, and csjune gave exact counts for a family of such products. The classification here accounts for every additional solution for every n and every prime above the stated threshold.</p><p>It follows that any number of solutions that occurs, including zero, recurs at arbitrarily large targets. Whether every positive count occurs is a separate question. Both growth questions in Erdős #1060 remain open.</p>
+    <h2>Verification</h2><p>EPAD’s AI reviewer rebuilt the Lean proof, audited the axioms, replayed it in a fresh kernel and derived an independently worded version of the result. The reviewer also checked two written arguments and tested the classification by direct enumeration for 2,585 pairs of n and q.</p>
+    <p>The local Lean 4.35.0 theorem is <code>Lift1060.classify</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/1060">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/1060">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/9b8rfz">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://scottkom.com/assets/articles/Kominers_ksigmak.pdf#page=7">Scott Duke Kominers · Coprime multiplication and Mąkowski’s construction, Remark 4.2 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/lefttosolve2/open-math-agents/blob/75f162e494c179df451d305832bd14f8970bd9e5/reductions/oeis-a212490.R1.lean#L304-L535">csjune · Exact counts for Mąkowski’s family <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://cs.uwaterloo.ca/journals/JIS/VOL26/Pongsriiam/pong43.pdf#page=19">Noppakaew and Pongsriiam · Which counts occur? Question 28 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://hexagonmath.org/pdf/2612.07858v1#page=2">Vamshi Jandhyala · Related work on collisions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

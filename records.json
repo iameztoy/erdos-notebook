@@ -1,5 +1,30 @@
 [
   {
+    "problem": 1060,
+    "published": "2026-12-26",
+    "review": "https://erdosproblemaday.com/submission/9b8rfz",
+    "title": "When a large prime changes the solution count",
+    "category": "Number theory",
+    "summary": "Multiply a number by the sum of its divisors. Two different inputs can give the same answer. When does scaling the target create extra solutions?",
+    "statement": "Let σ(k) denote the sum of all positive divisors of k, including k itself. Write h(k) = kσ(k). For any positive integer n and any prime q > n² + 2n, consider the positive integer solutions of",
+    "formula": "h(k) = nq(q + 1)",
+    "math": "<mi>h</mi><mo>(</mo><mi>k</mi><mo>)</mo><mo>=</mo><mi>n</mi><mi>q</mi><mo>(</mo><mi>q</mi><mo>+</mo><mn>1</mn><mo>)</mo>",
+    "reading": "First take k = qx for every positive integer x with h(x) = n. If q is a Mersenne prime, meaning q = 2ᵃ⁺¹ − 1 for an integer a ≥ 1, also take k = 2ᵃd for every odd positive integer d with h(d) = 2n. The two lists are disjoint. The second can be empty. There are no other solutions.",
+    "method": "The proof separates multiples of q from the other inputs. For example, take n = 6 and q = 127. Since h(2) = 6, the first list gives 127 × 2 = 254. Here 127 = 2⁷ − 1 and h(3) = 12, so the second list gives 2⁶ × 3 = 192. Both inputs produce 97,536.",
+    "scope": "Scott Duke Kominers showed how coprime multiplication carries old solutions to a new target. Mąkowski used Mersenne primes to construct examples, and csjune gave exact counts for a family of such products. The classification here accounts for every additional solution for every n and every prime above the stated threshold.",
+    "later": "It follows that any number of solutions that occurs, including zero, recurs at arbitrarily large targets. Whether every positive count occurs is a separate question. Both growth questions in Erdős #1060 remain open.",
+    "verification": "EPAD’s AI reviewer rebuilt the Lean proof, audited the axioms, replayed it in a fresh kernel and derived an independently worded version of the result. The reviewer also checked two written arguments and tested the classification by direct enumeration for 2,585 pairs of n and q.",
+    "lean": "4.35.0",
+    "theorem": "Lift1060.classify",
+    "references": [
+      ["Scott Duke Kominers · Coprime multiplication and Mąkowski’s construction, Remark 4.2", "https://scottkom.com/assets/articles/Kominers_ksigmak.pdf#page=7"],
+      ["csjune · Exact counts for Mąkowski’s family", "https://github.com/lefttosolve2/open-math-agents/blob/75f162e494c179df451d305832bd14f8970bd9e5/reductions/oeis-a212490.R1.lean#L304-L535"],
+      ["Noppakaew and Pongsriiam · Which counts occur? Question 28", "https://cs.uwaterloo.ca/journals/JIS/VOL26/Pongsriiam/pong43.pdf#page=19"],
+      ["Vamshi Jandhyala · Related work on collisions", "https://hexagonmath.org/pdf/2612.07858v1#page=2"]
+    ],
+    "journal": "EPAD verified the complete list of solutions when the target n is multiplied by q(q + 1) for any prime q > n² + 2n. An extra family can appear for Mersenne primes. The two growth questions remain open."
+  },
+  {
     "problem": 1192,
     "published": "2026-12-26",
     "review": "https://erdosproblemaday.com/submission/m2c06h",

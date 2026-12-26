@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-26T00:00:00Z</updated>
   <entry>
+    <title>#1060 · When a large prime changes the solution count</title><id>https://iameztoy.github.io/erdos-notebook/1060.html</id><link href="https://iameztoy.github.io/erdos-notebook/1060.html"/>
+    <updated>2026-12-26T00:00:00Z</updated><summary>EPAD verified the complete list of solutions when the target n is multiplied by q(q + 1) for any prime q &gt; n² + 2n. An extra family can appear for Mersenne primes. The two growth questions remain open.</summary>
+  </entry>
+  <entry>
     <title>#1192 · Additive energy with prescribed factor sizes</title><id>https://iameztoy.github.io/erdos-notebook/1192.html</id><link href="https://iameztoy.github.io/erdos-notebook/1192.html"/>
     <updated>2026-12-26T00:00:00Z</updated><summary>EPAD verified two-sided bounds for the minimum additive energy of a union in a cyclic group of prime-power order, for every admissible choice of factor sizes. The infinite question remains open.</summary>
   </entry>
