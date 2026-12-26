@@ -1,5 +1,42 @@
 [
   {
+    "problem": 124,
+    "published": "2026-12-26",
+    "review": "https://erdosproblemaday.com/submission/va8fx0",
+    "title": "The last gap in sums of powers of four bases",
+    "category": "Number theory",
+    "summary": "For 91 choices of four bases, every integer from 880 onward is a sum of their powers. Just one choice misses 879.",
+    "statement": "Take four distinct integer bases D, each at least 3. Require the reciprocal sum below to reach 1, but to fall below 1 whenever a base is removed.",
+    "formula": "∑ over u in D of 1/(u − 1) ≥ 1",
+    "math": "<munder><mo>∑</mo><mrow><mi>u</mi><mo>∈</mo><mi>D</mi></mrow></munder><mfrac><mn>1</mn><mrow><mi>u</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>≥</mo><mn>1</mn>",
+    "reading": "There are 91 such sets, six with reciprocal sum exactly 1. Form a finite sum of powers uᵉ, using a base u from D and an integer exponent e ≥ 1. Each pair (u, e) may be used once. Equal values from different bases can both appear. All 91 sets represent every integer at least 880. Only {3, 4, 9, 12} fails to represent 879.",
+    "method": "First find a whole interval of attainable sums. Adding a new power produces a translated copy of the interval. When the copies overlap or touch, they cover a longer interval without gaps. Estimates for the remaining powers ensure that this process continues indefinitely. The six cases of equality require extra care to control how close certain powers can be.",
+    "scope": "For {3, 5, 7, 13}, Burr, Erdős, Graham and Li printed 111 as the last gap. But 111 = 3⁴ + 5² + 5. The last gap is 112, as Trevor conjectured in 2021.",
+    "later": "Earlier work by rolottr included 19 of the 91 sets. This result gives the last gap for every set in the stated class and the best common threshold. It leaves the general question with other bases or starting exponents open.",
+    "verification": "EPAD’s AI reviewer rebuilt the Lean proof, audited its axioms and replayed the proof in a fresh kernel. The reviewer derived a separately stated version of the result, independently recomputed all 91 last gaps and checked that three altered claims failed.",
+    "lean": "4.35.0",
+    "theorem": "AllQ124.sharp",
+    "references": [
+      [
+        "Burr, Erdős, Graham and Li · The positive-exponent question and the example on page 137",
+        "https://www.impan.pl/shop/en/publication/transaction/download/product/109048?download.pdf#page=5"
+      ],
+      [
+        "Trevor · Proposed omissions for bases 3, 5, 7 and 13, February 2021 update",
+        "https://math.stackexchange.com/questions/3990553/can-all-naturals-can-be-expressed-as-sums-of-prime-powers-of-3-5-7-13"
+      ],
+      [
+        "rolottr · Earlier thresholds for 19 four-base sets",
+        "https://github.com/rolottr/erdos-124-4base-thresholds/tree/13f356ea04526ae2d5203d0b6a42ab34ff0f7c4b"
+      ],
+      [
+        "EPAD · Earlier review of three-base cases",
+        "https://erdosproblemaday.com/submission/pfzbym"
+      ]
+    ],
+    "journal": "EPAD verified the last missing sum for each of 91 minimal four-base sets with positive exponents. Every integer from 880 onward is represented. The set {3, 4, 9, 12} alone misses 879."
+  },
+  {
     "problem": 1060,
     "published": "2026-12-26",
     "review": "https://erdosproblemaday.com/submission/9b8rfz",

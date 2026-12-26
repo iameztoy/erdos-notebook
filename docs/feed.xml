@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-26T00:00:00Z</updated>
   <entry>
+    <title>#124 · The last gap in sums of powers of four bases</title><id>https://iameztoy.github.io/erdos-notebook/124.html</id><link href="https://iameztoy.github.io/erdos-notebook/124.html"/>
+    <updated>2026-12-26T00:00:00Z</updated><summary>EPAD verified the last missing sum for each of 91 minimal four-base sets with positive exponents. Every integer from 880 onward is represented. The set {3, 4, 9, 12} alone misses 879.</summary>
+  </entry>
+  <entry>
     <title>#1060 · When a large prime changes the solution count</title><id>https://iameztoy.github.io/erdos-notebook/1060.html</id><link href="https://iameztoy.github.io/erdos-notebook/1060.html"/>
     <updated>2026-12-26T00:00:00Z</updated><summary>EPAD verified the complete list of solutions when the target n is multiplied by q(q + 1) for any prime q &gt; n² + 2n. An extra family can appear for Mersenne primes. The two growth questions remain open.</summary>
   </entry>

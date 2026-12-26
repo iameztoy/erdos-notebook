@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗]($site)** · [Play with consecutive sums](${site}#lab) · [Publication journal](${site}#journal) · [MathMining profile]($profile)
 
-Can two numbers give the same answer when each is multiplied by the sum of its divisors? How many triangles of equal area can eleven or twelve points determine? These notes also explore additive energy in cyclic groups, consecutive sums and the growth of reciprocal sums.
+Which integers can be written as sums of powers of four bases? Can two numbers give the same answer when each is multiplied by the sum of its divisors? How many triangles of equal area can eleven or twelve points determine? These notes also explore additive energy in cyclic groups, consecutive sums and the growth of reciprocal sums.
 
 ## Published results
 
@@ -10,7 +10,7 @@ Can two numbers give the same answer when each is multiplied by the sum of its d
 | --- | --- | --- | --- |
 $rows
 
-The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
+For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
 VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
