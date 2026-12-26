@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗]($site)** · [Play with consecutive sums](${site}#lab) · [Publication journal](${site}#journal) · [MathMining profile]($profile)
 
-How many triangles with the same positive area can eleven or twelve points determine? How large can a set of integers be if no sum of two or more consecutive members lies in the set? These notes explore both questions and the growth of reciprocal sums.
+How often must sums agree in a finite cyclic group? How many triangles with the same positive area can eleven or twelve points determine? These notes also explore consecutive sums and the growth of reciprocal sums.
 
 ## Published results
 
@@ -10,7 +10,9 @@ How many triangles with the same positive area can eleven or twelve points deter
 | --- | --- | --- | --- |
 $rows
 
-The two entries for #1086 give exact values for fixed numbers of points. The general growth problem remains open. VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
+The #1192 estimate concerns cyclic groups of prime-power order. The infinite additive-basis question remains open. The two entries for #1086 give exact values for fixed numbers of points. The general growth problem remains open.
+
+VERIFIED is the assessment of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. The notes link to the original questions, previous work, stronger bounds and the review scope. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
 ## Reproduce the finite check for #839
 

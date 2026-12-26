@@ -85,7 +85,7 @@ h3{font-size:clamp(1.45rem,2.1vw,1.95rem);font-weight:530;letter-spacing:-.04em}
 .points{width:min(70%,206px);margin:7px 0 14px}
 @media(min-width:701px){
   .card:first-child:nth-last-child(odd){display:grid;grid-column:1/-1;grid-template-columns:1fr 1fr;column-gap:5%}
-  .card:first-child:nth-last-child(odd) .equation{grid-column:2;grid-row:1/5;margin:0;align-content:center;font-size:1.75rem}
+  .card:first-child:nth-last-child(odd) .equation{grid-column:2;grid-row:1/5;margin:0;align-content:center;font-size:clamp(1.15rem,2.85vw,1.75rem)}
   .card:first-child:nth-last-child(odd) p{margin-bottom:20px}
 }
 math{font-family:"STIX Two Math","Cambria Math",math}

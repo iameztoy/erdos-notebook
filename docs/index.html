@@ -29,7 +29,7 @@
   <div class="intro">
     <p class="eyebrow">Mathematical research</p>
     <h1 id="title">The Erdős<br><em>Notebook<span>.</span></em></h1>
-    <p class="deck">Exploring Paul Erdős’s questions about equal-area triangles and consecutive sums, with formal proofs in Lean.</p>
+    <p class="deck">Exploring Erdős problems through additive energy, equal-area triangles and consecutive sums, with formal proofs in Lean.</p>
     <div class="buttons"><a class="action" href="#results">Explore results <span aria-hidden="true">↓</span></a><a class="textlink" href="https://mathmining.xyz/m/iban-ameztoy/">MathMining profile <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
   </div>
   <figure class="plate">
@@ -45,8 +45,15 @@
   </figure>
 </section>
 <section id="results" class="section">
-  <div class="heading"><h2>Published results <sup>[04]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+  <div class="heading"><h2>Published results <sup>[05]</sup></h2><a class="textlink" href="https://erdosproblemaday.com/">Erdős Problem a Day <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
   <div class="cards">
+    <article class="card" id="result-1192">
+      <div class="meta"><span class="number">#1192</span><span class="category">Cyclic groups</span><span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span></div>
+      <h3><a href="1192.html">Additive energy with prescribed factor sizes</a></h3>
+      <p>Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?</p><div class="equation"><math display="block" aria-label="E_min ≍_r (∑_i N_i^(2r))/M + ∑_j p^(r−j) c_j^r"><msub><mi>E</mi><mi mathvariant="normal">min</mi></msub><msub><mo>≍</mo><mi>r</mi></msub><mfrac><mrow><msub><mo>∑</mo><mi>i</mi></msub><msup><msub><mi>N</mi><mi>i</mi></msub><mrow><mn>2</mn><mi>r</mi></mrow></msup></mrow><mi>M</mi></mfrac><mo>+</mo><msub><mo>∑</mo><mi>j</mi></msub><msup><mi>p</mi><mrow><mi>r</mi><mo>−</mo><mi>j</mi></mrow></msup><msup><msub><mi>c</mi><mi>j</mi></msub><mi>r</mi></msup></math></div>
+      <div class="cardfoot"><a class="read" href="1192.html" aria-label="Read the note on problem 1192 · Additive energy with prescribed factor sizes">Read note <span>→</span></a>
+      <a class="review" href="https://erdosproblemaday.com/submission/m2c06h" aria-label="EPAD review of problem 1192 · Additive energy with prescribed factor sizes">EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+    </article>
     <article class="card" id="result-1086-twelve">
       <div class="meta"><span class="number">#1086</span><span class="category">Plane geometry</span><span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified value</span></div>
       <h3><a href="1086.html#twelve">Equal-area triangles on twelve points</a></h3>
@@ -112,6 +119,8 @@
 <section id="journal" class="section split">
   <div><p class="eyebrow">Publication history</p><h2>Journal</h2><p>Entries follow the publication dates of the reviews. <a href="feed.xml">Subscribe via Atom</a>.</p></div>
   <ol class="timeline">
+    <li><time datetime="2026-12-26">26 Dec 2026</time>
+      <h3><a href="1192.html">#1192 · Additive energy with prescribed factor sizes <span>→</span></a></h3><p>EPAD verified two-sided bounds for the minimum additive energy of a union in a cyclic group of prime-power order, for every admissible choice of factor sizes. The infinite question remains open.</p></li>
     <li><time datetime="2026-12-25">25 Dec 2026</time>
       <h3><a href="1086.html#twelve">#1086 · Equal-area triangles on twelve points <span>→</span></a></h3><p>EPAD verified the maximum of 74 for twelve points. Its reviewer rebuilt all 423 Lean modules, recounted Marquardt’s example and independently checked the two final cases.</p></li>
     <li><time datetime="2026-12-24">24 Dec 2026</time>
@@ -130,8 +139,7 @@
     <details><summary>Earlier public discussions</summary>
       <p>These GitHub conversations are historical references. They are outside the verified result count.</p>
       <ul><li><a href="https://github.com/dotcsv/ErdosProblems/issues/1#issuecomment-7873715424">#839 · Separate discussion of the additive constant</a></li>
-      <li><a href="https://github.com/dotcsv/ErdosProblems/issues/2">#1170 · Archived discussion on colourings</a></li>
-      <li><a href="https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7873772743">#1192 · Comment in the community discussion</a></li></ul>
+      <li><a href="https://github.com/dotcsv/ErdosProblems/issues/2">#1170 · Archived discussion on colourings</a></li></ul>
     </details>
   </div>
 </section>

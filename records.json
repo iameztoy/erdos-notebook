@@ -1,5 +1,31 @@
 [
   {
+    "problem": 1192,
+    "published": "2026-12-26",
+    "review": "https://erdosproblemaday.com/submission/m2c06h",
+    "title": "Additive energy with prescribed factor sizes",
+    "category": "Cyclic groups",
+    "summary": "Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?",
+    "statement": "Fix integers r ≥ 2 and n ≥ 1 and a prime p. Write M = pⁿ. Prescribe r integer sizes 1 ≤ Nᵢ ≤ M whose product P is divisible by M. Choose sets Aᵢ in ℤ/Mℤ of sizes Nᵢ so that each residue occurs as a sum of one element from each set in exactly P/M ways. The sets may overlap. In their union B, count ordered pairs of ordered r-tuples with equal sums modulo M, allowing repetitions. This count is the additive energy of B. Such families exist, and the minimum energy over all of them is attained and satisfies",
+    "formula": "E_min ≍_r (∑_i N_i^(2r))/M + ∑_j p^(r−j) c_j^r",
+    "math": "<msub><mi>E</mi><mi mathvariant=\"normal\">min</mi></msub><msub><mo>≍</mo><mi>r</mi></msub><mfrac><mrow><msub><mo>∑</mo><mi>i</mi></msub><msup><msub><mi>N</mi><mi>i</mi></msub><mrow><mn>2</mn><mi>r</mi></mrow></msup></mrow><mi>M</mi></mfrac><mo>+</mo><msub><mo>∑</mo><mi>j</mi></msub><msup><mi>p</mi><mrow><mi>r</mi><mo>−</mo><mi>j</mi></mrow></msup><msup><msub><mi>c</mi><mi>j</mi></msub><mi>r</mi></msup>",
+    "reading": "The first sum runs over the r factors. For each factor, list Nᵢ × pʰ for all integers 0 ≤ h < vₚ(Nᵢ), where vₚ counts the factors of p in Nᵢ. Merge the lists, keeping duplicates. The second sum runs from j = 1 to n, with cⱼ the jth smallest entry. The symbol ≍ means that the minimum lies between two positive multiples of the displayed expression. Both constants depend only on r.",
+    "method": "The lists encode the cost of assigning base-p digits to the factors. A greedy assignment uses the n cheapest entries. The proof constructs sets with those assignments and bounds the energy of their union, matching the lower bound up to factors depending only on r.",
+    "scope": "Andrew MacKenzie used projections to give a lower bound for covers with constant multiplicity. Cinna Davis and OpenAI Codex gave a random-digit construction for exact factorizations when r divides n and p > r. The estimate here covers every allowed size vector, including p ≤ r and multiplicities greater than one.",
+    "later": "Martini’s cyclic three-basis problem minimizes a different quantity. The original infinite additive-basis question remains open.",
+    "verification": "EPAD’s AI reviewer rebuilt all 66 Lean modules, checked the axioms, replayed the proof in a fresh kernel and derived an independently worded statement from Energy1192.uniform_bounds. The reviewer also read the written proof and enumerated the exact minima for 90 size vectors with M ≤ 9.",
+    "lean": "4.35.0",
+    "theorem": "Energy1192.minimum_bounds",
+    "references": [
+      ["Andrew MacKenzie · Projection bound for constant covers", "https://github.com/xyzzyy/erdos-1192/blob/d9908cbb3146754e46fdc1c9b9a98f175d0f4eaa/paper/main.tex#L568-L628"],
+      ["Cinna Davis and OpenAI Codex · Exact factorizations", "https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-1192-square-mean-bases/EXACT-FACTORIZATIONS.md"],
+      ["Cinna Davis and OpenAI Codex · Random digit construction", "https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-1192-square-mean-bases/README.md#2-carry-compatible-random-digit-basis"],
+      ["Iban Ameztoy · Earlier AI-assisted statement and discussion", "https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7873772743"],
+      ["Martini · A different minimum for cyclic three-bases", "https://erdosproblemaday.com/submission/jdym82"]
+    ],
+    "journal": "EPAD verified two-sided bounds for the minimum additive energy of a union in a cyclic group of prime-power order, for every admissible choice of factor sizes. The infinite question remains open."
+  },
+  {
     "problem": 1086,
     "anchor": "twelve",
     "points": 12,

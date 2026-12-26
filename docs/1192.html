@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #1192 · Additive energy with prescribed factor sizes</title>
+  <meta name="description" content="Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/1192.html">
+  <meta property="og:title" content="Erdős #1192 · Additive energy with prescribed factor sizes">
+  <meta property="og:description" content="Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/1192.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #1192</span><time datetime="2026-12-26">26 Dec 2026</time></div>
+  <h1>Additive energy with prescribed factor sizes</h1>
+  <p class="deck">Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/m2c06h">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/1192">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Fix integers r ≥ 2 and n ≥ 1 and a prime p. Write M = pⁿ. Prescribe r integer sizes 1 ≤ Nᵢ ≤ M whose product P is divisible by M. Choose sets Aᵢ in ℤ/Mℤ of sizes Nᵢ so that each residue occurs as a sum of one element from each set in exactly P/M ways. The sets may overlap. In their union B, count ordered pairs of ordered r-tuples with equal sums modulo M, allowing repetitions. This count is the additive energy of B. Such families exist, and the minimum energy over all of them is attained and satisfies</p>
+      <div class="equation"><math display="block" aria-label="E_min ≍_r (∑_i N_i^(2r))/M + ∑_j p^(r−j) c_j^r"><msub><mi>E</mi><mi mathvariant="normal">min</mi></msub><msub><mo>≍</mo><mi>r</mi></msub><mfrac><mrow><msub><mo>∑</mo><mi>i</mi></msub><msup><msub><mi>N</mi><mi>i</mi></msub><mrow><mn>2</mn><mi>r</mi></mrow></msup></mrow><mi>M</mi></mfrac><mo>+</mo><msub><mo>∑</mo><mi>j</mi></msub><msup><mi>p</mi><mrow><mi>r</mi><mo>−</mo><mi>j</mi></mrow></msup><msup><msub><mi>c</mi><mi>j</mi></msub><mi>r</mi></msup></math></div>
+    </div>
+    <p>The first sum runs over the r factors. For each factor, list Nᵢ × pʰ for all integers 0 ≤ h &lt; vₚ(Nᵢ), where vₚ counts the factors of p in Nᵢ. Merge the lists, keeping duplicates. The second sum runs from j = 1 to n, with cⱼ the jth smallest entry. The symbol ≍ means that the minimum lies between two positive multiples of the displayed expression. Both constants depend only on r.</p>
+    <h2>The idea</h2><p>The lists encode the cost of assigning base-p digits to the factors. A greedy assignment uses the n cheapest entries. The proof constructs sets with those assignments and bounds the energy of their union, matching the lower bound up to factors depending only on r.</p>
+    <h2>What this answers</h2><p>Andrew MacKenzie used projections to give a lower bound for covers with constant multiplicity. Cinna Davis and OpenAI Codex gave a random-digit construction for exact factorizations when r divides n and p &gt; r. The estimate here covers every allowed size vector, including p ≤ r and multiplicities greater than one.</p><p>Martini’s cyclic three-basis problem minimizes a different quantity. The original infinite additive-basis question remains open.</p>
+    <h2>Verification</h2><p>EPAD’s AI reviewer rebuilt all 66 Lean modules, checked the axioms, replayed the proof in a fresh kernel and derived an independently worded statement from Energy1192.uniform_bounds. The reviewer also read the written proof and enumerated the exact minima for 90 size vectors with M ≤ 9.</p>
+    <p>The local Lean 4.35.0 theorem is <code>Energy1192.minimum_bounds</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/1192">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/1192">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/m2c06h">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/xyzzyy/erdos-1192/blob/d9908cbb3146754e46fdc1c9b9a98f175d0f4eaa/paper/main.tex#L568-L628">Andrew MacKenzie · Projection bound for constant covers <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-1192-square-mean-bases/EXACT-FACTORIZATIONS.md">Cinna Davis and OpenAI Codex · Exact factorizations <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-1192-square-mean-bases/README.md#2-carry-compatible-random-digit-basis">Cinna Davis and OpenAI Codex · Random digit construction <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7873772743">Iban Ameztoy · Earlier AI-assisted statement and discussion <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/jdym82">Martini · A different minimum for cyclic three-bases <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
