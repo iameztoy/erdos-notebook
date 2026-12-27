@@ -4,6 +4,62 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-27T00:00:00Z</updated>
   <entry>
+    <title>#208 · An earlier run of 24</title><id>https://iameztoy.github.io/erdos-notebook/208.html</id><link href="https://iameztoy.github.io/erdos-notebook/208.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A run of exactly 24 non-squarefree integers begins earlier than Wong’s published bound. Five more gaps give examples through length 29.</summary>
+  </entry>
+  <entry>
+    <title>#413 · One barrier for two prime counts</title><id>https://iameztoy.github.io/erdos-notebook/413.html</id><link href="https://iameztoy.github.io/erdos-notebook/413.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The same large integer stops both prime counts. Its 104 prime factors with multiplicity rule out the following 103 barriers for Ω.</summary>
+  </entry>
+  <entry>
+    <title>#222 · A hundred odd gaps in order</title><id>https://iameztoy.github.io/erdos-notebook/222.html</id><link href="https://iameztoy.github.io/erdos-notebook/222.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>One progression forces the first hundred odd gaps in order between successive sums of two squares.</summary>
+  </entry>
+  <entry>
+    <title>#452 · Four distinct primes, 39 times in a row</title><id>https://iameztoy.github.io/erdos-notebook/452.html</id><link href="https://iameztoy.github.io/erdos-notebook/452.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A 39-term run gives a lower bound for every interval [x, 2x] containing it.</summary>
+  </entry>
+  <entry>
+    <title>#236 · Four smaller sums with many representations</title><id>https://iameztoy.github.io/erdos-notebook/236.html</id><link href="https://iameztoy.github.io/erdos-notebook/236.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Four smaller inputs improve the upper bounds for the first appearances of exactly 26 through 29 representations.</summary>
+  </entry>
+  <entry>
+    <title>#1004 · 1,643 totients without a repeat</title><id>https://iameztoy.github.io/erdos-notebook/1004.html</id><link href="https://iameztoy.github.io/erdos-notebook/1004.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Every pair of positions in a block of 1,643 consecutive integers gives different totients.</summary>
+  </entry>
+  <entry>
+    <title>#238 · How long can every prime gap stay large?</title><id>https://iameztoy.github.io/erdos-notebook/238.html</id><link href="https://iameztoy.github.io/erdos-notebook/238.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Ten blocks give lower bounds for thresholds from 40 to 300. Their scale matters when comparing lengths.</summary>
+  </entry>
+  <entry>
+    <title>#852 · Fifty prime gaps, all different</title><id>https://iameztoy.github.io/erdos-notebook/852.html</id><link href="https://iameztoy.github.io/erdos-notebook/852.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>An interval of width 5,352 contains 51 primes and 50 distinct successive gaps.</summary>
+  </entry>
+  <entry>
+    <title>#687 · Covering 952 more integers</title><id>https://iameztoy.github.io/erdos-notebook/687.html</id><link href="https://iameztoy.github.io/erdos-notebook/687.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Reworking two earlier covers adds 250 and 952 integers without adding primes.</summary>
+  </entry>
+  <entry>
+    <title>#201 · When an interval lets you keep more</title><id>https://iameztoy.github.io/erdos-notebook/201.html</id><link href="https://iameztoy.github.io/erdos-notebook/201.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>At sizes 52, 54 and 61 an interval allows a strictly larger progression-free subset than some other set of that size.</summary>
+  </entry>
+  <entry>
+    <title>#864 · Only one sum may repeat</title><id>https://iameztoy.github.io/erdos-notebook/864.html</id><link href="https://iameztoy.github.io/erdos-notebook/864.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Two reflected sets fit 26 elements into 1 through 279 and 27 into 1 through 321, with only one repeated sum in each.</summary>
+  </entry>
+  <entry>
+    <title>#295 · Making one from small unit fractions</title><id>https://iameztoy.github.io/erdos-notebook/295.html</id><link href="https://iameztoy.github.io/erdos-notebook/295.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A table of 38 exact sums proves the same linear upper bound at every cutoff from 23 to 60.</summary>
+  </entry>
+  <entry>
+    <title>#1191 · A ruler with 712 marks</title><id>https://iameztoy.github.io/erdos-notebook/1191.html</id><link href="https://iameztoy.github.io/erdos-notebook/1191.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>One ruler attains the best possible constant at all 711 positive indices taken together.</summary>
+  </entry>
+  <entry>
+    <title>#1109 · 422 integers with squarefree sums</title><id>https://iameztoy.github.io/erdos-notebook/1109.html</id><link href="https://iameztoy.github.io/erdos-notebook/1109.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>All sums from a set of 422 positive integers below one million are squarefree, including the doubles.</summary>
+  </entry>
+  <entry>
     <title>#1192 · How far apart can two minimum energies be?</title><id>https://iameztoy.github.io/erdos-notebook/1192.html#ratios</id><link href="https://iameztoy.github.io/erdos-notebook/1192.html#ratios"/>
     <updated>2026-12-27T00:00:00Z</updated><summary>With four factors the sharp exponent for the energy ratio reaches 4/3 when the height can vary.</summary>
   </entry>

@@ -128,6 +128,10 @@ def generate():
     energy = {}
     for row in rows:
         r = {k: escape(str(v)) for k, v in row.items()}
+        # On narrow screens, wrap long integers only between groups of digits.
+        for field in ("statement", "reading"):
+            r[field] = re.sub(r"\b\d{1,3}(?:,\d{3}){6,}\b",
+                              lambda m: m[0].replace(",", ",<wbr>"), r[field])
         n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
         day = display_date(published)
         path = f"{n}.html"
