@@ -4,7 +4,7 @@
 
 **36 verified results across 34 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
-**[26 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
+**[28 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
 Explore arithmetic progressions, prime coverings, graph colourings, additive bases and geometry. The [online index](https://iameztoy.github.io/erdos-notebook/#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
@@ -55,17 +55,19 @@ VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblem
 
 ## Pending submissions
 
-These 26 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. This list reflects the public submission index on 27 December 2026.
+These 28 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. This list reflects the public submission index on 27 December 2026.
 
 [Search by number or topic](https://iameztoy.github.io/erdos-notebook/submissions.html)
 
 <details>
-<summary>View all 26 submissions by problem number</summary>
+<summary>View all 28 submissions by problem number</summary>
 
 | Problem | Topic | Sent (CET) |
 | --- | --- | --- |
+| [#19](https://erdosproblemaday.com/problem/19) | Colouring unions of complete graphs with disjoint edge sets | 27 Dec 2026 |
 | [#32](https://erdosproblemaday.com/problem/32) | Thin additive complements to primes | 27 Dec 2026 |
 | [#142](https://erdosproblemaday.com/problem/142) | Sizes of progression-free sets | 27 Dec 2026 |
+| [#167](https://erdosproblemaday.com/problem/167) | Covering and packing triangles in graphs | 27 Dec 2026 |
 | [#201](https://erdosproblemaday.com/problem/201) | Finding subsets without arithmetic progressions | 27 Dec 2026 |
 | [#208](https://erdosproblemaday.com/problem/208) | Spacing of consecutive squarefree integers | 27 Dec 2026 |
 | [#222](https://erdosproblemaday.com/problem/222) | Spacing between sums of two squares | 27 Dec 2026 |

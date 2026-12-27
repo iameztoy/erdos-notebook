@@ -1,6 +1,8 @@
 [
+  {"problem": 19, "submitted": "2026-12-27", "topic": "Colouring unions of complete graphs with disjoint edge sets"},
   {"problem": 32, "submitted": "2026-12-27", "topic": "Thin additive complements to primes"},
   {"problem": 142, "submitted": "2026-12-27", "topic": "Sizes of progression-free sets"},
+  {"problem": 167, "submitted": "2026-12-27", "topic": "Covering and packing triangles in graphs"},
   {"problem": 201, "submitted": "2026-12-27", "topic": "Finding subsets without arithmetic progressions"},
   {"problem": 208, "submitted": "2026-12-27", "topic": "Spacing of consecutive squarefree integers"},
   {"problem": 222, "submitted": "2026-12-27", "topic": "Spacing between sums of two squares"},
