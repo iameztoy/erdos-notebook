@@ -1,16 +1,7 @@
 [
-  {"problem": 19, "submitted": "2026-12-27", "topic": "Colouring unions of complete graphs with disjoint edge sets"},
-  {"problem": 32, "submitted": "2026-12-27", "topic": "Thin additive complements to primes"},
-  {"problem": 142, "submitted": "2026-12-27", "topic": "Sizes of progression-free sets"},
-  {"problem": 167, "submitted": "2026-12-27", "topic": "Covering and packing triangles in graphs"},
   {"problem": 385, "submitted": "2026-12-27", "topic": "Adding the least prime factor to a composite number"},
-  {"problem": 409, "submitted": "2026-12-27", "topic": "Reaching a prime by iterating the totient plus one"},
   {"problem": 463, "submitted": "2026-12-27", "topic": "Composite numbers with a least prime factor larger than their distance from n"},
-  {"problem": 500, "submitted": "2026-12-27", "topic": "The Turán problem for triples"},
   {"problem": 669, "submitted": "2026-12-20", "topic": "Counting lines through several points in the plane"},
-  {"problem": 693, "submitted": "2026-12-27", "topic": "Gaps between integers with a divisor in a given interval"},
   {"problem": 901, "submitted": "2026-12-26", "topic": "Edge counts in uniform hypergraphs requiring three colours"},
-  {"problem": 1029, "submitted": "2026-12-27", "topic": "Growth of diagonal Ramsey numbers"},
-  {"problem": 1100, "submitted": "2026-12-26", "topic": "Coprime pairs of neighbouring divisors"},
-  {"problem": 1135, "submitted": "2026-12-27", "topic": "The Collatz conjecture"}
+  {"problem": 1100, "submitted": "2026-12-26", "topic": "Coprime pairs of neighbouring divisors"}
 ]

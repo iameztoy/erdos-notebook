@@ -2,9 +2,9 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**50 verified results across 48 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**60 verified results across 58 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
-**[14 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
+**[5 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
 Explore arithmetic progressions, prime coverings, graph colourings, additive bases and geometry. The [online index](https://iameztoy.github.io/erdos-notebook/#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
@@ -12,6 +12,16 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#564](https://www.erdosproblems.com/564) | [A 31-block construction for triples](https://iameztoy.github.io/erdos-notebook/564.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/chqjtf) |
+| [#500](https://www.erdosproblems.com/500) | [How many triples must change?](https://iameztoy.github.io/erdos-notebook/500.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/nhgqis) |
+| [#19](https://www.erdosproblems.com/19) | [Completing a line colouring](https://iameztoy.github.io/erdos-notebook/19.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/c4y1vh) |
+| [#167](https://www.erdosproblems.com/167) | [Two reductions for triangle packing](https://iameztoy.github.io/erdos-notebook/167.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/nhz3f4) |
+| [#142](https://www.erdosproblems.com/142) | [Six-term progressions and a set of 111](https://iameztoy.github.io/erdos-notebook/142.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/jh0zs1) |
+| [#32](https://www.erdosproblems.com/32) | [Six more shifts cover the interval](https://iameztoy.github.io/erdos-notebook/32.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/j2r2lv) |
+| [#1029](https://www.erdosproblems.com/1029) | [When a fair coin suffices](https://iameztoy.github.io/erdos-notebook/1029.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/onwv04) |
+| [#1135](https://www.erdosproblems.com/1135) | [Delayed descent in a Collatz ranking](https://iameztoy.github.io/erdos-notebook/1135.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/b6slbe) |
+| [#693](https://www.erdosproblems.com/693) | [Exactly when a gap of 78 occurs](https://iameztoy.github.io/erdos-notebook/693.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/p8d3xr) |
+| [#409](https://www.erdosproblems.com/409) | [A prime after 110 steps](https://iameztoy.github.io/erdos-notebook/409.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/sw6mo7) |
 | [#208](https://www.erdosproblems.com/208) | [An earlier run of 24](https://iameztoy.github.io/erdos-notebook/208.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/j7x95o) |
 | [#413](https://www.erdosproblems.com/413) | [One barrier for two prime counts](https://iameztoy.github.io/erdos-notebook/413.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/sy5d01) |
 | [#222](https://www.erdosproblems.com/222) | [A hundred odd gaps in order](https://iameztoy.github.io/erdos-notebook/222.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/egxc5w) |
@@ -69,29 +79,20 @@ VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblem
 
 ## Pending submissions
 
-These 14 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. This list reflects the public submission index on 27 December 2026.
+These 5 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. This list reflects the public submission index on 27 December 2026.
 
 [Search by number or topic](https://iameztoy.github.io/erdos-notebook/submissions.html)
 
 <details>
-<summary>View all 14 submissions by problem number</summary>
+<summary>View all 5 submissions by problem number</summary>
 
 | Problem | Topic | Sent (CET) |
 | --- | --- | --- |
-| [#19](https://erdosproblemaday.com/problem/19) | Colouring unions of complete graphs with disjoint edge sets | 27 Dec 2026 |
-| [#32](https://erdosproblemaday.com/problem/32) | Thin additive complements to primes | 27 Dec 2026 |
-| [#142](https://erdosproblemaday.com/problem/142) | Sizes of progression-free sets | 27 Dec 2026 |
-| [#167](https://erdosproblemaday.com/problem/167) | Covering and packing triangles in graphs | 27 Dec 2026 |
 | [#385](https://erdosproblemaday.com/problem/385) | Adding the least prime factor to a composite number | 27 Dec 2026 |
-| [#409](https://erdosproblemaday.com/problem/409) | Reaching a prime by iterating the totient plus one | 27 Dec 2026 |
 | [#463](https://erdosproblemaday.com/problem/463) | Composite numbers with a least prime factor larger than their distance from n | 27 Dec 2026 |
-| [#500](https://erdosproblemaday.com/problem/500) | The Turán problem for triples | 27 Dec 2026 |
 | [#669](https://erdosproblemaday.com/problem/669) | Counting lines through several points in the plane | 20 Dec 2026 |
-| [#693](https://erdosproblemaday.com/problem/693) | Gaps between integers with a divisor in a given interval | 27 Dec 2026 |
 | [#901](https://erdosproblemaday.com/problem/901) | Edge counts in uniform hypergraphs requiring three colours | 26 Dec 2026 |
-| [#1029](https://erdosproblemaday.com/problem/1029) | Growth of diagonal Ramsey numbers | 27 Dec 2026 |
 | [#1100](https://erdosproblemaday.com/problem/1100) | Coprime pairs of neighbouring divisors | 26 Dec 2026 |
-| [#1135](https://erdosproblemaday.com/problem/1135) | The Collatz conjecture | 27 Dec 2026 |
 
 </details>
 

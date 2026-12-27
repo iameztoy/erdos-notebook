@@ -4,6 +4,46 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-27T00:00:00Z</updated>
   <entry>
+    <title>#564 · A 31-block construction for triples</title><id>https://iameztoy.github.io/erdos-notebook/564.html</id><link href="https://iameztoy.github.io/erdos-notebook/564.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The 31-block construction raises the lower bound for R₃(7) to 4,031.</summary>
+  </entry>
+  <entry>
+    <title>#500 · How many triples must change?</title><id>https://iameztoy.github.io/erdos-notebook/500.html</id><link href="https://iameztoy.github.io/erdos-notebook/500.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The sharp number of deletions for a balanced cyclic triple system is 3n − 3.</summary>
+  </entry>
+  <entry>
+    <title>#19 · Completing a line colouring</title><id>https://iameztoy.github.io/erdos-notebook/19.html</id><link href="https://iameztoy.github.io/erdos-notebook/19.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Line colours can be preserved under a weaker numerical condition on one long line.</summary>
+  </entry>
+  <entry>
+    <title>#167 · Two reductions for triangle packing</title><id>https://iameztoy.github.io/erdos-notebook/167.html</id><link href="https://iameztoy.github.io/erdos-notebook/167.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Two common-neighbour graphs force a reduction for Tuza’s conjecture.</summary>
+  </entry>
+  <entry>
+    <title>#142 · Six-term progressions and a set of 111</title><id>https://iameztoy.github.io/erdos-notebook/142.html</id><link href="https://iameztoy.github.io/erdos-notebook/142.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Twelve constructions avoid six-term progressions, including a 111-element example at N = 180.</summary>
+  </entry>
+  <entry>
+    <title>#32 · Six more shifts cover the interval</title><id>https://iameztoy.github.io/erdos-notebook/32.html</id><link href="https://iameztoy.github.io/erdos-notebook/32.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Extending a fixed prime cover requires three even shifts and three odd shifts.</summary>
+  </entry>
+  <entry>
+    <title>#1029 · When a fair coin suffices</title><id>https://iameztoy.github.io/erdos-notebook/1029.html</id><link href="https://iameztoy.github.io/erdos-notebook/1029.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The finite product test succeeds at some common bias exactly when it succeeds at one half.</summary>
+  </entry>
+  <entry>
+    <title>#1135 · Delayed descent in a Collatz ranking</title><id>https://iameztoy.github.io/erdos-notebook/1135.html</id><link href="https://iameztoy.github.io/erdos-notebook/1135.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Every ranking satisfying the separation condition admits many starts with a long delay.</summary>
+  </entry>
+  <entry>
+    <title>#693 · Exactly when a gap of 78 occurs</title><id>https://iameztoy.github.io/erdos-notebook/693.html</id><link href="https://iameztoy.github.io/erdos-notebook/693.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The exact parameter ranges for one gap of 78 follow from 79 divisor lists.</summary>
+  </entry>
+  <entry>
+    <title>#409 · A prime after 110 steps</title><id>https://iameztoy.github.io/erdos-notebook/409.html</id><link href="https://iameztoy.github.io/erdos-notebook/409.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>One 110-step totient orbit yields upper bounds for 32 waiting times.</summary>
+  </entry>
+  <entry>
     <title>#208 · An earlier run of 24</title><id>https://iameztoy.github.io/erdos-notebook/208.html</id><link href="https://iameztoy.github.io/erdos-notebook/208.html"/>
     <updated>2026-12-27T00:00:00Z</updated><summary>A run of exactly 24 non-squarefree integers begins earlier than Wong’s published bound. Five more gaps give examples through length 29.</summary>
   </entry>
