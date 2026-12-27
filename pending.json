@@ -2,6 +2,5 @@
   {"problem": 385, "submitted": "2026-12-27", "topic": "Adding the least prime factor to a composite number"},
   {"problem": 463, "submitted": "2026-12-27", "topic": "Composite numbers with a least prime factor larger than their distance from n"},
   {"problem": 669, "submitted": "2026-12-20", "topic": "Counting lines through several points in the plane"},
-  {"problem": 901, "submitted": "2026-12-26", "topic": "Edge counts in uniform hypergraphs requiring three colours"},
-  {"problem": 1100, "submitted": "2026-12-26", "topic": "Coprime pairs of neighbouring divisors"}
+  {"problem": 901, "submitted": "2026-12-26", "topic": "Edge counts in uniform hypergraphs requiring three colours"}
 ]
