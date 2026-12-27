@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Erdős #1192 · Additive energy with prescribed factor sizes</title>
-  <meta name="description" content="Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?">
+  <title>Erdős #1192 · Minimum energies in cyclic covers</title>
+  <meta name="description" content="Estimate the minimum energy for prescribed sizes and compare two minima under matching constraints.">
   <meta name="theme-color" content="#faf9f3">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/1192.html">
-  <meta property="og:title" content="Erdős #1192 · Additive energy with prescribed factor sizes">
-  <meta property="og:description" content="Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?">
+  <meta property="og:title" content="Erdős #1192 · Minimum energies in cyclic covers">
+  <meta property="og:description" content="Estimate the minimum energy for prescribed sizes and compare two minima under matching constraints.">
   <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/1192.html">
   <meta property="og:type" content="website">
   <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
@@ -25,8 +25,8 @@
   <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
 </div></header>
 <main id="main" class="wrap">
-<article class="note">
-  <a href="index.html#results" class="back">← All results</a>
+<article class="note" id="sizes">
+  <a href="index.html#results" class="back">← All results</a><a class="back" href="#ratios">Compare two minima ↓</a>
   <div class="meta"><span class="eyebrow">Erdős #1192</span><time datetime="2026-12-26">26 Dec 2026</time></div>
   <h1>Additive energy with prescribed factor sizes</h1>
   <p class="deck">Choosing one element from each set gives every residue equally often. If we choose freely from their union instead, how often must two sums agree?</p>
@@ -48,6 +48,33 @@
 
     <h2>Sources and further reading</h2>
     <ul class="sources"><li><a href="https://www.erdosproblems.com/1192">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/1192">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/m2c06h">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/xyzzyy/erdos-1192/blob/d9908cbb3146754e46fdc1c9b9a98f175d0f4eaa/paper/main.tex#L568-L628">Andrew MacKenzie · Projection bound for constant covers <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-1192-square-mean-bases/EXACT-FACTORIZATIONS.md">Cinna Davis and OpenAI Codex · Exact factorizations <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/1337isnot1337/solved-conjectures/blob/7a7bdab8d171837efe6a0612fbad444f355adcf4/research/erdos-1192-square-mean-bases/README.md#2-carry-compatible-random-digit-basis">Cinna Davis and OpenAI Codex · Random digit construction <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/1337isnot1337/solved-conjectures/issues/802#issuecomment-7873772743">Iban Ameztoy · Earlier AI-assisted statement and discussion <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/jdym82">Martini · A different minimum for cyclic three-bases <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+<article class="note" id="ratios">
+  <a href="index.html#results" class="back">← All results</a><a class="back" href="#sizes">See the single-list estimate ↑</a>
+  <div class="meta"><span class="eyebrow">Erdős #1192</span><time datetime="2026-12-27">27 Dec 2026</time></div>
+  <h1>How far apart can two minimum energies be?</h1>
+  <p class="deck">Two ways to cover the same cyclic group can agree on three size statistics and still have very different minimum energies.</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/osb8xi">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/1192">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Fix a prime p, a height n ≥ 1 and r ≥ 3 subsets of the integers modulo pⁿ. Every residue must have the same positive number of representations using one element of each subset. For each feasible list of sizes, minimise the energy of the union. Compare two lists with the same maximum, the same product and the same multiset of exponents of p in their sizes. Across heights, the sharp exponent of p in the largest ratio of minima is</p>
+      <div class="equation"><math display="block" aria-label="β = floor((r − 1)² / 2) / (r − 1)"><mi>β</mi><mo>=</mo><mfrac><mrow><mo>⌊</mo><msup><mrow><mo>(</mo><mi>r</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>/</mo><mn>2</mn><mo>⌋</mo></mrow><mrow><mi>r</mi><mo>−</mo><mn>1</mn></mrow></mfrac></math></div>
+    </div>
+    <p>Energy counts pairs of ordered r-tuples from the union having equal sums modulo pⁿ. Repetitions are allowed. For four subsets the optimal powers at heights 3, 4 and 5 are 1, 5/6 and 1/2. Allowing the height to vary gives 4/3.</p>
+    <h2>The idea</h2><p>The first result on this page estimates a single minimum. Comparing those estimates gives an upper bound for the ratio. Constructions show that the power is attainable up to a constant depending on r.</p>
+    <h2>What this answers</h2><p>The proof also gives sharp bounds for fixed valuation profiles and heights. Write n + b for the sum of the exponents of p. To reach a fixed positive fraction of p^β for large p, the height must grow at least on the scale p^(γ+b), where γ is r − 1 for odd r and r − 1 − r/(r − 1) for even r. Examples reach that scale. The infinite additive-basis problem remains open.</p><p>The comparison builds on Andrew MacKenzie’s obstruction for constant multiplicity. The equal-product condition appears explicitly in the formal ratio bounds and is essential to the scope stated here.</p>
+    <h2>Verification</h2><p>EPAD rebuilt 129 modules and checked the nine Lean statements, including the four-factor examples. Its review relied on the formal proofs for the constants.</p>
+    <p>Local verification used Lean 4.35.0 with <code>Sharp1192.uniform</code> and <code>Sharp1192.necessity</code> and <code>Sharp1192.construction</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/1192">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/1192">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/osb8xi">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/m2c06h">Previous review · One prescribed list of sizes <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/xyzzyy/erdos-1192/blob/d9908cbb3146754e46fdc1c9b9a98f175d0f4eaa/paper/main.tex#L568-L628">Andrew MacKenzie · Constant multiplicity <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
     <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
   </div>
   <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>

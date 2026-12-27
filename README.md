@@ -2,9 +2,9 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**20 verified results across 19 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**36 verified results across 34 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
-**[42 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
+**[26 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
 Explore arithmetic progressions, prime coverings, graph colourings, additive bases and geometry. The [online index](https://iameztoy.github.io/erdos-notebook/#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
@@ -12,6 +12,22 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#1192](https://www.erdosproblems.com/1192) | [How far apart can two minimum energies be?](https://iameztoy.github.io/erdos-notebook/1192.html#ratios) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/osb8xi) |
+| [#319](https://www.erdosproblems.com/319) | [A sum that needs every fraction](https://iameztoy.github.io/erdos-notebook/319.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/pnqd68) |
+| [#539](https://www.erdosproblems.com/539) | [How many cofactors must appear?](https://iameztoy.github.io/erdos-notebook/539.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/emowif) |
+| [#695](https://www.erdosproblems.com/695) | [A chain of 42 primes starting at 2](https://iameztoy.github.io/erdos-notebook/695.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/41mn37) |
+| [#711](https://www.erdosproblems.com/711) | [When distinct multiples run out](https://iameztoy.github.io/erdos-notebook/711.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/7z48yu) |
+| [#726](https://www.erdosproblems.com/726) | [Which jumps can happen together?](https://iameztoy.github.io/erdos-notebook/726.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/a04zax) |
+| [#810](https://www.erdosproblems.com/810) | [Four edges, four colours](https://iameztoy.github.io/erdos-notebook/810.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/yt170k) |
+| [#828](https://www.erdosproblems.com/828) | [What happens when one prime is removed?](https://iameztoy.github.io/erdos-notebook/828.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/gf8oe5) |
+| [#860](https://www.erdosproblems.com/860) | [Twenty-nine primes, twenty-eight positions](https://iameztoy.github.io/erdos-notebook/860.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/zkoba6) |
+| [#913](https://www.erdosproblems.com/913) | [Why an eighth index is impossible](https://iameztoy.github.io/erdos-notebook/913.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/bsv3ul) |
+| [#932](https://www.erdosproblems.com/932) | [Two smooth numbers in one prime gap](https://iameztoy.github.io/erdos-notebook/932.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/93hah6) |
+| [#942](https://www.erdosproblems.com/942) | [A hundred and five between two squares](https://iameztoy.github.io/erdos-notebook/942.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/gaal5f) |
+| [#1055](https://www.erdosproblems.com/1055) | [Classifying primes through level 43](https://iameztoy.github.io/erdos-notebook/1055.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/3n7ciz) |
+| [#1113](https://www.erdosproblems.com/1113) | [How many primes would a cover need?](https://iameztoy.github.io/erdos-notebook/1113.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/dzfsjx) |
+| [#1143](https://www.erdosproblems.com/1143) | [How many integers must the primes hit?](https://iameztoy.github.io/erdos-notebook/1143.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/fus3ed) |
+| [#1200](https://www.erdosproblems.com/1200) | [Covering an interval with odd primes](https://iameztoy.github.io/erdos-notebook/1200.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/tacu2w) |
 | [#187](https://www.erdosproblems.com/187) | [How long can a single colour last?](https://iameztoy.github.io/erdos-notebook/187.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/j9l0r5) |
 | [#177](https://www.erdosproblems.com/177) | [One sign pattern for 127 different steps](https://iameztoy.github.io/erdos-notebook/177.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/9mml9q) |
 | [#704](https://www.erdosproblems.com/704) | [Colouring 1,287 five-element sets](https://iameztoy.github.io/erdos-notebook/704.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/k52s39) |
@@ -35,16 +51,16 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 In #187, the classification covers all steps under a six-step restriction. The colouring in #704 applies to one finite graph. For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
-VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. Each review counts once. The two reviews for [#1086](https://iameztoy.github.io/erdos-notebook/1086.html) share a single problem page. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
+VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. Each review counts once. Both [#1086](https://iameztoy.github.io/erdos-notebook/1086.html) and [#1192](https://iameztoy.github.io/erdos-notebook/1192.html) have two reviews on one problem page each. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
 ## Pending submissions
 
-These 42 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. The submission on #1192 is separate from the [earlier verified result](https://iameztoy.github.io/erdos-notebook/1192.html).
+These 26 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. This list reflects the public submission index on 27 December 2026.
 
 [Search by number or topic](https://iameztoy.github.io/erdos-notebook/submissions.html)
 
 <details>
-<summary>View all 42 submissions by problem number</summary>
+<summary>View all 26 submissions by problem number</summary>
 
 | Problem | Topic | Sent (CET) |
 | --- | --- | --- |
@@ -56,40 +72,24 @@ These 42 submissions by Iban Ameztoy await final verification by [Erdős Problem
 | [#236](https://erdosproblemaday.com/problem/236) | Representations by a prime and a power of two | 27 Dec 2026 |
 | [#238](https://erdosproblemaday.com/problem/238) | Runs of widely spaced consecutive primes | 27 Dec 2026 |
 | [#295](https://erdosproblemaday.com/problem/295) | Writing one as a sum of unit fractions | 27 Dec 2026 |
-| [#319](https://erdosproblemaday.com/problem/319) | Minimal vanishing sums of signed unit fractions | 27 Dec 2026 |
 | [#385](https://erdosproblemaday.com/problem/385) | Adding the least prime factor to a composite number | 27 Dec 2026 |
 | [#409](https://erdosproblemaday.com/problem/409) | Reaching a prime by iterating the totient plus one | 27 Dec 2026 |
 | [#413](https://erdosproblemaday.com/problem/413) | Counting prime factors before a given integer | 27 Dec 2026 |
 | [#452](https://erdosproblemaday.com/problem/452) | Intervals of integers with many prime factors | 27 Dec 2026 |
 | [#463](https://erdosproblemaday.com/problem/463) | Composite numbers with a least prime factor larger than their distance from n | 27 Dec 2026 |
 | [#500](https://erdosproblemaday.com/problem/500) | The Turán problem for triples | 27 Dec 2026 |
-| [#539](https://erdosproblemaday.com/problem/539) | Counting distinct numerators of reduced fractions | 27 Dec 2026 |
 | [#669](https://erdosproblemaday.com/problem/669) | Counting lines through several points in the plane | 20 Dec 2026 |
 | [#687](https://erdosproblemaday.com/problem/687) | Interval covers using one residue class per prime | 27 Dec 2026 |
 | [#693](https://erdosproblemaday.com/problem/693) | Gaps between integers with a divisor in a given interval | 27 Dec 2026 |
-| [#695](https://erdosproblemaday.com/problem/695) | Growth of prime chains with congruence conditions | 27 Dec 2026 |
-| [#711](https://erdosproblemaday.com/problem/711) | Assigning distinct multiples to consecutive integers | 27 Dec 2026 |
-| [#726](https://erdosproblemaday.com/problem/726) | Prime reciprocals and large remainders | 27 Dec 2026 |
-| [#810](https://erdosproblemaday.com/problem/810) | Edge colourings and rainbow four-cycles | 27 Dec 2026 |
-| [#828](https://erdosproblemaday.com/problem/828) | When does the totient divide a shifted integer? | 27 Dec 2026 |
 | [#852](https://erdosproblemaday.com/problem/852) | How long can consecutive prime gaps stay distinct? | 27 Dec 2026 |
-| [#860](https://erdosproblemaday.com/problem/860) | Matching primes to multiples in an interval | 27 Dec 2026 |
 | [#864](https://erdosproblemaday.com/problem/864) | When only one pairwise sum may repeat | 27 Dec 2026 |
 | [#901](https://erdosproblemaday.com/problem/901) | Edge counts in uniform hypergraphs requiring three colours | 26 Dec 2026 |
-| [#913](https://erdosproblemaday.com/problem/913) | Prime exponents in products of consecutive integers | 27 Dec 2026 |
-| [#932](https://erdosproblemaday.com/problem/932) | Small prime factors between consecutive primes | 27 Dec 2026 |
-| [#942](https://erdosproblemaday.com/problem/942) | Counting powerful integers between squares | 27 Dec 2026 |
 | [#1004](https://erdosproblemaday.com/problem/1004) | Distinct totients at consecutive integers | 27 Dec 2026 |
 | [#1029](https://erdosproblemaday.com/problem/1029) | Growth of diagonal Ramsey numbers | 27 Dec 2026 |
-| [#1055](https://erdosproblemaday.com/problem/1055) | Grouping primes by the factors of their successors | 27 Dec 2026 |
 | [#1100](https://erdosproblemaday.com/problem/1100) | Coprime pairs of neighbouring divisors | 26 Dec 2026 |
 | [#1109](https://erdosproblemaday.com/problem/1109) | Sets whose pairwise sums are squarefree | 27 Dec 2026 |
-| [#1113](https://erdosproblemaday.com/problem/1113) | Finite prime covers for Sierpiński numbers | 27 Dec 2026 |
 | [#1135](https://erdosproblemaday.com/problem/1135) | The Collatz conjecture | 27 Dec 2026 |
-| [#1143](https://erdosproblemaday.com/problem/1143) | Counting multiples of selected primes in a block | 27 Dec 2026 |
 | [#1191](https://erdosproblemaday.com/problem/1191) | Density limits for infinite Sidon sets | 27 Dec 2026 |
-| [#1192](https://erdosproblemaday.com/problem/1192) | Mean squares of representation counts (follow-up) | 27 Dec 2026 |
-| [#1200](https://erdosproblemaday.com/problem/1200) | Prime covers with bounded reciprocal sum | 27 Dec 2026 |
 
 </details>
 

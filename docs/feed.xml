@@ -4,6 +4,70 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-27T00:00:00Z</updated>
   <entry>
+    <title>#1192 · How far apart can two minimum energies be?</title><id>https://iameztoy.github.io/erdos-notebook/1192.html#ratios</id><link href="https://iameztoy.github.io/erdos-notebook/1192.html#ratios"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>With four factors the sharp exponent for the energy ratio reaches 4/3 when the height can vary.</summary>
+  </entry>
+  <entry>
+    <title>#319 · A sum that needs every fraction</title><id>https://iameztoy.github.io/erdos-notebook/319.html</id><link href="https://iameztoy.github.io/erdos-notebook/319.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Two signed sums use 62 and 101 terms. Each first reaches zero with the entire collection.</summary>
+  </entry>
+  <entry>
+    <title>#539 · How many cofactors must appear?</title><id>https://iameztoy.github.io/erdos-notebook/539.html</id><link href="https://iameztoy.github.io/erdos-notebook/539.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A planar counting inequality bounds the number of cofactors for two coprime bases.</summary>
+  </entry>
+  <entry>
+    <title>#695 · A chain of 42 primes starting at 2</title><id>https://iameztoy.github.io/erdos-notebook/695.html</id><link href="https://iameztoy.github.io/erdos-notebook/695.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Ten prime chains give upper bounds on the last term, with a 42-term example below 10³⁶.</summary>
+  </entry>
+  <entry>
+    <title>#711 · When distinct multiples run out</title><id>https://iameztoy.github.io/erdos-notebook/711.html</id><link href="https://iameztoy.github.io/erdos-notebook/711.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Seventy-three finite examples and an induction give intervals with too few distinct multiples for every n from 103.</summary>
+  </entry>
+  <entry>
+    <title>#726 · Which jumps can happen together?</title><id>https://iameztoy.github.io/erdos-notebook/726.html</id><link href="https://iameztoy.github.io/erdos-notebook/726.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The same reciprocal sum controls the total size of a block of jumps and the profiles one can approximate.</summary>
+  </entry>
+  <entry>
+    <title>#810 · Four edges, four colours</title><id>https://iameztoy.github.io/erdos-notebook/810.html</id><link href="https://iameztoy.github.io/erdos-notebook/810.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Thirteen coloured graphs give a quadratic edge bound at every order from 45 through 121.</summary>
+  </entry>
+  <entry>
+    <title>#828 · What happens when one prime is removed?</title><id>https://iameztoy.github.io/erdos-notebook/828.html</id><link href="https://iameztoy.github.io/erdos-notebook/828.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>In four eight-prime examples, every single-prime deletion raises the least positive shift beyond 100.</summary>
+  </entry>
+  <entry>
+    <title>#860 · Twenty-nine primes, twenty-eight positions</title><id>https://iameztoy.github.io/erdos-notebook/860.html</id><link href="https://iameztoy.github.io/erdos-notebook/860.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Two shortfalls of a single position give lower bounds for distinct prime multiples at 947 and 2,477.</summary>
+  </entry>
+  <entry>
+    <title>#913 · Why an eighth index is impossible</title><id>https://iameztoy.github.io/erdos-notebook/913.html</id><link href="https://iameztoy.github.io/erdos-notebook/913.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Eight consecutive indices are impossible. Every fixed prime cutoff still admits runs of seven.</summary>
+  </entry>
+  <entry>
+    <title>#932 · Two smooth numbers in one prime gap</title><id>https://iameztoy.github.io/erdos-notebook/932.html</id><link href="https://iameztoy.github.io/erdos-notebook/932.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Two gaps between 35-digit primes contain pairs of integers whose prime factors are smaller than the gap width.</summary>
+  </entry>
+  <entry>
+    <title>#942 · A hundred and five between two squares</title><id>https://iameztoy.github.io/erdos-notebook/942.html</id><link href="https://iameztoy.github.io/erdos-notebook/942.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Twenty-eight constructions give upper bounds for the first square interval meeting each count.</summary>
+  </entry>
+  <entry>
+    <title>#1055 · Classifying primes through level 43</title><id>https://iameztoy.github.io/erdos-notebook/1055.html</id><link href="https://iameztoy.github.io/erdos-notebook/1055.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Primes of exact classes 1 through 43 give explicit upper bounds on the smallest prime in each class.</summary>
+  </entry>
+  <entry>
+    <title>#1113 · How many primes would a cover need?</title><id>https://iameztoy.github.io/erdos-notebook/1113.html</id><link href="https://iameztoy.github.io/erdos-notebook/1113.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Any finite prime cover of the specified sequence needs at least 52,922,344,005,016,831 members.</summary>
+  </entry>
+  <entry>
+    <title>#1143 · How many integers must the primes hit?</title><id>https://iameztoy.github.io/erdos-notebook/1143.html</id><link href="https://iameztoy.github.io/erdos-notebook/1143.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A uniform inequality counts distinct hits by any choice of primes up to one third of the block length.</summary>
+  </entry>
+  <entry>
+    <title>#1200 · Covering an interval with odd primes</title><id>https://iameztoy.github.io/erdos-notebook/1200.html</id><link href="https://iameztoy.github.io/erdos-notebook/1200.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Forty constructions cover every interval length from 101 to 1,000 with reciprocal cost below 1.3.</summary>
+  </entry>
+  <entry>
     <title>#187 · How long can a single colour last?</title><id>https://iameztoy.github.io/erdos-notebook/187.html</id><link href="https://iameztoy.github.io/erdos-notebook/187.html"/>
     <updated>2026-12-27T00:00:00Z</updated><summary>Under the six-step restriction, exactly fourteen steps have finite monochromatic run lengths. At every other step a whole residue class can share one colour.</summary>
   </entry>

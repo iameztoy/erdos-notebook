@@ -37,6 +37,10 @@ def validate(rows):
         if number == 1086:
             if (row.get("points"), anchor) not in {(11, ""), (12, "twelve")}:
                 raise ValueError("Check geometry example and anchor.")
+        elif number == 1192:
+            sections = {"m2c06h": "", "osb8xi": "ratios"}
+            if "points" in row or sections.get(row["review"].rsplit("/", 1)[-1]) != anchor:
+                raise ValueError("Check energy review and anchor.")
         elif {"anchor", "points"} & row.keys():
             raise ValueError("Unexpected geometry fields.")
         if (number, anchor) in seen or not re.fullmatch(r"4[.]\d+[.]\d+", row["lean"]):
@@ -106,12 +110,9 @@ def submission_index():
         total = sum(p["submitted"] == day for p in pending)
         filters.append(f'<button type="button" data-date="{day}" aria-pressed="false">'
                        f'{display_date(day)[:-5]} <span>{total}</span></button>')
-    followup = ('The submission for <a href="#problem-1192">#1192</a> is a follow-up to a '
-                '<a href="1192.html">separate verified result</a>.' if 1192 in seen else '')
-    note = ("The submission on #1192 is separate from the [earlier verified result]"
-            f"({SITE}1192.html)." if 1192 in seen else "")
+    note = "This list reflects the public submission index on 27 December 2026."
     body = template("submissions.html", total=len(pending), period=period, items="\n".join(links),
-                    dates="\n".join(filters), followup=followup)
+                    dates="\n".join(filters), followup=note)
     return page("submissions.html", "Pending submissions · The Erdős Notebook",
                 "Iban Ameztoy’s submissions to Erdős Problem a Day awaiting final verification.", body), {
         "pending": len(pending), "pending_rows": "\n".join(table), "followup": note}
@@ -124,6 +125,7 @@ def generate():
     files = figures.generate()
     cards, journal, table, entries = [], [], [], []
     geometry = {}
+    energy = {}
     for row in rows:
         r = {k: escape(str(v)) for k, v in row.items()}
         n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
@@ -149,11 +151,18 @@ def generate():
             current, other = ("twelve", "eleven") if anchor else ("eleven", "twelve")
             article_id = f' id="{current}"'
             jump = f'<a class="back" href="#{other}">See {other} points {"↑" if anchor else "↓"}</a>'
+        elif n == "1192":
+            current, other = ("ratios", "sizes") if anchor else ("sizes", "ratios")
+            article_id = f' id="{current}"'
+            label = "See the single-list estimate ↑" if anchor else "Compare two minima ↓"
+            jump = f'<a class="back" href="#{other}">{label}</a>'
         body = template("note.html", **r, date=day, equation=equation, links=links,
                         checker=checker, badge=badge, jump=jump, article_id=article_id,
                         scope_label="exact value" if diagram else "partial result")
         if diagram:
             geometry[current] = body
+        elif n == "1192":
+            energy[current] = body
         else:
             files[Path("docs") / path] = page(path, f"Erdős #{n} · {title}", row["summary"], body)
         cards.append(f"""
@@ -179,6 +188,11 @@ def generate():
             "1086.html", "Erdős #1086 · Equal-area triangles on eleven and twelve points",
             "The exact maxima are 60 for eleven points and 74 for twelve. The general growth question remains open.",
             geometry["eleven"] + geometry["twelve"])
+    if energy:
+        files[Path("docs/1192.html")] = page(
+            "1192.html", "Erdős #1192 · Minimum energies in cyclic covers",
+            "Estimate the minimum energy for prescribed sizes and compare two minima under matching constraints.",
+            energy["sizes"] + energy["ratios"])
     overview = dict(results=len(rows), problems=len({row["problem"] for row in rows}),
                     latest=display_date(rows[0]["published"]))
     files[Path("docs/submissions.html")], submitted = submission_index()
