@@ -1,5 +1,398 @@
 [
   {
+    "problem": 187,
+    "category": "Combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/j9l0r5",
+    "title": "How long can a single colour last?",
+    "summary": "Colour the integers with two colours. Forbid a run of four in one colour at steps 1 to 6. Which other steps still force a run to end?",
+    "statement": "For each positive step d, let M(d) be the longest monochromatic arithmetic progression of step d possible under this restriction, allowing infinity. Only fourteen steps have a finite maximum. The largest finite value occurs at step 25.",
+    "formula": "M(25) = 8",
+    "math": "<mi>M</mi><mo>(</mo><mn>25</mn><mo>)</mo><mo>=</mo><mn>8</mn>",
+    "reading": "The maximum is 3 for each of the steps 1 through 6 and for step 10. It is 4 for 12, 13, 18, 19 and 26, and 6 for 9. For every step outside these fourteen, a whole residue class can have one colour. Periodic colourings attain all cases. The colouring may depend on the step.",
+    "method": "The forbidden pattern spans at most 18 places. Remembering the last 18 colours therefore suffices to decide which colour can come next. This gives a finite test for extending a proposed run. Periodic examples show which lengths can actually occur.",
+    "scope": "This classifies every step for a fixed restriction. The original growth question involves a changing restriction.",
+    "later": "Nicolas Fernando Martini already treated step 10. The full classification also builds on questions about simultaneous run lengths studied by backlands420.",
+    "verification": "Lean checks attainment and the finite upper bounds. EPAD independently built a graph of 190 possible windows and checked repetition in its reachability relations to cover all steps.",
+    "theorem": "Steps187.spectrum",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Nicolas Fernando Martini · Six steps and seven steps",
+        "https://erdosproblemaday.com/submission/59nm49"
+      ],
+      [
+        "backlands420 · Length profiles",
+        "https://erdosproblemaday.com/submission/b7ns9r"
+      ]
+    ],
+    "journal": "Under the six-step restriction, exactly fourteen steps have finite monochromatic run lengths. At every other step a whole residue class can share one colour."
+  },
+  {
+    "problem": 177,
+    "category": "Combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/9mml9q",
+    "title": "One sign pattern for 127 different steps",
+    "summary": "How well can one repeating string of plus and minus signs balance the sums sampled at many different spacings?",
+    "statement": "A single sequence with values +1 and −1 and period 128 has the following property. For every start a ≥ 0, length L ≥ 0 and integer step d from 1 through 127, the absolute value of the sum S along those L positions satisfies",
+    "formula": "|S| ≤ 16",
+    "math": "<mo>|</mo><mi>S</mi><mo>|</mo><mo>≤</mo><mn>16</mn>",
+    "reading": "For example, the same word works when one reads every third sign, every seventeenth sign or every 127th sign. There is no upper limit on the length.",
+    "method": "After 128 samples the index returns to its starting residue. The complete group sums to zero, so only a remainder shorter than 128 can contribute.",
+    "scope": "The step restriction matters. At step 128 every sample is the same sign. The result gives no asymptotic estimate as the step cutoff increases.",
+    "later": "Nicolas Fernando Martini obtained 18 for the same range of steps. Earlier work by backlands420 considered small cutoffs.",
+    "verification": "Lean proves the uniform bound. An independent sum over all start residues and steps checks zero totals and a largest absolute partial sum of 16 for this word.",
+    "theorem": "Signs177.uniform",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Nicolas Fernando Martini · Bound of 18",
+        "https://erdosproblemaday.com/submission/p75duu"
+      ],
+      [
+        "backlands420 · Periodic examples",
+        "https://erdosproblemaday.com/submission/df4gga"
+      ]
+    ],
+    "journal": "One 128-periodic sequence keeps every progression sum within ±16 over steps 1 to 127, for arbitrary lengths."
+  },
+  {
+    "problem": 704,
+    "category": "Graph theory",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/k52s39",
+    "title": "Colouring 1,287 five-element sets",
+    "summary": "Take all five-element subsets of a 13-element set. Two sets sharing exactly three elements must get different colours.",
+    "statement": "Write G for this generalized Johnson graph, J(13,5,3). There is a proper colouring of G using 46 colours. Thus its chromatic number satisfies",
+    "formula": "χ(G) ≤ 46",
+    "math": "<mi>χ</mi><mo>(</mo><mi>G</mi><mo>)</mo><mo>≤</mo><mn>46</mn>",
+    "reading": "The construction saves two colours over the 48-colour assignment published by EPAD. Each colour class is a family of sets with no intersection of size three.",
+    "method": "For any one vertex, choose three of its five elements and two of the eight outside it. This lists 280 neighbours. Checking every edge once takes 1,287 × 280 ÷ 2 = 180,180 comparisons.",
+    "scope": "The exact chromatic number remains undetermined by this colouring. The upper bound applies only to this finite graph. It gives no upper bound for the chromatic number of Euclidean space.",
+    "later": "Mustafa Stanikzai’s independence number of 33 gives the separate lower bound 39, since 1,287 vertices must fit into classes of at most 33.",
+    "verification": "Lean verifies the assignment. EPAD independently checked all vertices and edges and obtained a colouring statement for the corresponding Mathlib graph.",
+    "theorem": "Johnson704.colouring",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Mustafa Stanikzai · Independence number",
+        "https://erdosproblemaday.com/submission/vapywt"
+      ],
+      [
+        "EPAD · Earlier colouring and the case of 39 colours",
+        "https://erdosproblemaday.com/day/704-chi-g-10-5-3-is-21-and-what-a-39-colouring-of-j-13-5-3-must-look-like"
+      ]
+    ],
+    "journal": "A proper 46-colouring of J(13,5,3) improves on the cited 48-colouring. The lower bound from the independence number is 39."
+  },
+  {
+    "problem": 688,
+    "category": "Number theory",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/0wue9a",
+    "title": "Covering an interval with larger primes",
+    "summary": "Choose one residue class per prime. How many small primes can be left out while still covering every integer in an interval?",
+    "statement": "Let L(n) be the largest prime q for which a choice of one class modulo each prime from q through n covers 1 through n. Two explicit assignments give L(887) ≥ 7 and",
+    "formula": "L(2477) ≥ 11",
+    "math": "<mi>L</mi><mo>(</mo><mn>2477</mn><mo>)</mo><mo>≥</mo><mn>11</mn>",
+    "reading": "In the longer interval the assignment uses none of 2, 3, 5 or 7. A single prime can account for many integers spaced that prime apart.",
+    "method": "For each prime, mark every integer with the chosen remainder. The union of the marks must fill the interval. Overlap between different primes is allowed.",
+    "scope": "These are lower bounds at two arguments. They determine neither the largest possible cutoff nor the first interval that supports it.",
+    "later": "Nicolas Fernando Martini gave covers beginning at the prime 7 for intervals including 2,477. Here the cutoff 7 works at 887, and 11 works at 2,477.",
+    "verification": "Lean proves both covers. EPAD independently checked the prime ranges and verified that every integer in each range is covered.",
+    "theorem": "Cover688.results",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Nicolas Fernando Martini · Earlier coverings",
+        "https://erdosproblemaday.com/submission/dxv5z2"
+      ],
+      [
+        "Paul Erdős · The exponent question, p. 106",
+        "https://users.renyi.hu/~p_erdos/1980-03.pdf#page=18"
+      ]
+    ],
+    "journal": "One residue per prime suffices to cover 1 through 887 starting at 7, and 1 through 2,477 starting at 11."
+  },
+  {
+    "problem": 28,
+    "category": "Additive combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/qtnmkj",
+    "title": "Covering every sum through 955",
+    "summary": "A set of 72 integers covers a long interval by addition, while keeping the number of ordered representations of every sum at eight or below.",
+    "statement": "There is a set A of 72 nonnegative integers in [0, 944]. Write r(s) for the number of ordered pairs in A × A whose sum is s. For every integer s, r(s) ≤ 8. The first missing nonnegative sum is 956.",
+    "formula": "r(956) = 0",
+    "math": "<mi>r</mi><mo>(</mo><mn>956</mn><mo>)</mo><mo>=</mo><mn>0</mn>",
+    "reading": "Each of 0 through 955 occurs. When two different elements give a sum, reversing them counts a second time. A pair with equal entries counts once.",
+    "method": "Enumerate all 72 × 72 ordered pairs and count them by their sum. The first empty position gives the endpoint of the covered interval. The largest count checks the cap, including beyond that interval.",
+    "scope": "The example is finite. It leaves the Erdős–Turán conjecture on infinite additive bases open.",
+    "later": "David Balsa’s earlier set of 70 terms covers through 846 with the same cap. The two sets have different sizes.",
+    "verification": "Lean verifies coverage, the first omission and the global cap. EPAD independently counted the pairs and obtained the same maximum and first missing sum.",
+    "theorem": "Basis28.basis",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "David Balsa · Coverage through 846",
+        "https://erdosproblemaday.com/submission/9bct35"
+      ],
+      [
+        "Borwein, Choi and Chu · Finite additive bases",
+        "https://www.sfu.ca/~schoia/paper/erdos.pdf"
+      ]
+    ],
+    "journal": "With 72 terms, all sums from 0 to 955 occur. No sum has more than eight ordered representations."
+  },
+  {
+    "problem": 40,
+    "category": "Additive combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/of9p6u",
+    "title": "A square bound on 501 terms",
+    "summary": "The term at position i must be at most i squared. How long can a sequence grow while giving each sum at most four ordered representations?",
+    "statement": "For every positive m ≤ 501 there are integers 0 ≤ a₁ < ⋯ < aₘ with aᵢ ≤ i². At most four ordered pairs of indices have any given sum of terms. In the finite model this gives",
+    "formula": "ψ(m) ≤ 4",
+    "math": "<mi>ψ</mi><mo>(</mo><mi>m</mi><mo>)</mo><mo>≤</mo><mn>4</mn>",
+    "reading": "Here ψ(m) minimizes the largest representation count over all such sequences of length m. An unequal pair is counted in both orders.",
+    "method": "One example of length 501 suffices. Removing its last term preserves the square bounds on all earlier terms and cannot increase a representation count. Repeat until the required length is reached.",
+    "scope": "The proof gives the upper bound. It makes no claim that the sequence extends indefinitely.",
+    "later": "Juan Beltran reached 481 with this cap and gave a separate lower bound. The present construction extends the upper bound by twenty lengths.",
+    "verification": "The formal proof covers every prefix. EPAD checked the 501 entries, their order, the square constraints and the counts independently.",
+    "theorem": "Square40.all_lengths",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Grekos, Haddad, Helou and Pihko · Definition 29",
+        "https://doi.org/10.1155/2014/826141"
+      ],
+      [
+        "Juan Beltran · The earlier range",
+        "https://erdosproblemaday.com/submission/prbthd"
+      ]
+    ],
+    "journal": "A square-bounded example yields at most four ordered representations per sum for every length through 501."
+  },
+  {
+    "problem": 158,
+    "category": "Additive combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/yp6rk5",
+    "title": "Six sets with at most two ways to make a sum",
+    "summary": "For a fixed number of integers, how short an interval can hold them if no sum has more than two unordered representations?",
+    "statement": "Let D(k) be the least possible diameter of a k-element set of integers in which every integer is a + b in at most two ways with a ≤ b. The constructions for k from 20 through 25 have diameters 97, 110, 124, 139, 154 and 169 respectively. In particular,",
+    "formula": "D(22) ≤ 124",
+    "math": "<mi>D</mi><mo>(</mo><mn>22</mn><mo>)</mo><mo>≤</mo><mn>124</mn>",
+    "reading": "The diameter is the largest term minus the smallest. A repeated summand is allowed. Reversing two different summands adds no new representation here.",
+    "method": "Translate a set so its minimum is zero. Tally one pair for each choice of indices i ≤ j, then check every tally and the largest term.",
+    "scope": "These are upper bounds for six finite sizes. They leave the exact minima and the density question for infinite sets undecided.",
+    "later": "Shao, Liang and Xu use ordered counts in their table. For a fixed sum there is at most one diagonal pair, so an ordered cap of four is equivalent to an unordered cap of two. EPAD did not assess the literature comparison.",
+    "verification": "Lean verifies all six sets. EPAD independently found the stated endpoints and a maximum unordered count of two for each set.",
+    "theorem": "Sum158.results",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Shao, Liang and Xu · Generalized Sidon sequences, Table 2",
+        "https://combinatorialpress.com/article/ars/Volume%20107/volume-107-paper-29.pdf"
+      ]
+    ],
+    "journal": "Six finite sets with 20 to 25 terms have diameters from 97 to 169 and at most two unordered representations of any sum."
+  },
+  {
+    "problem": 357,
+    "category": "Additive combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/p837t3",
+    "title": "Thirty-four terms within the first hundred integers",
+    "summary": "Add any nonempty consecutive block of a strictly increasing sequence. Can the sum tell you exactly where the block began and ended?",
+    "statement": "Let f(N) be the greatest length of a strictly increasing sequence of positive integers at most N in which different nonempty consecutive blocks always have different sums. A sequence ending at 100 gives",
+    "formula": "f(100) ≥ 34",
+    "math": "<mi>f</mi><mo>(</mo><mn>100</mn><mo>)</mo><mo>≥</mo><mn>34</mn>",
+    "reading": "The five examples have 33, 34, 35, 36 and 37 terms. Their last terms are 97, 100, 105, 110 and 116 respectively.",
+    "method": "Take the running totals, starting with zero. Each block sum is the difference of two of these totals. For the 34-term example there must be 595 distinct positive differences, one for each pair of totals.",
+    "scope": "These examples bound the least possible endpoint from above at each length. They leave open how small those endpoints can be.",
+    "later": "Juan Beltran gave a 32-term example ending at 89. Chandler Snively’s reverse greedy search motivated the direction of the construction.",
+    "verification": "Lean checks increasing order and distinct sums. EPAD independently enumerated all the blocks in every example.",
+    "theorem": "Blocks357.results",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "OEIS A364132 · Increasing sequences",
+        "https://oeis.org/A364132"
+      ],
+      [
+        "Juan Beltran · Length 32",
+        "https://erdosproblemaday.com/submission/mj996t"
+      ],
+      [
+        "Chandler Snively · Reverse greedy search",
+        "https://github.com/dreadpiratechan/erdos-357/tree/main/computation/greedy"
+      ]
+    ],
+    "journal": "Five increasing sequences have distinct consecutive sums. The example ending at 100 has 34 terms."
+  },
+  {
+    "problem": 160,
+    "category": "Combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/3mzp34",
+    "title": "Three colours on every four-term progression",
+    "summary": "Colour a consecutive interval so that every four equally spaced positions show at least three colours. Four repeating patterns give finite bounds.",
+    "statement": "Let h(N) be the least number of colours needed on 1 through N. With 12, 13, 14 and 15 colours, periods 79, 95, 109 and 127 respectively work for every start and every nonzero step modulo the period. In particular,",
+    "formula": "h(381) ≤ 15",
+    "math": "<mi>h</mi><mo>(</mo><mn>381</mn><mo>)</mo><mo>≤</mo><mn>15</mn>",
+    "reading": "The other three interval bounds are h(237) ≤ 12, h(285) ≤ 13 and h(327) ≤ 14.",
+    "method": "Repeat a period of length m three times. Any four-term progression inside these 3m positions has positive step at most (3m − 1)/3, hence strictly less than m. Its step stays nonzero after reduction modulo m.",
+    "scope": "The result gives four finite constructions. It does not determine the minimum palette or the asymptotic growth rate.",
+    "later": "Alexander Stephen Donahue and Cinna Davis give the underlying passage from cyclic colourings to intervals. Nicolas Fernando Martini previously gave a 12-colouring through 224.",
+    "verification": "Lean proves the four cyclic statements and their interval consequences. EPAD checked every cyclic start and nonzero step as well as the interval progressions.",
+    "theorem": "Cyclic160.intervals",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Donahue · Modular construction",
+        "https://github.com/0thernes/erdos142-erdos160-upper-direct4ap/blob/1f04550f03996f35bb7157eeead2a8c8041ce66f/paper/main.tex"
+      ],
+      [
+        "Davis · Finite constructions",
+        "https://itsdavis.com/solved-conjectures/results/ruzsa-uniform-progressions/erdos-160/finite/"
+      ],
+      [
+        "Martini · 12 colours through 224",
+        "https://erdosproblemaday.com/submission/7tm86w"
+      ]
+    ],
+    "journal": "Four cyclic colourings give interval bounds at 237, 285, 327 and 381 positions."
+  },
+  {
+    "problem": 169,
+    "category": "Additive combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/oh8zdh",
+    "title": "Large reciprocal sums without long progressions",
+    "summary": "Excluding long arithmetic progressions still leaves room for substantial sums of reciprocals. Two finite sets give lower bounds at lengths nine and ten.",
+    "statement": "For a finite set A of positive integers, let S(A) be the sum of 1/a over a in A. There is a set A with no nine-term progression and S(A) > 13.94. A second set B avoids ten-term progressions and satisfies",
+    "formula": "S(B) > 14.10",
+    "math": "<mi>S</mi><mo>(</mo><mi>B</mi><mo>)</mo><mo>&gt;</mo><mn>14.10</mn>",
+    "reading": "The forbidden progressions have positive integer steps. Each set gives a strict lower bound for the corresponding supremum.",
+    "method": "The construction restricts base-seven digits. One distinguished digit can appear only in the leading position before translation. A step divisible by seven lets us remove a digit. Once the step is coprime to seven, the progression visits all seven residue classes.",
+    "scope": "The two bounds concern finite sets. They give no matching upper bounds or asymptotic formula.",
+    "later": "The digit construction builds on Shlok Bendkule’s work. Walker gives another construction for length ten. The literature comparison is separate from the verified inequalities.",
+    "verification": "Lean covers the full 64-digit construction and the reciprocal bounds. EPAD independently checked the arithmetic estimates and tested progression avoidance on the smaller four-digit sets.",
+    "theorem": "Recip169.nine and Recip169.ten",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Shlok Bendkule · Digit constructions, Table 3",
+        "https://aixiv.online/pdf/2612.03871#page=5"
+      ],
+      [
+        "Walker · The case of ten terms, §6",
+        "https://arxiv.org/pdf/2203.06045#page=7"
+      ]
+    ],
+    "journal": "Finite sets avoiding nine and ten terms have reciprocal sums above 13.94 and 14.10 respectively."
+  },
+  {
+    "problem": 731,
+    "category": "Number theory",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/6aezw6",
+    "title": "A constant least nondivisor over 164 inputs",
+    "summary": "The central binomial coefficient changes with every step. Its first missing divisor can stay fixed for a much longer stretch.",
+    "statement": "Let M(n) be the least positive integer that does not divide the central binomial coefficient C(2n,n). For A = 978704381131545090 and every integer n from A through A + 163,",
+    "formula": "M(n) = 5237",
+    "math": "<mi>M</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>=</mo><mn>5237</mn>",
+    "reading": "At A − 1 the coefficient fails divisibility by 1789. At A + 164 it fails divisibility by 2221. Both numbers are smaller than 5237, so this run ends on both sides.",
+    "method": "Every prime power below 5237 must divide each coefficient. The exponent of a prime p counts carries when doubling n in base p. A carry that persists across the interval helps certify a whole range of inputs at once.",
+    "scope": "No claim is made about the exact least nondivisor at either neighbour, the first occurrence of such a run or the longest possible run.",
+    "later": "The distribution of the least nondivisor for almost all n is a separate question, studied in particular by Erdős, Graham, Ruzsa and Straus and more recently by Eric Li.",
+    "verification": "The Lean results cover the whole interval and both neighbours. EPAD independently computed the prime exponents by counting multiples in factorials.",
+    "theorem": "Runs731.plateau and Runs731.edges",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "OEIS A006197 · Least nondivisors",
+        "https://oeis.org/A006197"
+      ],
+      [
+        "Erdős, Graham, Ruzsa and Straus · Central binomial coefficients",
+        "https://fanchung.ucsd.edu/ron/papers/75_03_prime_factors.pdf"
+      ],
+      [
+        "Eric Li · Distribution of the least nondivisor",
+        "https://arxiv.org/abs/2606.29062v2"
+      ]
+    ],
+    "journal": "The least nondivisor of C(2n,n) equals 5237 for 164 consecutive inputs and changes at both neighbours."
+  },
+  {
+    "problem": 854,
+    "category": "Number theory",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/tpyjuf",
+    "title": "Every even gap through 686",
+    "summary": "Keep the integers coprime to the product of the first 48 primes. Which gaps occur between successive survivors?",
+    "statement": "Let P be the product of the primes up to and including 223. For every even g with 2 ≤ g ≤ 686, there is a pair of successive entries in the increasing list of positive integers below P that are coprime to P, with difference g. Thus the first missing positive even gap G satisfies",
+    "formula": "G ≥ 688",
+    "math": "<mi>G</mi><mo>≥</mo><mn>688</mn>",
+    "reading": "All 343 gaps occur inside a single period. The claim does not need the transition from the end of one period to the start of the next.",
+    "method": "For each gap, check that its endpoints are coprime to P and every integer strictly between them has a prime factor in common with P. This rules out any intervening survivor.",
+    "scope": "The result leaves open whether the gap 688 itself occurs. It treats one primorial and gives no conclusion for every level.",
+    "later": "The constructions draw on maximal coverings by Ziller and Morack. David Balsa and Ari Samuel supplied tables for related levels.",
+    "verification": "Lean verifies the prime product and the full interval of gaps. EPAD independently checked the endpoints and interiors of all 343 examples.",
+    "theorem": "Gaps854.interval and Gaps854.lower",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "Ziller · Missing even gaps",
+        "https://arxiv.org/abs/2007.01808"
+      ],
+      [
+        "Ziller and Morack · Maximal coverings",
+        "https://arxiv.org/abs/1611.03310"
+      ],
+      [
+        "David Balsa · Related witnesses",
+        "https://erdosproblemaday.com/submission/nbvxdh"
+      ],
+      [
+        "Ari Samuel, Argon Intelligence · Related tables",
+        "https://github.com/Argon-Intelligence-LLC/primorial-gap-certificates/tree/942d32f1339f2068075565db9e60c7016f1f33c6"
+      ]
+    ],
+    "journal": "At the product of the first 48 primes, every positive even gap up to 686 occurs within one period."
+  },
+  {
+    "problem": 99,
+    "category": "Geometry",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/gxku8v",
+    "title": "Seven point sets with a margin on every triangle",
+    "summary": "Place points in the plane with minimum distance one. How tightly can they fit if every triple has at least one pair separated by 1.06 or more?",
+    "statement": "For each n from 20 through 26, a configuration exists with minimum distance exactly 1 and the stated condition on triples. Write D(n) for the infimum of diameters under these constraints. At 26 points the example gives",
+    "formula": "D(26) ≤ 4.8085",
+    "math": "<mi>D</mi><mo>(</mo><mn>26</mn><mo>)</mo><mo>≤</mo><mn>4.8085</mn>",
+    "reading": "For 20 through 25 points the diameter bounds are 4.1081, 4.2175, 4.3772, 4.4881, 4.6162 and 4.7210, in that order. The extra margin rules out any equilateral triangle of side one.",
+    "method": "Check the smallest and largest squared distances between pairs. For each triple, compare its largest squared distance with 1.06². Squaring lets all comparisons use exact arithmetic.",
+    "scope": "The original question concerns configurations of minimum possible diameter for large sizes. These seven examples need not be minimizers, so they do not decide it.",
+    "later": "David Balsa studied this finite relaxation with a smaller margin. The seven examples use a margin of 0.06 and lower the corresponding diameter bounds.",
+    "verification": "Lean proves the Euclidean statements. EPAD independently checked the pairs and triples with integer arithmetic. The bounds are upper estimates only.",
+    "theorem": "Packing99.results",
+    "lean": "4.35.0",
+    "references": [
+      [
+        "David Balsa · Earlier finite configurations",
+        "https://erdosproblemaday.com/submission/uorz55"
+      ],
+      [
+        "aasul · Experiments with positive margins",
+        "https://github.com/aasul/erdos99-lab/blob/bede6236402357e84cfd7e5f74c52ae185ac9291/docs/RESEARCH.md"
+      ]
+    ],
+    "journal": "For 20 to 26 points, every triple has a side at least 1.06 at unit minimum distance. The diameter bound at 26 is 4.8085."
+  },
+  {
     "problem": 124,
     "published": "2026-12-26",
     "review": "https://erdosproblemaday.com/submission/va8fx0",

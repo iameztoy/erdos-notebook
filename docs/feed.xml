@@ -2,7 +2,59 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Erdős Notebook</title><link href="https://iameztoy.github.io/erdos-notebook/"/><id>https://iameztoy.github.io/erdos-notebook/</id>
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
+  <entry>
+    <title>#187 · How long can a single colour last?</title><id>https://iameztoy.github.io/erdos-notebook/187.html</id><link href="https://iameztoy.github.io/erdos-notebook/187.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Under the six-step restriction, exactly fourteen steps have finite monochromatic run lengths. At every other step a whole residue class can share one colour.</summary>
+  </entry>
+  <entry>
+    <title>#177 · One sign pattern for 127 different steps</title><id>https://iameztoy.github.io/erdos-notebook/177.html</id><link href="https://iameztoy.github.io/erdos-notebook/177.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>One 128-periodic sequence keeps every progression sum within ±16 over steps 1 to 127, for arbitrary lengths.</summary>
+  </entry>
+  <entry>
+    <title>#704 · Colouring 1,287 five-element sets</title><id>https://iameztoy.github.io/erdos-notebook/704.html</id><link href="https://iameztoy.github.io/erdos-notebook/704.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A proper 46-colouring of J(13,5,3) improves on the cited 48-colouring. The lower bound from the independence number is 39.</summary>
+  </entry>
+  <entry>
+    <title>#688 · Covering an interval with larger primes</title><id>https://iameztoy.github.io/erdos-notebook/688.html</id><link href="https://iameztoy.github.io/erdos-notebook/688.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>One residue per prime suffices to cover 1 through 887 starting at 7, and 1 through 2,477 starting at 11.</summary>
+  </entry>
+  <entry>
+    <title>#28 · Covering every sum through 955</title><id>https://iameztoy.github.io/erdos-notebook/28.html</id><link href="https://iameztoy.github.io/erdos-notebook/28.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>With 72 terms, all sums from 0 to 955 occur. No sum has more than eight ordered representations.</summary>
+  </entry>
+  <entry>
+    <title>#40 · A square bound on 501 terms</title><id>https://iameztoy.github.io/erdos-notebook/40.html</id><link href="https://iameztoy.github.io/erdos-notebook/40.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A square-bounded example yields at most four ordered representations per sum for every length through 501.</summary>
+  </entry>
+  <entry>
+    <title>#158 · Six sets with at most two ways to make a sum</title><id>https://iameztoy.github.io/erdos-notebook/158.html</id><link href="https://iameztoy.github.io/erdos-notebook/158.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Six finite sets with 20 to 25 terms have diameters from 97 to 169 and at most two unordered representations of any sum.</summary>
+  </entry>
+  <entry>
+    <title>#357 · Thirty-four terms within the first hundred integers</title><id>https://iameztoy.github.io/erdos-notebook/357.html</id><link href="https://iameztoy.github.io/erdos-notebook/357.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Five increasing sequences have distinct consecutive sums. The example ending at 100 has 34 terms.</summary>
+  </entry>
+  <entry>
+    <title>#160 · Three colours on every four-term progression</title><id>https://iameztoy.github.io/erdos-notebook/160.html</id><link href="https://iameztoy.github.io/erdos-notebook/160.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Four cyclic colourings give interval bounds at 237, 285, 327 and 381 positions.</summary>
+  </entry>
+  <entry>
+    <title>#169 · Large reciprocal sums without long progressions</title><id>https://iameztoy.github.io/erdos-notebook/169.html</id><link href="https://iameztoy.github.io/erdos-notebook/169.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>Finite sets avoiding nine and ten terms have reciprocal sums above 13.94 and 14.10 respectively.</summary>
+  </entry>
+  <entry>
+    <title>#731 · A constant least nondivisor over 164 inputs</title><id>https://iameztoy.github.io/erdos-notebook/731.html</id><link href="https://iameztoy.github.io/erdos-notebook/731.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>The least nondivisor of C(2n,n) equals 5237 for 164 consecutive inputs and changes at both neighbours.</summary>
+  </entry>
+  <entry>
+    <title>#854 · Every even gap through 686</title><id>https://iameztoy.github.io/erdos-notebook/854.html</id><link href="https://iameztoy.github.io/erdos-notebook/854.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>At the product of the first 48 primes, every positive even gap up to 686 occurs within one period.</summary>
+  </entry>
+  <entry>
+    <title>#99 · Seven point sets with a margin on every triangle</title><id>https://iameztoy.github.io/erdos-notebook/99.html</id><link href="https://iameztoy.github.io/erdos-notebook/99.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>For 20 to 26 points, every triple has a side at least 1.06 at unit minimum distance. The diameter bound at 26 is 4.8085.</summary>
+  </entry>
   <entry>
     <title>#124 · The last gap in sums of powers of four bases</title><id>https://iameztoy.github.io/erdos-notebook/124.html</id><link href="https://iameztoy.github.io/erdos-notebook/124.html"/>
     <updated>2026-12-26T00:00:00Z</updated><summary>EPAD verified the last missing sum for each of 91 minimal four-base sets with positive exponents. Every integer from 880 onward is represented. The set {3, 4, 9, 12} alone misses 879.</summary>

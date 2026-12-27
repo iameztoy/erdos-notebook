@@ -43,6 +43,9 @@ def validate(rows):
             raise ValueError("Duplicate note or invalid Lean version.")
         seen.add((number, anchor))
         date.fromisoformat(row["published"])
+        declarations = row["theorem"].split(" and ")
+        if any(not re.fullmatch(r"[A-Za-z_]\w*(?:[.][A-Za-z_]\w*)+", name) for name in declarations):
+            raise ValueError(f"Check the public Lean declaration for #{number}.")
         if not re.fullmatch(r"https://erdosproblemaday[.]com/submission/[a-z0-9]{6}", row["review"]):
             raise ValueError("Expected an individual EPAD review.")
         for label, url in row["references"]:
@@ -126,6 +129,7 @@ def generate():
         n, published, review, title = (r[k] for k in ("problem", "published", "review", "title"))
         day = display_date(published)
         path = f"{n}.html"
+        r["theorem"] = "</code> and <code>".join(escape(t) for t in row["theorem"].split(" and "))
         diagram = figures.example1086(row["points"]) if n == "1086" else ""
         anchor = row.get("anchor", "")
         suffix = "-" + anchor if anchor else ""

@@ -6,7 +6,7 @@
 
 **[$pending submissions pending verification](${site}submissions.html)** · [View the full list](#pending-submissions)
 
-Explore sums of powers, divisor sums, additive energy, equal-area triangles and consecutive sums. The [online index](${site}#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
+Explore arithmetic progressions, prime coverings, graph colourings, additive bases and geometry. The [online index](${site}#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
 ## Published results
 
@@ -14,7 +14,7 @@ Explore sums of powers, divisor sums, additive energy, equal-area triangles and 
 | --- | --- | --- | --- | --- |
 $rows
 
-For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
+In #187, the classification covers all steps under a six-step restriction. The colouring in #704 applies to one finite graph. For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
 VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. Each review counts once. The two reviews for [#1086](${site}1086.html) share a single problem page. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
 
