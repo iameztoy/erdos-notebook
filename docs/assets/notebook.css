@@ -274,7 +274,7 @@ aside{font-size:.95rem;color:var(--muted)}
 .topic-search svg{position:absolute;left:15px;pointer-events:none}
 .topic-search input{font:inherit;width:100%;min-height:47px;border:1px solid #b2c2b5;border-radius:8px;cursor:text;background:var(--white);color:var(--ink);padding:10px 14px 10px 46px;appearance:none}
 .topic-search input::placeholder{color:var(--muted)}
-.date-filter{gap:5px;background:#edefe7;padding:4px;border-radius:9px}
+.date-filter{gap:5px;flex-wrap:wrap;background:#edefe7;padding:4px;border-radius:9px}
 .date-filter button{white-space:nowrap;min-height:39px;font-weight:590;font-size:.925rem;padding:0 15px;border-radius:6px}
 .date-filter span{display:inline-block;margin-left:4px;padding:2px 5px;border-radius:4px;background:#dfe6dc;color:#375249;font:500 .76rem var(--mono)}
 .date-filter button[aria-pressed=true] span{background:#ffffff26;color:white}
@@ -328,6 +328,9 @@ aside{font-size:.95rem;color:var(--muted)}
   .submission-topic{font-size:1.12rem}
   #submissions .number{font-size:1.34rem}
   .pending-link{margin-top:16px;font-size:.89rem}
+}
+@media(max-width:480px){
+  .date-filter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:420px){
   nav{font-size:clamp(.735rem,3.6vw,.88rem);gap:3px}

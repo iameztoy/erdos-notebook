@@ -92,7 +92,14 @@ def submission_index():
         <time datetime="{iso}">{day}</time>{ARROW}</a>
     </li>""")
         table.append(f"| [#{number}]({url}) | {topic} | {day} |")
-    for day in sorted({p["submitted"] for p in pending}):
+    days = sorted({p["submitted"] for p in pending})
+    period = "Submission dates"
+    if days:
+        period = display_date(days[-1])
+        if len(days) > 1:
+            start = str(date.fromisoformat(days[0]).day) if days[0][:7] == days[-1][:7] else display_date(days[0])
+            period = f"{start}–{period}"
+    for day in days:
         total = sum(p["submitted"] == day for p in pending)
         filters.append(f'<button type="button" data-date="{day}" aria-pressed="false">'
                        f'{display_date(day)[:-5]} <span>{total}</span></button>')
@@ -100,10 +107,10 @@ def submission_index():
                 '<a href="1192.html">separate verified result</a>.' if 1192 in seen else '')
     note = ("The submission on #1192 is separate from the [earlier verified result]"
             f"({SITE}1192.html)." if 1192 in seen else "")
-    body = template("submissions.html", total=len(pending), items="\n".join(links),
+    body = template("submissions.html", total=len(pending), period=period, items="\n".join(links),
                     dates="\n".join(filters), followup=followup)
     return page("submissions.html", "Pending submissions · The Erdős Notebook",
-                "A dated list of submissions to Erdős Problem a Day awaiting a verdict.", body), {
+                "Iban Ameztoy’s submissions to Erdős Problem a Day awaiting final verification.", body), {
         "pending": len(pending), "pending_rows": "\n".join(table), "followup": note}
 
 

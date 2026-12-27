@@ -4,7 +4,7 @@
 
 **$results verified results across $problems Erdős problems** · [Latest review · $latest](${site}#journal)
 
-**[$pending pending submissions](${site}submissions.html)** · [26–27 Dec 2026 list](#pending-submissions)
+**[$pending submissions pending verification](${site}submissions.html)** · [View the full list](#pending-submissions)
 
 Explore sums of powers, divisor sums, additive energy, equal-area triangles and consecutive sums. The [online index](${site}#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
@@ -20,7 +20,7 @@ VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblem
 
 ## Pending submissions
 
-Iban Ameztoy submitted these $pending contributions to [Erdős Problem a Day](https://erdosproblemaday.com/) overnight on 26–27 December 2026 (CET). They await a verdict and are excluded from the verified total and publication feed. The links open the public questions. $followup
+These $pending submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. $followup
 
 [Search by number or topic](${site}submissions.html)
 
