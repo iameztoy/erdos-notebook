@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**60 verified results across 58 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**64 verified results across 62 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -12,6 +12,10 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#20](https://www.erdosproblems.com/20) | [398 triples without an eight-petal sunflower](https://iameztoy.github.io/erdos-notebook/20.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/q00a4e) |
+| [#89](https://www.erdosproblems.com/89) | [Distances missing near the rim](https://iameztoy.github.io/erdos-notebook/89.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/on7go6) |
+| [#104](https://www.erdosproblems.com/104) | [Unit circles through points on seven lines](https://iameztoy.github.io/erdos-notebook/104.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/m3ng8y) |
+| [#661](https://www.erdosproblems.com/661) | [Eleven distances across two sets](https://iameztoy.github.io/erdos-notebook/661.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/obzfnc) |
 | [#564](https://www.erdosproblems.com/564) | [A 31-block construction for triples](https://iameztoy.github.io/erdos-notebook/564.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/chqjtf) |
 | [#500](https://www.erdosproblems.com/500) | [How many triples must change?](https://iameztoy.github.io/erdos-notebook/500.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/nhgqis) |
 | [#19](https://www.erdosproblems.com/19) | [Completing a line colouring](https://iameztoy.github.io/erdos-notebook/19.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/c4y1vh) |

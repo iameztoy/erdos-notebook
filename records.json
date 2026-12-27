@@ -1,5 +1,97 @@
 [
   {
+    "problem": 20,
+    "category": "Combinatorics",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/q00a4e",
+    "title": "398 triples without an eight-petal sunflower",
+    "summary": "On 36 points, a family of 398 triples avoids every sunflower with eight petals.",
+    "statement": "A sunflower consists of sets whose pairwise intersections are all the same, possibly empty. Let T be any size that guarantees an eight-petal sunflower in every family of that many distinct triples. Then",
+    "formula": "T ≥ 399",
+    "math": "<mi>T</mi><mo>≥</mo><mn>399</mn>",
+    "reading": "The construction combines 346 triples on a block of 20 points with 52 triples sharing a centre on 16 other points. For comparison, the recurrence of Axante, Budala, Chitic, Dumitru and Nacu gives 388 triples for these parameters.",
+    "method": "The common intersection can have zero, one or two points. Eight disjoint triples cannot fit because the block accommodates at most six and the other component at most one. For a common point the petals would need 16 different neighbours. For a common pair they would need eight occurrences of that pair.",
+    "scope": "The maximum is exactly 398 under three restrictions. Each pair belongs to at most seven triples, each point has at most 15 neighbours, and all triples missing a designated point lie in one block of at most 20 points. The unrestricted maximum and the growth question lie outside this result.",
+    "later": "The disjoint construction follows Abbott and Hanson. Related work includes Frankl and Wang on sunflowers, Yin on packings allowing repetitions, and Txena on seven petals.",
+    "verification": "EPAD checked the triples and all three intersection cases. It verified the lower bound for any forcing threshold using the sunflower definition from Formal Conjectures, and checked the upper bound under the three restrictions.",
+    "theorem": "Garden20.threshold and Garden20.sharp",
+    "lean": "4.35.0",
+    "references": [
+      ["Axante et al. · Recursive constructions", "https://arxiv.org/abs/2609.06175v1"],
+      ["Txena · Seven petals", "https://erdosproblemaday.com/submission/xzfgwp"],
+      ["EPAD · The separate growth question", "https://erdosproblemaday.com/day/20-openai-sunflower-lean-replayed-and-535-follows"]
+    ],
+    "journal": "A 398-triple example puts the forcing threshold for eight petals at 399 or higher."
+  },
+  {
+    "problem": 89,
+    "category": "Geometry",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/on7go6",
+    "title": "Distances missing near the rim",
+    "summary": "A length can occur in an infinite lattice yet be impossible to realise inside a disk whose diameter is large enough.",
+    "statement": "Use either squared length Q(x,y) = x² + y² or Q(x,y) = x² + xy + y². For each integer t ≥ 0 let A = 2²⁴(t + 1)8ᵗ. There is an integer D between 4A² and 33A², inclusive, for which the number E of missing squared lengths in (D − 4ᵗ, D] satisfies",
+    "formula": "560000(t + 1)E ≥ 4ᵗ",
+    "math": "<mn>560000</mn><mo>(</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo>)</mo><mi>E</mi><mo>≥</mo><msup><mn>4</mn><mi>t</mi></msup>",
+    "reading": "Count each integer d once if it equals Q(z) for some integer vector z but never equals Q(p − q) for integer vectors p and q with 4Q(p) ≤ D and 4Q(q) ≤ D. The two forms describe the square and triangular lattices. Each can have its own D.",
+    "method": "Compare the supply of squared lengths in the full lattice with the pairs that could realise them near a diameter. Counting across possible diameters yields a disk where many lengths are absent.",
+    "scope": "The number of omissions grows without bound along suitable disks in each lattice. The estimate concerns these families and leaves the general distinct-distance lower bound unchanged.",
+    "later": "Balaji, Edwards, Loftin, Mcharo, Rice and Tsegaye bounded the possible overcount from above in their disk comparison. This result bounds it from below at selected scales.",
+    "verification": "EPAD verified both forms in Lean and checked the counting argument and constants. Its small numerical examples tested one intermediate estimate. The theorem covers all nonnegative integer values of t.",
+    "theorem": "Disk89.result",
+    "lean": "4.35.0",
+    "references": [
+      ["Balaji et al. · Lattice configurations determining few distances, §4.3", "https://math.colgate.edu/~integers/u86/u86.pdf"]
+    ],
+    "journal": "Both the square and triangular lattices have disks with arbitrarily many missing squared lengths near the diameter."
+  },
+  {
+    "problem": 104,
+    "category": "Geometry",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/m3ng8y",
+    "title": "Unit circles through points on seven lines",
+    "summary": "Forty points on seven parallel lines can determine at least 174 distinct unit circles, each passing through three or more of the points.",
+    "statement": "Let C(n) be the largest possible number of such circles for n points in the plane. One nested family gives nine lower bounds from 36 to 44 points, including",
+    "formula": "C(40) ≥ 174",
+    "math": "<mi>C</mi><mo>(</mo><mn>40</mn><mo>)</mo><mo>≥</mo><mn>174</mn>",
+    "reading": "In order of increasing size, the nine counts are 150, 156, 164, 169, 174, 179, 185, 190 and 196. Each exceeds the corresponding count in Juan Beltran’s table. His example with 40 points has 164 circles.",
+    "method": "Start with 36 points and add one at a time, keeping the previous points. The seven horizontal lines have heights d√3/6 for integers d from −3 to 3. Count centres of unit circles so that different triples on one circle contribute only once.",
+    "scope": "These are lower bounds from particular configurations. The construction gives no upper bound. The asymptotic result from the Erdős 104 project reported by Javi Lopez is a separate contribution.",
+    "later": "The small configurations of Siddhartha Mahajan and Paras Chopra motivated the choice of unit directions.",
+    "verification": "EPAD checked the nine bounds and nesting in Lean using the Euclidean plane. Its independent count from point pairs at 70-digit precision found the same nine counts.",
+    "theorem": "Rows104.witness",
+    "lean": "4.35.0",
+    "references": [
+      ["Juan Beltran · Finite bounds", "https://erdosproblemaday.com/submission/72buc3"],
+      ["Siddhartha Mahajan and Paras Chopra · Unit circles", "https://siddhartha-mahajan.github.io/math/a003829-unit-circles/"],
+      ["Javi Lopez · Report on the asymptotic result", "https://erdosproblemaday.com/submission/7f5zrd"]
+    ],
+    "journal": "Nine nested configurations improve the comparison counts for 36 through 44 points."
+  },
+  {
+    "problem": 661,
+    "category": "Geometry",
+    "published": "2026-12-27",
+    "review": "https://erdosproblemaday.com/submission/obzfnc",
+    "title": "Eleven distances across two sets",
+    "summary": "Two sets of at least 119 points each in the plane determine at least eleven distinct distances between the sets.",
+    "statement": "For an integer k ≥ 2, put n = k² + 2k − 1. Take two sets of exactly n points in the Euclidean plane. At each point, count the different distances to the other set. The sum S of all 2n counts satisfies",
+    "formula": "S > 2nk",
+    "math": "<mi>S</mi><mo>></mo><mn>2</mn><mi>n</mi><mi>k</mi>",
+    "reading": "The sets may overlap. A shared point contributes once from each side, and zero counts as a distance. Taking k = 10 gives n = 119. The average exceeds ten, so at least one point sees eleven distances. Choosing 119 points per side gives the same guarantee for larger sets.",
+    "method": "Group points at equal distance from a fixed point. Each noncollinear triple can have only one circumcentre. Counting these triples and treating collinear ones separately constrains the sum across both sides.",
+    "scope": "The average statement uses exactly n points per side. The result gives a finite guarantee and leaves the asymptotic question open.",
+    "later": "The geometric counting argument builds on Juan Beltran’s work. His tests give 126 points per side for the same eleven-distance guarantee.",
+    "verification": "EPAD verified the average inequality and its 119-point consequence for Euclidean distance in Lean. It checked the main counting proof and tested the underlying trade-off on 20,000 pairs of small grid sets.",
+    "theorem": "Cross661.mean and Cross661.finiteBound",
+    "lean": "4.35.0",
+    "references": [
+      ["Juan Beltran · Earlier counting tests", "https://erdosproblemaday.com/submission/wqjcr7"]
+    ],
+    "journal": "The new test guarantees eleven distances at 119 points per side, compared with 126 in the earlier test."
+  },
+  {
     "problem": 564,
     "category": "Graph theory",
     "published": "2026-12-27",
