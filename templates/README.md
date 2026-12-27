@@ -4,6 +4,8 @@
 
 **$results verified results across $problems Erdős problems** · [Latest review · $latest](${site}#journal)
 
+**[$pending pending submissions](${site}submissions.html)** · [26–27 Dec 2026 list](#pending-submissions)
+
 Explore sums of powers, divisor sums, additive energy, equal-area triangles and consecutive sums. The [online index](${site}#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
 ## Published results
@@ -15,6 +17,21 @@ $rows
 For #124, the sharp threshold of 880 applies to 91 minimal four-base sets with positive exponents. The #1060 result describes all solutions after a specific change of target. The #1192 estimate concerns cyclic groups of prime-power order. The two entries for #1086 give exact values for fixed numbers of points. The general growth questions and the infinite additive-basis question remain open.
 
 VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblemaday.com/) on the specific contribution. Each review counts once. The two reviews for [#1086](${site}1086.html) share a single problem page. See also [Erdős Problems](https://www.erdosproblems.com/) and [MathMining](https://mathmining.xyz/).
+
+## Pending submissions
+
+Iban Ameztoy submitted these $pending contributions to [Erdős Problem a Day](https://erdosproblemaday.com/) overnight on 26–27 December 2026 (CET). They await a verdict and are excluded from the verified total and publication feed. The links open the public questions. $followup
+
+[Search by number or topic](${site}submissions.html)
+
+<details>
+<summary>View all $pending submissions by problem number</summary>
+
+| Problem | Topic | Sent (CET) |
+| --- | --- | --- |
+$pending_rows
+
+</details>
 
 ## Reproduce the finite check for #839
 

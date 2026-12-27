@@ -1,5 +1,60 @@
 "use strict";
 
+const controls = document.getElementById("submission-controls");
+if (controls) {
+  const search = document.getElementById("topic-query");
+  const dates = controls.querySelectorAll("button[data-date]");
+  const list = document.getElementById("submissions");
+  const count = document.getElementById("match-count");
+  const empty = document.getElementById("no-matches");
+  const normalize = s => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/[-’]/g, " ");
+  const entries = Array.from(list.children, row => ({
+    row,
+    number: row.querySelector(".number").textContent,
+    words: normalize(row.querySelector(".submission-topic").textContent)
+  }));
+  let date = "";
+  function filterSubmissions() {
+    const terms = normalize(search.value.trim()).split(/\s+/);
+    let matches = 0;
+    for (const {row, number, words} of entries) {
+      const selected = !date || date === row.dataset.day;
+      const found = terms.every(term => term.startsWith("#") ? number === term :
+        number.includes(term) || words.includes(term));
+      row.hidden = !(selected && found);
+      if (!row.hidden) matches++;
+    }
+    for (const button of dates) {
+      button.setAttribute("aria-pressed", String(date === button.dataset.date));
+    }
+    count.textContent = matches + " of " + entries.length + " submissions";
+    empty.hidden = matches !== 0;
+  }
+  function clearSubmissions() {
+    search.value = "";
+    date = "";
+    filterSubmissions();
+  }
+  for (const button of dates) {
+    button.addEventListener("click", () => {
+      date = button.dataset.date;
+      filterSubmissions();
+    });
+  }
+  search.addEventListener("input", filterSubmissions);
+  document.getElementById("reset-submissions").addEventListener("click", () => {
+    clearSubmissions();
+    search.focus();
+  });
+  document.querySelectorAll('.submission-note a[href^="#problem-"]').forEach(link => {
+    link.addEventListener("click", clearSubmissions);
+  });
+  window.addEventListener("pageshow", filterSubmissions);
+  controls.hidden = false;
+  filterSubmissions();
+}
+
 const knot = document.getElementById("knot");
 if (knot) {
   const legends = ["(2, 3)", "(2, 5)", "(3, 4)"];

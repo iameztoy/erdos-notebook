@@ -56,11 +56,55 @@ def validate(rows):
 
 def page(path, title, description, body):
     return template("layout.html", home="index.html" if path else "", canonical=SITE+path,
+                    pending_current=' aria-current="page"' if path == "submissions.html" else "",
                     title=escape(title), description=escape(description), body=body)
 
 
 def display_date(iso_date):
     return date.fromisoformat(iso_date).strftime("%d %b %Y").lstrip("0")
+
+
+def submission_index():
+    """Keep the dated submission list separate from the verified records and feed."""
+    pending = json.loads(Path("pending.json").read_text(encoding="utf-8"))
+    seen = set()
+    for item in pending:
+        if set(item) != {"problem", "submitted", "topic"}:
+            raise ValueError("Only a problem number, submission date and public topic are allowed.")
+        number, topic = item["problem"], item["topic"]
+        if type(number) is not int or number < 1 or number in seen:
+            raise ValueError("Expected distinct problem numbers in this submission list.")
+        seen.add(number)
+        if not isinstance(topic, str) or not re.fullmatch(r"[\w ’?,\[\]()-]{3,88}", topic):
+            raise ValueError(f"Check the public topic for #{number}.")
+        if date.fromisoformat(item["submitted"]).isoformat() != item["submitted"]:
+            raise ValueError("Expected an ISO calendar date.")
+
+    links, table, filters = [], [], []
+    for item in sorted(pending, key=lambda x: x["problem"]):
+        number, iso = item["problem"], item["submitted"]
+        day = display_date(iso)
+        topic = escape(item["topic"])
+        url = f"https://erdosproblemaday.com/problem/{number}"
+        links.append(f"""    <li id="problem-{number}" data-day="{iso}">
+      <a href="{url}"><span class="number">#{number}</span>
+        <span class="submission-topic">{topic}</span>
+        <time datetime="{iso}">{day}</time>{ARROW}</a>
+    </li>""")
+        table.append(f"| [#{number}]({url}) | {topic} | {day} |")
+    for day in sorted({p["submitted"] for p in pending}):
+        total = sum(p["submitted"] == day for p in pending)
+        filters.append(f'<button type="button" data-date="{day}" aria-pressed="false">'
+                       f'{display_date(day)[:-5]} <span>{total}</span></button>')
+    followup = ('The submission for <a href="#problem-1192">#1192</a> is a follow-up to a '
+                '<a href="1192.html">separate verified result</a>.' if 1192 in seen else '')
+    note = ("The submission on #1192 is separate from the [earlier verified result]"
+            f"({SITE}1192.html)." if 1192 in seen else "")
+    body = template("submissions.html", total=len(pending), items="\n".join(links),
+                    dates="\n".join(filters), followup=followup)
+    return page("submissions.html", "Pending submissions · The Erdős Notebook",
+                "A dated list of submissions to Erdős Problem a Day awaiting a verdict.", body), {
+        "pending": len(pending), "pending_rows": "\n".join(table), "followup": note}
 
 
 def generate():
@@ -126,8 +170,10 @@ def generate():
             geometry["eleven"] + geometry["twelve"])
     overview = dict(results=len(rows), problems=len({row["problem"] for row in rows}),
                     latest=display_date(rows[0]["published"]))
-    files[Path("README.md")] = template("README.md", rows="\n".join(table), **overview)
-    body = template("index.html", cards="".join(cards), timeline="".join(journal), **overview)
+    files[Path("docs/submissions.html")], submitted = submission_index()
+    files[Path("README.md")] = template("README.md", rows="\n".join(table), **overview, **submitted)
+    body = template("index.html", cards="".join(cards), timeline="".join(journal),
+                    pending=submitted["pending"], **overview)
     files[Path("docs/index.html")] = page("", "The Erdős Notebook · Iban Ameztoy",
         "Published partial results on Erdős problems, with interactive examples, formal verification notes and public reviews.", body)
     files[Path("docs/feed.xml")] = f"""<?xml version="1.0" encoding="utf-8"?>
