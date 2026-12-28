@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**64 verified results across 62 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**68 verified results across 66 Erdős problems** · [Latest review · 27 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -12,6 +12,10 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#7](https://www.erdosproblems.com/7) | [How many residues must remain uncovered?](https://iameztoy.github.io/erdos-notebook/7.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/bg8z8f) |
+| [#128](https://www.erdosproblems.com/128) | [A sparser half without triangles or pentagons](https://iameztoy.github.io/erdos-notebook/128.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/r05jsv) |
+| [#159](https://www.erdosproblems.com/159) | [Low degrees among the same non-neighbours](https://iameztoy.github.io/erdos-notebook/159.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/2sbnzb) |
+| [#165](https://www.erdosproblems.com/165) | [How large is a typical independent set?](https://iameztoy.github.io/erdos-notebook/165.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/bnz5s8) |
 | [#20](https://www.erdosproblems.com/20) | [398 triples without an eight-petal sunflower](https://iameztoy.github.io/erdos-notebook/20.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/q00a4e) |
 | [#89](https://www.erdosproblems.com/89) | [Distances missing near the rim](https://iameztoy.github.io/erdos-notebook/89.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/on7go6) |
 | [#104](https://www.erdosproblems.com/104) | [Unit circles through points on seven lines](https://iameztoy.github.io/erdos-notebook/104.html) | Partial result | 27 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/m3ng8y) |

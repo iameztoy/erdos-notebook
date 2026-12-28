@@ -4,6 +4,22 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-27T00:00:00Z</updated>
   <entry>
+    <title>#7 · How many residues must remain uncovered?</title><id>https://iameztoy.github.io/erdos-notebook/7.html</id><link href="https://iameztoy.github.io/erdos-notebook/7.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>An exact count of uncovered residues extends Fang’s formula and proves Beltran’s Conjecture 5.</summary>
+  </entry>
+  <entry>
+    <title>#128 · A sparser half without triangles or pentagons</title><id>https://iameztoy.github.io/erdos-notebook/128.html</id><link href="https://iameztoy.github.io/erdos-notebook/128.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>For graphs without triangles or pentagons, a half spans at most n²/90 edges.</summary>
+  </entry>
+  <entry>
+    <title>#159 · Low degrees among the same non-neighbours</title><id>https://iameztoy.github.io/erdos-notebook/159.html</id><link href="https://iameztoy.github.io/erdos-notebook/159.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A structural theorem narrows the assumption behind Kawane’s conditional Ramsey bound of 42.</summary>
+  </entry>
+  <entry>
+    <title>#165 · How large is a typical independent set?</title><id>https://iameztoy.github.io/erdos-notebook/165.html</id><link href="https://iameztoy.github.io/erdos-notebook/165.html"/>
+    <updated>2026-12-27T00:00:00Z</updated><summary>A maximum-to-mean inequality for independent sets now covers larger degrees and lower densities.</summary>
+  </entry>
+  <entry>
     <title>#20 · 398 triples without an eight-petal sunflower</title><id>https://iameztoy.github.io/erdos-notebook/20.html</id><link href="https://iameztoy.github.io/erdos-notebook/20.html"/>
     <updated>2026-12-27T00:00:00Z</updated><summary>A 398-triple example puts the forcing threshold for eight petals at 399 or higher.</summary>
   </entry>
