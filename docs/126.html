@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #126 · When does one extra integer raise the maximum?</title>
+  <meta name="description" content="Require every sum of two different chosen numbers to have only prime factors below 1,327. Raising the ceiling from 1,342 to 1,343 raises the largest set size from 671 to 672.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/126.html">
+  <meta property="og:title" content="Erdős #126 · When does one extra integer raise the maximum?">
+  <meta property="og:description" content="Require every sum of two different chosen numbers to have only prime factors below 1,327. Raising the ceiling from 1,342 to 1,343 raises the largest set size from 671 to 672.">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/126.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="submissions.html">Pending</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #126</span><time datetime="2026-12-28">28 Dec 2026</time></div>
+  <h1>When does one extra integer raise the maximum?</h1>
+  <p class="deck">Require every sum of two different chosen numbers to have only prime factors below 1,327. Raising the ceiling from 1,342 to 1,343 raises the largest set size from 671 to 672.</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/ucv8d9">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/126">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Write M(p,H) for the largest size of a subset of {1,…,H} in which every prime factor of each sum of two distinct members is below p. Let h be a positive integer and p a prime greater than 4h. If there is no prime in (p, p + 4h], then</p>
+      <div class="equation"><math display="block" aria-label="M(p, p + 2h) ≥ (p + 1)/2 + h"><mi>M</mi><mo>(</mo><mi>p</mi><mo>,</mo><mi>p</mi><mo>+</mo><mn>2</mn><mi>h</mi><mo>)</mo><mo>≥</mo><mfrac><mrow><mi>p</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac><mo>+</mo><mi>h</mi></math></div>
+    </div>
+    <p>For every fixed h there are arbitrarily large primes p with this gap. Suppose also that some integer d satisfies 2h ≤ d &lt; p/2 and that both p + d and 2p + 2h − 1 − d are prime. Then equality holds. At height p + 2h − 1 the maximum is one smaller.</p>
+    <h2>The idea</h2><p>The two exact values locate the first height at which the larger size is possible. Any set that fits under a smaller ceiling would still fit at height p + 2h − 1. For example, with p = 113 the maximum rises from 59 at height 118 to 60 at height 119.</p>
+    <h2>What this answers</h2><p>David Balsa’s set of 17 numbers is the case p = 31 and h = 1 of the construction. The guarantee of arbitrarily large prime gaps gives the lower bound. Whether a suitable d always exists remains unsettled here.</p><p>The result fixes the allowed primes and the height. It leaves larger heights and other choices of primes outside its scope. The original growth question already has a formal solution.</p>
+    <h2>Verification</h2><p>EPAD rebuilt the Lean proof, restated the maximum independently and checked the result in a fresh kernel. An exact solver confirmed the examples and all 121 eligible cases with p below 900 and h at most 8.</p>
+    <p>Local verification used Lean 4.35.0 with <code>Heights126.construct</code> and <code>Heights126.arbitraryGain</code> and <code>Heights126.consecutive</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/126">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/126">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/ucv8d9">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/day/126-pairwise-sum-smooth">EPAD · The inverse question for pairwise sums <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/sl741x">David Balsa · Sets with restricted prime factors <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/teal-sea/zeta-lab/blob/main/hunts/support_60982bf6/RESULTS.md">Teal Sea · Earlier finite searches and height constraints <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/126.lean">Formal Conjectures · The original problem and its variants <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

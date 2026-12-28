@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**83 verified results across 81 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**85 verified results across 83 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -12,6 +12,7 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#27](https://www.erdosproblems.com/27) | [How much can eight residue classes cover?](https://iameztoy.github.io/erdos-notebook/27.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/9ai4o0) |
 | [#30](https://www.erdosproblems.com/30) | [How wide can a gap in a Sidon set be?](https://iameztoy.github.io/erdos-notebook/30.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/wle1wa) |
 | [#39](https://www.erdosproblems.com/39) | [A grammar that reaches cubic growth](https://iameztoy.github.io/erdos-notebook/39.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/cmfz1o) |
 | [#41](https://www.erdosproblems.com/41) | [How often can a B₃ set cover a scale?](https://iameztoy.github.io/erdos-notebook/41.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/bu0cwq) |
@@ -21,6 +22,7 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 | [#86](https://www.erdosproblems.com/86) | [Counting negative edges in a signed cube](https://iameztoy.github.io/erdos-notebook/86.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/lue5fv) |
 | [#107](https://www.erdosproblems.com/107) | [A test for a convex heptagon among 33 points](https://iameztoy.github.io/erdos-notebook/107.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/11lrp7) |
 | [#120](https://www.erdosproblems.com/120) | [How many ternary words can avoid a copy?](https://iameztoy.github.io/erdos-notebook/120.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/di002s) |
+| [#126](https://www.erdosproblems.com/126) | [When does one extra integer raise the maximum?](https://iameztoy.github.io/erdos-notebook/126.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/ucv8d9) |
 | [#161](https://www.erdosproblems.com/161) | [One colouring balances every subset](https://iameztoy.github.io/erdos-notebook/161.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/ve1cfm) |
 | [#220](https://www.erdosproblems.com/220) | [Two formulas for squared gaps between reduced residues](https://iameztoy.github.io/erdos-notebook/220.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/ky67my) |
 | [#241](https://www.erdosproblems.com/241) | [How small can a cyclic host be?](https://iameztoy.github.io/erdos-notebook/241.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/iol4ls) |

@@ -1,5 +1,29 @@
 [
   {
+    "problem": 27,
+    "category": "Number theory",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/9ai4o0",
+    "title": "How much can eight residue classes cover?",
+    "summary": "Choose one remainder for each divisor from 7 to 14. Even the best choice misses 141,600 integers in each period. The next best misses 4,560 more.",
+    "statement": "For each j from 7 to 14, choose a remainder aⱼ modulo j. Cross out every integer with that remainder. Let U count the integers left from 0 through 360,359, one full period. The smallest possible uncovered fraction is",
+    "formula": "min U / 360360 = 1180 / 3003",
+    "math": "<mfrac><mrow><mi mathvariant=\"normal\">min</mi><mi>U</mi></mrow><mn>360360</mn></mfrac><mo>=</mo><mfrac><mn>1180</mn><mn>3003</mn></mfrac>",
+    "reading": "The minimum occurs exactly when all these tests hold. The difference a₁₂ − a₈ is 2 modulo 4. Both a₁₀ and a₁₄ have parity opposite to a₈. The remainders a₉ and a₁₂ differ modulo 3, and a₇ and a₁₄ differ modulo 7.",
+    "method": "Adding the same shift to all eight classes just rotates the period. This lets the independent count fix a₈ at zero. Among the resulting 15,135,120 choices, EPAD counted 540,540 that attain the minimum.",
+    "scope": "David Balsa exhibited a choice leaving 141,600 integers. The result here proves optimality, characterizes every minimizing choice and establishes 146,160 as the next distinct count.",
+    "later": "These values apply to the eight specified moduli. Filaseta, Ford, Konyagin, Pomerance and Yu answered the general question in 2007.",
+    "verification": "EPAD rebuilt the Lean proof and checked both values and both directions of the equality criterion using a separate formulation with integer residues. Two altered statements failed. An exhaustive count gave the same answers.",
+    "theorem": "Slice27.twoLeast and Slice27.equality",
+    "lean": "4.35.0",
+    "references": [
+      ["David Balsa · Construction for the interval from 7 to 14", "https://github.com/davidbp87-droid/erdos-27-almost-covering-exact-epsilon"],
+      ["EPAD · Review of Balsa’s finite values", "https://erdosproblemaday.com/submission/y28qkh"],
+      ["Filaseta, Ford, Konyagin, Pomerance and Yu · Sieving by large integers and covering systems of congruences", "https://arxiv.org/abs/math/0507374"]
+    ],
+    "journal": "Balsa’s count of 141,600 uncovered integers is optimal for moduli 7 through 14. The next attainable count is 146,160."
+  },
+  {
     "problem": 30,
     "category": "Additive combinatorics",
     "published": "2026-12-28",
@@ -211,6 +235,31 @@
       ["Ignacio Rosales · Repeated differences", "https://github.com/Iro007/erdos-120-digit-masks/blob/f2d98bc66cb2f86ed4530f2d64a81cf244948b55/RESEARCH.md"]
     ],
     "journal": "The one-third maximum for ternary masks survives certain repeated level differences."
+  },
+  {
+    "problem": 126,
+    "category": "Number theory",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/ucv8d9",
+    "title": "When does one extra integer raise the maximum?",
+    "summary": "Require every sum of two different chosen numbers to have only prime factors below 1,327. Raising the ceiling from 1,342 to 1,343 raises the largest set size from 671 to 672.",
+    "statement": "Write M(p,H) for the largest size of a subset of {1,…,H} in which every prime factor of each sum of two distinct members is below p. Let h be a positive integer and p a prime greater than 4h. If there is no prime in (p, p + 4h], then",
+    "formula": "M(p, p + 2h) ≥ (p + 1)/2 + h",
+    "math": "<mi>M</mi><mo>(</mo><mi>p</mi><mo>,</mo><mi>p</mi><mo>+</mo><mn>2</mn><mi>h</mi><mo>)</mo><mo>≥</mo><mfrac><mrow><mi>p</mi><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac><mo>+</mo><mi>h</mi>",
+    "reading": "For every fixed h there are arbitrarily large primes p with this gap. Suppose also that some integer d satisfies 2h ≤ d < p/2 and that both p + d and 2p + 2h − 1 − d are prime. Then equality holds. At height p + 2h − 1 the maximum is one smaller.",
+    "method": "The two exact values locate the first height at which the larger size is possible. Any set that fits under a smaller ceiling would still fit at height p + 2h − 1. For example, with p = 113 the maximum rises from 59 at height 118 to 60 at height 119.",
+    "scope": "David Balsa’s set of 17 numbers is the case p = 31 and h = 1 of the construction. The guarantee of arbitrarily large prime gaps gives the lower bound. Whether a suitable d always exists remains unsettled here.",
+    "later": "The result fixes the allowed primes and the height. It leaves larger heights and other choices of primes outside its scope. The original growth question already has a formal solution.",
+    "verification": "EPAD rebuilt the Lean proof, restated the maximum independently and checked the result in a fresh kernel. An exact solver confirmed the examples and all 121 eligible cases with p below 900 and h at most 8.",
+    "theorem": "Heights126.construct and Heights126.arbitraryGain and Heights126.consecutive",
+    "lean": "4.35.0",
+    "references": [
+      ["EPAD · The inverse question for pairwise sums", "https://erdosproblemaday.com/day/126-pairwise-sum-smooth"],
+      ["David Balsa · Sets with restricted prime factors", "https://erdosproblemaday.com/submission/sl741x"],
+      ["Teal Sea · Earlier finite searches and height constraints", "https://github.com/teal-sea/zeta-lab/blob/main/hunts/support_60982bf6/RESULTS.md"],
+      ["Formal Conjectures · The original problem and its variants", "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/126.lean"]
+    ],
+    "journal": "Two additional primality conditions identify the first height at which a prescribed set size is possible."
   },
   {
     "problem": 161,

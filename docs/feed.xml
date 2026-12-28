@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#27 · How much can eight residue classes cover?</title><id>https://iameztoy.github.io/erdos-notebook/27.html</id><link href="https://iameztoy.github.io/erdos-notebook/27.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>Balsa’s count of 141,600 uncovered integers is optimal for moduli 7 through 14. The next attainable count is 146,160.</summary>
+  </entry>
+  <entry>
     <title>#30 · How wide can a gap in a Sidon set be?</title><id>https://iameztoy.github.io/erdos-notebook/30.html</id><link href="https://iameztoy.github.io/erdos-notebook/30.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>The coefficient for two intervals drops to 2.75, or 2.67 when both intervals are sufficiently long.</summary>
   </entry>
@@ -38,6 +42,10 @@
   <entry>
     <title>#120 · How many ternary words can avoid a copy?</title><id>https://iameztoy.github.io/erdos-notebook/120.html</id><link href="https://iameztoy.github.io/erdos-notebook/120.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>The one-third maximum for ternary masks survives certain repeated level differences.</summary>
+  </entry>
+  <entry>
+    <title>#126 · When does one extra integer raise the maximum?</title><id>https://iameztoy.github.io/erdos-notebook/126.html</id><link href="https://iameztoy.github.io/erdos-notebook/126.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>Two additional primality conditions identify the first height at which a prescribed set size is possible.</summary>
   </entry>
   <entry>
     <title>#161 · One colouring balances every subset</title><id>https://iameztoy.github.io/erdos-notebook/161.html</id><link href="https://iameztoy.github.io/erdos-notebook/161.html"/>
