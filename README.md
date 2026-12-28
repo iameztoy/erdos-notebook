@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**79 verified results across 77 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**80 verified results across 78 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -18,6 +18,7 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 | [#77](https://www.erdosproblems.com/77) | [Why four is never the maximum](https://iameztoy.github.io/erdos-notebook/77.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/2t1bpz) |
 | [#78](https://www.erdosproblems.com/78) | [When every point carries the same tag](https://iameztoy.github.io/erdos-notebook/78.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/24wkmp) |
 | [#86](https://www.erdosproblems.com/86) | [Counting negative edges in a signed cube](https://iameztoy.github.io/erdos-notebook/86.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/lue5fv) |
+| [#107](https://www.erdosproblems.com/107) | [A test for a convex heptagon among 33 points](https://iameztoy.github.io/erdos-notebook/107.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/11lrp7) |
 | [#120](https://www.erdosproblems.com/120) | [How many ternary words can avoid a copy?](https://iameztoy.github.io/erdos-notebook/120.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/di002s) |
 | [#161](https://www.erdosproblems.com/161) | [One colouring balances every subset](https://iameztoy.github.io/erdos-notebook/161.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/ve1cfm) |
 | [#241](https://www.erdosproblems.com/241) | [How small can a cyclic host be?](https://iameztoy.github.io/erdos-notebook/241.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/iol4ls) |

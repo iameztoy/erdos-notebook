@@ -139,6 +139,31 @@
     "journal": "For square dimensions r² with r ≥ 128 and r not a power of two, the signed-cube penalty rises to 2r − 2."
   },
   {
+    "problem": 107,
+    "category": "Discrete geometry",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/11lrp7",
+    "title": "A test for a convex heptagon among 33 points",
+    "summary": "If 33 points can be grouped into ordered blocks that pass local size and exposure tests, seven of them form a convex heptagon.",
+    "statement": "Let L ≥ 2 be an integer. Divide N points in the plane into disjoint ordered blocks. Each block has two parameters a and b with a + b ≥ L − 2. Assume the block size bounds and geometric exposure tests described in the EPAD review. Then L + 2 points lie in convex position whenever",
+    "formula": "N > 2^L",
+    "math": "<mi>N</mi><mo>&gt;</mo><msup><mn>2</mn><mi>L</mi></msup>",
+    "reading": "For L = 5, the count must exceed 32. Among 33 points satisfying the hypotheses, one can therefore choose seven so that each is a vertex of their convex hull.",
+    "method": "The theorem assigns each block a weight by adding selected entries in a row of Pascal’s triangle. The block size must be at most that weight. If the required polygon were absent, the exposure tests involving one, two, three and five blocks would force the weights to sum to at most 2ᴸ.",
+    "scope": "The size bounds and geometric tests are essential hypotheses. For L ≥ 3 every block needs at least two points. Whether an arbitrary set of 33 points in general position must contain a convex heptagon remains open.",
+    "later": "The weights draw on the work of Erdős, Tuza and Valtr, and of Baek and Balko. Related splitting arguments appear in work by Claude operated by Züri Bar Yochay. A 26 December announcement in Cinna Davis’s project treats a different model and includes cases outside these hypotheses.",
+    "verification": "EPAD rebuilt the Lean proof and checked both the geometric statement and the numerical inequality against its own formulations. It also checked a 33-point example with nine blocks and found the maximum total weight to be 2ᴸ for each L from 2 to 8.",
+    "theorem": "Blocks107.orderedBlocks and Blocks107.heptagon",
+    "lean": "4.35.0",
+    "references": [
+      ["Baek and Balko · The Erdős–Szekeres Conjecture Revisited", "https://doi.org/10.4230/LIPIcs.SoCG.2025.13"],
+      ["Claude, operated by Züri Bar Yochay · Localized Erdős–Szekeres inequalities for convex polygons", "https://doi.org/10.5281/zenodo.25415883"],
+      ["Cinna Davis’s project · Ordered clusters", "https://itsdavis.com/solved-conjectures/results/erdos-szekeres-ordered-cluster-profiles/proof/"],
+      ["Astra · December announcement on binomial weights", "https://github.com/1337isnot1337/solved-conjectures/issues/394#issuecomment-8081636232"]
+    ],
+    "journal": "Under the ordered block hypotheses, more than 2ᴸ points force L + 2 in convex position. At L = 5 this gives a convex heptagon from 33 points."
+  },
+  {
     "problem": 120,
     "category": "Analysis",
     "published": "2026-12-28",

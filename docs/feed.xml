@@ -28,6 +28,10 @@
     <updated>2026-12-28T00:00:00Z</updated><summary>For square dimensions r² with r ≥ 128 and r not a power of two, the signed-cube penalty rises to 2r − 2.</summary>
   </entry>
   <entry>
+    <title>#107 · A test for a convex heptagon among 33 points</title><id>https://iameztoy.github.io/erdos-notebook/107.html</id><link href="https://iameztoy.github.io/erdos-notebook/107.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>Under the ordered block hypotheses, more than 2ᴸ points force L + 2 in convex position. At L = 5 this gives a convex heptagon from 33 points.</summary>
+  </entry>
+  <entry>
     <title>#120 · How many ternary words can avoid a copy?</title><id>https://iameztoy.github.io/erdos-notebook/120.html</id><link href="https://iameztoy.github.io/erdos-notebook/120.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>The one-third maximum for ternary masks survives certain repeated level differences.</summary>
   </entry>
