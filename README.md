@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**85 verified results across 83 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**86 verified results across 84 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -12,6 +12,7 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#21](https://www.erdosproblems.com/21) | [Why one extra set is impossible](https://iameztoy.github.io/erdos-notebook/21.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/y5hr9a) |
 | [#27](https://www.erdosproblems.com/27) | [How much can eight residue classes cover?](https://iameztoy.github.io/erdos-notebook/27.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/9ai4o0) |
 | [#30](https://www.erdosproblems.com/30) | [How wide can a gap in a Sidon set be?](https://iameztoy.github.io/erdos-notebook/30.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/wle1wa) |
 | [#39](https://www.erdosproblems.com/39) | [A grammar that reaches cubic growth](https://iameztoy.github.io/erdos-notebook/39.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/cmfz1o) |

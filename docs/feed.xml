@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#21 · Why one extra set is impossible</title><id>https://iameztoy.github.io/erdos-notebook/21.html</id><link href="https://iameztoy.github.io/erdos-notebook/21.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>In Barát’s variant, a family exceeding the known lower bound by a positive amount must exceed it by at least r/k rounded up.</summary>
+  </entry>
+  <entry>
     <title>#27 · How much can eight residue classes cover?</title><id>https://iameztoy.github.io/erdos-notebook/27.html</id><link href="https://iameztoy.github.io/erdos-notebook/27.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>Balsa’s count of 141,600 uncovered integers is optimal for moduli 7 through 14. The next attainable count is 146,160.</summary>
   </entry>

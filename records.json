@@ -1,5 +1,28 @@
 [
   {
+    "problem": 21,
+    "category": "Hypergraphs",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/y5hr9a",
+    "title": "Why one extra set is impossible",
+    "summary": "Some families of overlapping sets have a gap in their possible sizes. Once the number of sets exceeds a known lower bound, it must jump by at least two.",
+    "statement": "Take m distinct sets of r points each, with r ≥ 3. Suppose every two sets share at least two and at most k points, where 2 ≤ k < r. Assume also that the smallest collection of points meeting every set has size r − 1. Put b = 1 + r(r − 1)/2. Then",
+    "formula": "m > b implies k(m − b) ≥ r",
+    "math": "<mi>m</mi><mo>&gt;</mo><mi>b</mi><mo>⇒</mo><mi>k</mi><mo>(</mo><mi>m</mi><mo>−</mo><mi>b</mi><mo>)</mo><mo>≥</mo><mi>r</mi>",
+    "reading": "The excess m − b, when positive, is at least r/k rounded up. For example, with five points per set and exactly two shared by each pair, b is 11. A family larger than 11 must contain at least 14 sets. The inequality alone does not say whether 14 is possible.",
+    "method": "Count how many sets contain each point. If the excess were too small, each set would contain a point occurring exactly r times. This forces the family onto b points, with each pair of sets sharing exactly two. A second count using the Cauchy–Schwarz inequality then gives m ≤ b.",
+    "scope": "Barát’s Lemma 2.3 gives the minimum degree bound. His Propositions 2.7 and 3.1 already imply the conclusion for r = 3 and 4. ToskElCalcetin established the bound m ≥ b and characterized equality. The contribution here is the gap above b for r ≥ 5.",
+    "later": "This concerns Barát’s variant with at least two common points per pair. Kahn settled the original question. Sharpness of the gap and existence of extremal families are separate questions.",
+    "verification": "EPAD rebuilt the Lean proof and checked both conclusions using its own formulation of the covering number. An independent exhaustive search found no family in the excluded range for r = 3, 4 or 5.",
+    "theorem": "Gap21.intersectionGap and Gap21.excluded",
+    "lean": "4.35.0",
+    "references": [
+      ["Barát · Intersecting and 2-intersecting hypergraphs with maximal covering number", "https://arxiv.org/abs/2011.04444"],
+      ["ToskElCalcetin · The lower bound and its equality case", "https://erdosproblemaday.com/submission/g3gm2k"]
+    ],
+    "journal": "In Barát’s variant, a family exceeding the known lower bound by a positive amount must exceed it by at least r/k rounded up."
+  },
+  {
     "problem": 27,
     "category": "Number theory",
     "published": "2026-12-28",
