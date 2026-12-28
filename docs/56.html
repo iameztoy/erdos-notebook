@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #56 · How primes and their squares limit the size of a set</title>
+  <meta name="description" content="Suppose a set has no k + 1 pairwise coprime members. In a range determined by four consecutive primes, two counts tell us how far the set must fall short of the maximum.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/56.html">
+  <meta property="og:title" content="Erdős #56 · How primes and their squares limit the size of a set">
+  <meta property="og:description" content="Suppose a set has no k + 1 pairwise coprime members. In a range determined by four consecutive primes, two counts tell us how far the set must fall short of the maximum.">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/56.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="submissions.html">Pending</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #56</span><time datetime="2026-12-28">28 Dec 2026</time></div>
+  <h1>How primes and their squares limit the size of a set</h1>
+  <p class="deck">Suppose a set has no k + 1 pairwise coprime members. In a range determined by four consecutive primes, two counts tell us how far the set must fall short of the maximum.</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/a9qb3u">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/56">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Take consecutive primes p &lt; q &lt; r &lt; t and let k count the primes up to p. Assume p² ≤ N &lt; min(q³, rt). Let E contain exactly the integers from 1 to N divisible by at least one of the first k primes. Let A be a subset of {1, …, N} with no k + 1 pairwise coprime members. Let u count the members of A equal to 1 or a prime, and let v count the prime squares in A. Then</p>
+      <div class="equation"><math display="block" aria-label="|E| − |A| ≥ k − min(u, v)"><mo>|</mo><mi>E</mi><mo>|</mo><mo>−</mo><mo>|</mo><mi>A</mi><mo>|</mo><mo>≥</mo><mi>k</mi><mo>−</mo><mi mathvariant="normal">min</mi><mo>(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo>)</mo></math></div>
+    </div>
+    <p>For k = 5 the primes are 11, 13, 17 and 19. The result holds from N = 121 through N = 322. If A contains only three prime squares, it has at least two fewer members than E.</p>
+    <h2>The idea</h2><p>The set E attains the maximum. Reaching it requires both counts to equal k. The roots of the k prime squares are exactly the primes in A. Every member is divisible by one of those primes, so 1 is absent. When N &lt; q², the only possible roots are the first k primes and E is the unique maximizer.</p>
+    <h2>What this answers</h2><p>Ahlswede and Khachatrian disproved the unrestricted conjecture. For k ≤ 4 the basic size bound was already known. The refinement here measures the shortfall using both counts in the stated interval.</p><p>Choi and independently Szabó and Tóth treated k = 3. Mócsy proved the size bound for k = 4, with a later proof by Chen and Zhou. For k = 5, David Balsa’s computation and EPAD’s argument together covered 11 through 168. The two ranges now give the size bound through 322.</p>
+    <h2>Verification</h2><p>EPAD rebuilt the Lean proof and checked the full statement using the definitions in Formal Conjectures. A separate numerical check of the three maxima used a floating-point solver for k = 1 through 5. The structural conclusions for larger cases rely on the proof.</p>
+    <p>Local verification used Lean 4.35.0 with <code>Layers56.stability</code> and <code>Layers56.attained</code> and <code>Layers56.extreme</code> and <code>Layers56.uniqueBelow</code> and <code>Layers56.five</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/56">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/56">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/a9qb3u">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://www.math.uni-bielefeld.de/~rehmann/ECM/cdrom/3ecm/pdfs/pant3/ahlsw.pdf">Ahlswede · Survey, section 2 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/56.lean">Formal Conjectures · Definitions and negative answer <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://arxiv.org/abs/1101.0050">Chen and Zhou · Sets with at most four pairwise coprime integers <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://arxiv.org/abs/1705.05730">Kiss, Sándor and Yang · Earlier results and refinements <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/xxghre">David Balsa · The case k = 5 and EPAD’s extension <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
