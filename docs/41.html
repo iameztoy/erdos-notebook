@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #41 · How often can a B₃ set cover a scale?</title>
+  <meta name="description" content="Slide a short interval across a range of integers and count how often it misses the set. Two bounds limit how often the interval can hit the set at widely separated scales.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/41.html">
+  <meta property="og:title" content="Erdős #41 · How often can a B₃ set cover a scale?">
+  <meta property="og:description" content="Slide a short interval across a range of integers and count how often it misses the set. Two bounds limit how often the interval can hit the set at widely separated scales.">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/41.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="submissions.html">Pending</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #41</span><time datetime="2026-12-28">28 Dec 2026</time></div>
+  <h1>How often can a B₃ set cover a scale?</h1>
+  <p class="deck">Slide a short interval across a range of integers and count how often it misses the set. Two bounds limit how often the interval can hit the set at widely separated scales.</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/bu0cwq">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/41">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Let A be a set of nonnegative integers with unique unordered triple sums, allowing repetition. Fix a positive integer H. Take finitely many integer scales X ≥ H, each at least twice the previous one. At each scale choose an integer width 1 ≤ G ≤ H. Let D count integers t in [X, 8X) for which (t − G, t] misses A, and let M count elements of A below 2X. Then</p>
+      <div class="equation"><math display="block" aria-label="Σ M(X − 2D)₊ / G² ≤ 3 − 2/H"><mo>∑</mo><mfrac><mrow><mi>M</mi><msub><mrow><mo>(</mo><mi>X</mi><mo>−</mo><mn>2</mn><mi>D</mi><mo>)</mo></mrow><mo>+</mo></msub></mrow><msup><mi>G</mi><mn>2</mn></msup></mfrac><mo>≤</mo><mn>3</mn><mo>−</mo><mfrac><mn>2</mn><mi>H</mi></mfrac></math></div>
+    </div>
+    <p>The sum runs over the chosen scales and the subscript + replaces negative values by zero. A second sum with terms (X − D)₊(X − 2D)₊ / G³ has the same upper bound.</p>
+    <h2>The idea</h2><p>Li’s observation on signed sums and Christian Táfula’s block argument motivate the count. Using two shifted targets lets the argument charge uncovered integers against a common bound across scales.</p>
+    <h2>What this answers</h2><p>For X = L³ and G = CL² with positive integers L and fixed C, fewer than 8C³ scales can satisfy 4D ≤ X. For fixed positive integer K, fewer than 6KC² can satisfy both that condition and KM ≥ L.</p><p>Every scale must satisfy CL² ≤ H ≤ L³ for the same H. The counts apply inside that finite window. EPAD notes that for C = 1 a simpler count suffices, and for K ≥ 4C/3 the second estimate adds no improvement. The density constant in the original problem is unchanged.</p>
+    <h2>Verification</h2><p>EPAD rebuilt the proofs of both sums and both counts and independently tested 15 B₃ sets. Those examples were far from the upper bound, so its sharpness remains unclear.</p>
+    <p>Local verification used Lean 4.35.0 with <code>Cover41.weighted</code> and <code>Cover41.window</code> and <code>Cover41.sparseCount</code> and <code>Cover41.denseCount</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/41">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/41">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/bu0cwq">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/day/41-b3-density">EPAD · Li’s observation and the gap problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://arxiv.org/abs/2607.20753">Christian Táfula · B₃ sets <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/28xhjc">Fabio Italiano · A density bound <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

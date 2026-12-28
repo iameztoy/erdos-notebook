@@ -2,7 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The Erdős Notebook</title><link href="https://iameztoy.github.io/erdos-notebook/"/><id>https://iameztoy.github.io/erdos-notebook/</id>
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <entry>
+    <title>#30 · How wide can a gap in a Sidon set be?</title><id>https://iameztoy.github.io/erdos-notebook/30.html</id><link href="https://iameztoy.github.io/erdos-notebook/30.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The coefficient for two intervals drops to 2.75, or 2.67 when both intervals are sufficiently long.</summary>
+  </entry>
+  <entry>
+    <title>#39 · A grammar that reaches cubic growth</title><id>https://iameztoy.github.io/erdos-notebook/39.html</id><link href="https://iameztoy.github.io/erdos-notebook/39.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>An 18-rule digit grammar attains the cubic order allowed by the Sidon property.</summary>
+  </entry>
+  <entry>
+    <title>#41 · How often can a B₃ set cover a scale?</title><id>https://iameztoy.github.io/erdos-notebook/41.html</id><link href="https://iameztoy.github.io/erdos-notebook/41.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>Two weighted sums bound how often short intervals cover most targets across separated scales.</summary>
+  </entry>
+  <entry>
+    <title>#77 · Why four is never the maximum</title><id>https://iameztoy.github.io/erdos-notebook/77.html</id><link href="https://iameztoy.github.io/erdos-notebook/77.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The thresholds for four and five vertices coincide in Txena’s weighted template model.</summary>
+  </entry>
+  <entry>
+    <title>#78 · When every point carries the same tag</title><id>https://iameztoy.github.io/erdos-notebook/78.html</id><link href="https://iameztoy.github.io/erdos-notebook/78.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>A count of translated cubes rules out the proposed short-tag test for a family of rank budgets.</summary>
+  </entry>
+  <entry>
+    <title>#86 · Counting negative edges in a signed cube</title><id>https://iameztoy.github.io/erdos-notebook/86.html</id><link href="https://iameztoy.github.io/erdos-notebook/86.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For square dimensions r² with r ≥ 128 and r not a power of two, the signed-cube penalty rises to 2r − 2.</summary>
+  </entry>
+  <entry>
+    <title>#120 · How many ternary words can avoid a copy?</title><id>https://iameztoy.github.io/erdos-notebook/120.html</id><link href="https://iameztoy.github.io/erdos-notebook/120.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The one-third maximum for ternary masks survives certain repeated level differences.</summary>
+  </entry>
+  <entry>
+    <title>#161 · One colouring balances every subset</title><id>https://iameztoy.github.io/erdos-notebook/161.html</id><link href="https://iameztoy.github.io/erdos-notebook/161.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>When four divides t, one colouring on t + 4 points simultaneously attains every optimal guarantee.</summary>
+  </entry>
+  <entry>
+    <title>#241 · How small can a cyclic host be?</title><id>https://iameztoy.github.io/erdos-notebook/241.html</id><link href="https://iameztoy.github.io/erdos-notebook/241.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The error in a lower bound for the cyclic group order drops from quadratic to order k^(3/2).</summary>
+  </entry>
+  <entry>
+    <title>#552 · How many deletions fit on two lines?</title><id>https://iameztoy.github.io/erdos-notebook/552.html</id><link href="https://iameztoy.github.io/erdos-notebook/552.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>Two polar lines can force a quadratic number of deletions under a minimum-degree constraint.</summary>
+  </entry>
+  <entry>
+    <title>#712 · A density gap that survives larger classes</title><id>https://iameztoy.github.io/erdos-notebook/712.html</id><link href="https://iameztoy.github.io/erdos-notebook/712.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For even r, balanced tuples force a fixed gap below r/(r + 1) in the equal-class problem.</summary>
+  </entry>
   <entry>
     <title>#7 · How many residues must remain uncovered?</title><id>https://iameztoy.github.io/erdos-notebook/7.html</id><link href="https://iameztoy.github.io/erdos-notebook/7.html"/>
     <updated>2026-12-27T00:00:00Z</updated><summary>An exact count of uncovered residues extends Fang’s formula and proves Beltran’s Conjecture 5.</summary>
