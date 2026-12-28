@@ -4,6 +4,18 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#144 · Choosing which divisors come in close pairs</title><id>https://iameztoy.github.io/erdos-notebook/144.html</id><link href="https://iameztoy.github.io/erdos-notebook/144.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>In a family built by adjoining two primes, a single divisor determines exactly where close pairs occur and how many there are.</summary>
+  </entry>
+  <entry>
+    <title>#55 · How many numbers must appear by each cutoff?</title><id>https://iameztoy.github.io/erdos-notebook/55.html</id><link href="https://iameztoy.github.io/erdos-notebook/55.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For a multiple of three colours, the lower bound on the number of available summands holds at every large cutoff. EPAD also verified the finite estimate with bounded shortfall.</summary>
+  </entry>
+  <entry>
+    <title>#707 · Four residues that cannot occur together</title><id>https://iameztoy.github.io/erdos-notebook/707.html</id><link href="https://iameztoy.github.io/erdos-notebook/707.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The first test rules out one of Mueller’s patterns whenever the order is divisible by five. Several exclusions for the second pattern also follow from older results.</summary>
+  </entry>
+  <entry>
     <title>#123 · Many ways to make a sum with one exponent capped</title><id>https://iameztoy.github.io/erdos-notebook/123.html</id><link href="https://iameztoy.github.io/erdos-notebook/123.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>Assuming d-completeness, the third exponent can stay bounded while the number of primitive representations grows at least as fast as any prescribed power of the target.</summary>
   </entry>
