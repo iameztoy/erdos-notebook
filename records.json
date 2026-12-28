@@ -210,6 +210,34 @@
     "journal": "When four divides t, one colouring on t + 4 points simultaneously attains every optimal guarantee."
   },
   {
+    "problem": 220,
+    "category": "Number theory",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/ky67my",
+    "title": "Two formulas for squared gaps between reduced residues",
+    "summary": "List the positive integers below n that are coprime to n. For two families of squarefree n, a product over the prime factors gives the sum of the squared gaps, with a factorial correction in the second family.",
+    "statement": "Let n be a product of m ≥ 1 distinct primes. Write S(n) for the sum of squared gaps between successive entries of the increasing list, without wrapping around. Let P(n) be the product of p + 1 over the primes p dividing n. If every prime factor exceeds m, set E = 0. If m is prime, m divides n and every other prime factor exceeds m + 1, set E = (m − 1)!. In either case the identity is",
+    "formula": "S(n) + n + 4 = 2P(n) + 2E",
+    "math": "<mi>S</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>+</mo><mi>n</mi><mo>+</mo><mn>4</mn><mo>=</mo><mn>2</mn><mi>P</mi><mo>(</mo><mi>n</mi><mo>)</mo><mo>+</mo><mn>2</mn><mi>E</mi>",
+    "reading": "For n = 10 the list is 1, 3, 7, 9. Squaring the gaps 2, 4, 2 gives a total of 24. Here m = 2, so the second formula applies. The left side is 38. Twice the product is 36 and the factorial correction supplies the missing 2.",
+    "method": "Each integer strictly inside a gap shares at least one prime factor with n. In the first family, inclusion–exclusion counts runs of these integers and Newton interpolation combines the counts. In the second, the prime m can divide both ends of a run of m + 1 integers. The other primes can cover the interior in (m − 1)! orders.",
+    "scope": "The identities apply under the stated restrictions. They leave the general upper bound proved by Montgomery and Vaughan unchanged. The conditions are sufficient. For instance, n = 6 also satisfies the second formula.",
+    "later": "The gap convention follows Formal Conjectures. OEIS A322144 records the sum. A322165 and David Balsa’s computations concern records for a normalized ratio. Holt and Rudd studied related gap patterns in sieves.",
+    "verification": "EPAD rebuilt the Lean proofs and derived both identities using its own formulation for squarefree n. Its independent program checked 100,742 cases in the first family and 28,496 in the second through 300,000. The review reports a limited search for earlier statements.",
+    "theorem": "Runs220.rough and Runs220.boundary",
+    "lean": "4.35.0",
+    "references": [
+      ["Montgomery and Vaughan · On the distribution of reduced residues", "https://annals.math.princeton.edu/1986/123-2/p04"],
+      ["Formal Conjectures · Definitions for problem 220", "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/220.lean"],
+      ["OEIS A322144 · Sum of squared gaps", "https://oeis.org/A322144"],
+      ["OEIS A322165 · Ratio records", "https://oeis.org/A322165"],
+      ["David Balsa · Computations reviewed by EPAD", "https://erdosproblemaday.com/submission/bhidf1"],
+      ["Holt and Rudd · On Polignac’s Conjecture", "https://arxiv.org/abs/1402.1970"],
+      ["Holt · Combinatorics of the gaps between primes", "https://arxiv.org/abs/1510.00743"]
+    ],
+    "journal": "The sum of squared gaps between reduced residues has an exact product formula in two squarefree families. A factorial term accounts for the second family."
+  },
+  {
     "problem": 241,
     "category": "Additive combinatorics",
     "published": "2026-12-28",
