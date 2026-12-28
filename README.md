@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**90 verified results across 88 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**91 verified results across 89 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -12,6 +12,7 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#13](https://www.erdosproblems.com/13) | [Counting sets in the upper half by their size](https://iameztoy.github.io/erdos-notebook/13.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/fb1owm) |
 | [#144](https://www.erdosproblems.com/144) | [Choosing which divisors come in close pairs](https://iameztoy.github.io/erdos-notebook/144.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/9uokp7) |
 | [#55](https://www.erdosproblems.com/55) | [How many numbers must appear by each cutoff?](https://iameztoy.github.io/erdos-notebook/55.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/d5kheg) |
 | [#707](https://www.erdosproblems.com/707) | [Four residues that cannot occur together](https://iameztoy.github.io/erdos-notebook/707.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/r4lnh3) |

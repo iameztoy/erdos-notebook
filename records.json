@@ -1,5 +1,31 @@
 [
   {
+    "problem": 13,
+    "category": "Number theory",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/fb1owm",
+    "title": "Counting sets in the upper half by their size",
+    "summary": "When the largest element increases by a multiple of three, a binomial formula gives the new count from the old counts. It works under both rules for repeated summands.",
+    "statement": "A set is admissible if none of its members divides the sum of two strictly larger members. Either allow the two summands to coincide or require them to be distinct. Fix j in {0, 1, 2} and write M = 3k + j. Let Fₖ(d) count admissible sets of integers in (M/2, M] with maximum M and size k + 1 − d. For nonnegative integers d and s with k ≥ 6d + 6, the count Fₖ₊ₛ(d) is the sum of binomial(s, i) times Fₖ(d − i) over i from 0 to d. The case d = 1 applies for k ≥ 12.",
+    "formula": "Fₖ₊ₛ(1) = Fₖ(1) + s Fₖ(0)",
+    "math": "<msub><mi>F</mi><mrow><mi>k</mi><mo>+</mo><mi>s</mi></mrow></msub><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><msub><mi>F</mi><mi>k</mi></msub><mo>(</mo><mn>1</mn><mo>)</mo><mo>+</mo><mi>s</mi><msub><mi>F</mi><mi>k</mi></msub><mo>(</mo><mn>0</mn><mo>)</mo>",
+    "reading": "For instance, take k = 12 and j = 0. To count the sets of size 13 with maximum 39, add the counts of sets of sizes 12 and 13 with maximum 36. Each count uses the upper half of its own interval and the same rule for summands.",
+    "method": "One step raises the maximum by three. At a positive offset d the new count is the sum of the old counts at offsets d and d − 1. Iterating this addition gives the coefficients of Pascal’s triangle.",
+    "scope": "Bedert answered the original question. Bitmatico studied the upper-half bounds and equality cases for two summands. Pablo Poletti proved related bounds and an exact counting formula for three or more summands with repetition. The formula here covers two summands under either convention.",
+    "later": "The threshold k ≥ 6d + 6 suffices. EPAD observed that the rule also worked below it in some small cases. Those tests do not determine the smallest possible threshold.",
+    "verification": "EPAD rebuilt the Lean proof and checked both conventions using its own definitions. Two altered statements failed. Its counter agreed with direct enumeration on 660 small cases. Including the lower endpoint M/2 can break the rule.",
+    "theorem": "Upper13.transfer",
+    "lean": "4.35.0",
+    "references": [
+      ["Bedert · The original divisibility problem", "https://arxiv.org/abs/2301.07065"],
+      ["Pablo Poletti · Enumeration for three or more summands, Theorem 1", "https://zenodo.org/records/24943248"],
+      ["Pablo Poletti · Bounds and extremal configurations", "https://zenodo.org/records/24760882"],
+      ["Bitmatico · Two-summand bounds in the upper half", "https://zenodo.org/records/25714835"],
+      ["Bitmatico · EPAD review of the bounds and finite counts", "https://erdosproblemaday.com/submission/4fd3sy"]
+    ],
+    "journal": "The counting formula covers both ways to choose two summands. Poletti’s earlier enumeration treats three or more summands with repetition."
+  },
+  {
     "problem": 144,
     "category": "Number theory",
     "published": "2026-12-28",

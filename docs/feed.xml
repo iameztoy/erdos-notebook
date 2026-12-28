@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#13 · Counting sets in the upper half by their size</title><id>https://iameztoy.github.io/erdos-notebook/13.html</id><link href="https://iameztoy.github.io/erdos-notebook/13.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The counting formula covers both ways to choose two summands. Poletti’s earlier enumeration treats three or more summands with repetition.</summary>
+  </entry>
+  <entry>
     <title>#144 · Choosing which divisors come in close pairs</title><id>https://iameztoy.github.io/erdos-notebook/144.html</id><link href="https://iameztoy.github.io/erdos-notebook/144.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>In a family built by adjoining two primes, a single divisor determines exactly where close pairs occur and how many there are.</summary>
   </entry>
