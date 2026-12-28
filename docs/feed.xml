@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#88 · Forcing a set of vertices to span exactly five edges</title><id>https://iameztoy.github.io/erdos-notebook/88.html</id><link href="https://iameztoy.github.io/erdos-notebook/88.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The upper bound for avoiding exactly five induced edges matches ToskElCalcetin’s examples for every integer q ≥ 3.</summary>
+  </entry>
+  <entry>
     <title>#13 · Counting sets in the upper half by their size</title><id>https://iameztoy.github.io/erdos-notebook/13.html</id><link href="https://iameztoy.github.io/erdos-notebook/13.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>The counting formula covers both ways to choose two summands. Poletti’s earlier enumeration treats three or more summands with repetition.</summary>
   </entry>
