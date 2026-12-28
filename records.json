@@ -1,5 +1,31 @@
 [
   {
+    "problem": 94,
+    "category": "Discrete geometry",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/6ftxsh",
+    "title": "When repeated chord lengths reach the energy bound",
+    "summary": "For points on a circle that do not form a regular polygon, two tests tell us exactly when the bound is sharp. They count the rotations between points and check for opposite pairs.",
+    "statement": "Let A consist of n ≥ 3 points on the unit circle, written as complex numbers. Assume that yz/x lies outside A for some x, y, z in A. This excludes precisely the regular n-gons. For each positive chord length u, let f(u) count the unordered pairs at that distance. The energy E is the sum of f(u)² over all such lengths. Equality in the bound below holds exactly when A contains no pair of opposite points and the ratios y/x take exactly n + 1 distinct values as x and y range over A, including x = y.",
+    "formula": "2E ≤ n(n − 1)²",
+    "math": "<mn>2</mn><mi>E</mi><mo>≤</mo><mi>n</mi><msup><mrow><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup>",
+    "reading": "Remove one corner of a regular pentagon. The four remaining points give three sides and three diagonals, so E = 3² + 3² = 18. Both sides of the bound equal 36. No two points are opposite, and all five rotations of the pentagon occur among the ratios.",
+    "method": "Each ratio y/x describes a rotation taking x to y. For a chord shorter than a diameter, choose the shorter rotation angle and count the starting points that land back in A when rotated counterclockwise by that angle. A half-turn counts each diameter twice, so opposite pairs need separate treatment.",
+    "scope": "Lefmann and Thiele established the cubic order of growth. The question of maximizing energy for points in convex position goes further. This result concerns points on one circle. Yi Yu showed that among n points on a circle, exactly the regular n-gons maximize E. His estimate on page 4 gives the bound above directly when only the identity rotation preserves A. Applying his divisibility argument also gives the bound when A has other rotational symmetries.",
+    "later": "EPAD’s reviewer gave a separate geometric description of equality. The number n must be even, and the configurations are exactly the regular (n + 1)-gons with one vertex removed, up to rotation. This observation is EPAD’s and lies outside the submitted Lean theorem.",
+    "verification": "EPAD rebuilt the Lean proof of the bound and both directions of the equality test. It checked the count using two-element sets and rejected two altered statements. Its separate enumeration found 252 equality cases among 268,434,990 nonregular subsets of roots of unity containing 1, for orders through 28.",
+    "theorem": "Chord94.energyGap",
+    "lean": "4.35.0",
+    "references": [
+      ["Yi Yu · The circular comparison, page 4 of the 3 December 2026 preprint", "https://zenodo.org/records/24767540"],
+      ["Yi Yu · Large regular polygons with additional points", "https://zenodo.org/records/24739673"],
+      ["Yi Yu · Regular subsets of proportion greater than two fifths", "https://zenodo.org/records/24767485"],
+      ["Formal Conjectures · The cubic bound and the regular-polygon question", "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/94.lean"],
+      ["OEIS A387858 · Energy of the regular polygon", "https://oeis.org/A387858"]
+    ],
+    "journal": "The Lean proof gives an equality test for the circle bound. The note credits Yi Yu’s rotation argument and identifies the geometric description added by EPAD."
+  },
+  {
     "problem": 88,
     "category": "Graph theory",
     "published": "2026-12-28",

@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#94 · When repeated chord lengths reach the energy bound</title><id>https://iameztoy.github.io/erdos-notebook/94.html</id><link href="https://iameztoy.github.io/erdos-notebook/94.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>The Lean proof gives an equality test for the circle bound. The note credits Yi Yu’s rotation argument and identifies the geometric description added by EPAD.</summary>
+  </entry>
+  <entry>
     <title>#88 · Forcing a set of vertices to span exactly five edges</title><id>https://iameztoy.github.io/erdos-notebook/88.html</id><link href="https://iameztoy.github.io/erdos-notebook/88.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>The upper bound for avoiding exactly five induced edges matches ToskElCalcetin’s examples for every integer q ≥ 3.</summary>
   </entry>
