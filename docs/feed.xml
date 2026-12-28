@@ -4,6 +4,10 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#123 · Many ways to make a sum with one exponent capped</title><id>https://iameztoy.github.io/erdos-notebook/123.html</id><link href="https://iameztoy.github.io/erdos-notebook/123.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>Assuming d-completeness, the third exponent can stay bounded while the number of primitive representations grows at least as fast as any prescribed power of the target.</summary>
+  </entry>
+  <entry>
     <title>#21 · Why one extra set is impossible</title><id>https://iameztoy.github.io/erdos-notebook/21.html</id><link href="https://iameztoy.github.io/erdos-notebook/21.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>In Barát’s variant, a family exceeding the known lower bound by a positive amount must exceed it by at least r/k rounded up.</summary>
   </entry>

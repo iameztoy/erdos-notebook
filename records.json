@@ -1,5 +1,31 @@
 [
   {
+    "problem": 123,
+    "category": "Number theory",
+    "published": "2026-12-28",
+    "review": "https://erdosproblemaday.com/submission/lu1ngs",
+    "title": "Many ways to make a sum with one exponent capped",
+    "summary": "Under a known existence assumption, large integers have many representations even when the third exponent stays bounded and every summand must be large.",
+    "statement": "Fix pairwise coprime integers a, b, c greater than 1. Use terms x = aⁱ bʲ cᵏ with nonnegative integer exponents. A set is primitive if none of its members divides another. Assume every sufficiently large integer is the sum of such a set. For each integer h ≥ 0 there are positive integers K and N such that, for every n ≥ N, at least nʰ distinct primitive sets have sum n. Every term in each of these sets satisfies",
+    "formula": "k ≤ K and x^(h+1) ≥ n^h",
+    "math": "<mi>k</mi><mo>≤</mo><mi>K</mi><mo>,</mo><msup><mi>x</mi><mrow><mi>h</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>≥</mo><msup><mi>n</mi><mi>h</mi></msup>",
+    "reading": "Take h = 1. Every sufficiently large n can be written in at least n different ways. Each term is at least the square root of n. Changing the order of the terms gives the same set.",
+    "method": "The third factor can only be one of 1, c, c², …, cᴷ. Larger sums can use higher powers of a and b. The same list of third factors works for every n above the threshold. Both the list and the threshold may depend on the bases and on h.",
+    "scope": "The original existence question was settled by others. The Lean proof here assumes that property, called d-completeness. Hou, Shakov and Kudeba studied sums in short intervals. The additional restriction here is the fixed cap on the third exponent, together with the lower bounds on the number of sets and the size of every term.",
+    "later": "EPAD separately checked the starting assumption for the bases 2, 3 and 5. The general statement above remains conditional.",
+    "verification": "EPAD rebuilt the Lean project and checked the statement against its own definitions in a fresh kernel. For the bases 2, 3 and 5 with h = 1 and K = 3, its direct count found at least n sets for each n from 337 through 600. This finite check does not determine the threshold N.",
+    "theorem": "Bands123.boundedMultiplicity",
+    "lean": "4.35.0",
+    "references": [
+      ["Erdős and Lewin · d-complete sequences of integers", "https://brand.site.co.il/riddles/201507a_files/2153618.pdf"],
+      ["Chen and Yu · On d-complete sequences of integers, II", "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/207/2/115065/on-d-complete-sequences-of-integers-ii"],
+      ["Star Fleet Math, Claude Fable 5, Colin Snyder and the Formal Conjectures authors · Earlier Lean proof of existence", "https://github.com/plby/lean-proofs/blob/a28a04b6b8ce43d5260a7466677c1f23833bfc38/src/latest/ErdosProblems/Erdos123.lean"],
+      ["David Balsa · Six finite thresholds and EPAD’s corrected argument", "https://erdosproblemaday.com/submission/3u1hwx"],
+      ["Hou, Shakov and Kudeba · Antichain subset sums in rank-three multiplicative semigroups", "https://github.com/antoshashakov/Principia-Math-Solutions/tree/main/erdos123"]
+    ],
+    "journal": "Assuming d-completeness, the third exponent can stay bounded while the number of primitive representations grows at least as fast as any prescribed power of the target."
+  },
+  {
     "problem": 21,
     "category": "Hypergraphs",
     "published": "2026-12-28",

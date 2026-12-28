@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erdős #123 · Many ways to make a sum with one exponent capped</title>
+  <meta name="description" content="Under a known existence assumption, large integers have many representations even when the third exponent stays bounded and every summand must be large.">
+  <meta name="theme-color" content="#faf9f3">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://iameztoy.github.io/erdos-notebook/123.html">
+  <meta property="og:title" content="Erdős #123 · Many ways to make a sum with one exponent capped">
+  <meta property="og:description" content="Under a known existence assumption, large integers have many representations even when the third exponent stays bounded and every summand must be large.">
+  <meta property="og:url" content="https://iameztoy.github.io/erdos-notebook/123.html">
+  <meta property="og:type" content="website">
+  <link rel="alternate" type="application/atom+xml" title="Erdős Notebook" href="feed.xml">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/notebook.css">
+  <script defer src="assets/notebook.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html" aria-label="Iban Ameztoy, notebook home"><img width="40" height="40" src="assets/mark.svg" alt=""> Iban Ameztoy</a>
+  <nav aria-label="Main"><a href="index.html#results">Results</a><a href="submissions.html">Pending</a><a href="index.html#lab">Playground</a><a href="index.html#journal">Journal</a><a href="index.html#about">About</a></nav>
+  <a class="gh" href="https://github.com/iameztoy/erdos-notebook"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.59.1.8-.25.8-.56v-2.16c-3.26.7-3.95-1.39-3.95-1.39-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.79 2.74 1.27 3.41.97.1-.76.41-1.27.74-1.56-2.6-.3-5.33-1.29-5.33-5.76 0-1.27.45-2.31 1.2-3.13-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.2 1.2a11.5 11.5 0 0 1 5.84 0c2.23-1.51 3.21-1.2 3.21-1.2.64 1.61.24 2.8.12 3.1.75.82 1.2 1.86 1.2 3.13 0 4.48-2.74 5.46-5.35 5.75.42.37.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="main" class="wrap">
+<article class="note">
+  <a href="index.html#results" class="back">← All results</a>
+  <div class="meta"><span class="eyebrow">Erdős #123</span><time datetime="2026-12-28">28 Dec 2026</time></div>
+  <h1>Many ways to make a sum with one exponent capped</h1>
+  <p class="deck">Under a known existence assumption, large integers have many representations even when the third exponent stays bounded and every summand must be large.</p>
+  <div class="notelinks"><a class="action" href="https://erdosproblemaday.com/submission/lu1ngs">Read EPAD review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+    <a class="textlink" href="https://www.erdosproblems.com/123">Original problem <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+  <div class="prose">
+    <div class="statement">
+      <span class="badge"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6.8"/><path d="m4.5 8 2.4 2.5 4.7-5"/></svg> Verified partial</span>
+      <h2>The result</h2>
+      <p>Fix pairwise coprime integers a, b, c greater than 1. Use terms x = aⁱ bʲ cᵏ with nonnegative integer exponents. A set is primitive if none of its members divides another. Assume every sufficiently large integer is the sum of such a set. For each integer h ≥ 0 there are positive integers K and N such that, for every n ≥ N, at least nʰ distinct primitive sets have sum n. Every term in each of these sets satisfies</p>
+      <div class="equation"><math display="block" aria-label="k ≤ K and x^(h+1) ≥ n^h"><mi>k</mi><mo>≤</mo><mi>K</mi><mo>,</mo><msup><mi>x</mi><mrow><mi>h</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>≥</mo><msup><mi>n</mi><mi>h</mi></msup></math></div>
+    </div>
+    <p>Take h = 1. Every sufficiently large n can be written in at least n different ways. Each term is at least the square root of n. Changing the order of the terms gives the same set.</p>
+    <h2>The idea</h2><p>The third factor can only be one of 1, c, c², …, cᴷ. Larger sums can use higher powers of a and b. The same list of third factors works for every n above the threshold. Both the list and the threshold may depend on the bases and on h.</p>
+    <h2>What this answers</h2><p>The original existence question was settled by others. The Lean proof here assumes that property, called d-completeness. Hou, Shakov and Kudeba studied sums in short intervals. The additional restriction here is the fixed cap on the third exponent, together with the lower bounds on the number of sets and the size of every term.</p><p>EPAD separately checked the starting assumption for the bases 2, 3 and 5. The general statement above remains conditional.</p>
+    <h2>Verification</h2><p>EPAD rebuilt the Lean project and checked the statement against its own definitions in a fresh kernel. For the bases 2, 3 and 5 with h = 1 and K = 3, its direct count found at least n sets for each n from 337 through 600. This finite check does not determine the threshold N.</p>
+    <p>Local verification used Lean 4.35.0 with <code>Bands123.boundedMultiplicity</code>. EPAD’s VERIFIED verdict applies to the partial result above. Its review was conducted by AI.</p>
+
+    <h2>Sources and further reading</h2>
+    <ul class="sources"><li><a href="https://www.erdosproblems.com/123">Erdős Problems · Original question <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/problem/123">EPAD · Problem and community contributions <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/lu1ngs">EPAD · Individual review <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://brand.site.co.il/riddles/201507a_files/2153618.pdf">Erdős and Lewin · d-complete sequences of integers <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/207/2/115065/on-d-complete-sequences-of-integers-ii">Chen and Yu · On d-complete sequences of integers, II <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/plby/lean-proofs/blob/a28a04b6b8ce43d5260a7466677c1f23833bfc38/src/latest/ErdosProblems/Erdos123.lean">Star Fleet Math, Claude Fable 5, Colin Snyder and the Formal Conjectures authors · Earlier Lean proof of existence <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://erdosproblemaday.com/submission/3u1hwx">David Balsa · Six finite thresholds and EPAD’s corrected argument <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li><li><a href="https://github.com/antoshashakov/Principia-Math-Solutions/tree/main/erdos123">Hou, Shakov and Kudeba · Antichain subset sums in rank-three multiplicative semigroups <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a></li></ul>
+    <aside>Iban Ameztoy directed the investigation. OpenAI Codex (GPT-6) wrote the mathematics, formalization, programs and text. No claim of independent human review or priority.</aside>
+  </div>
+  <div class="bottom"><a class="textlink" href="index.html#lab">Try the playground →</a><a class="textlink" href="index.html#journal">View journal →</a></div>
+</article>
+
+</main>
+<footer><div class="wrap"><span>Iban Ameztoy &nbsp; / &nbsp; Erdős Notebook</span>
+<a href="feed.xml">Atom feed</a><a href="https://github.com/iameztoy/erdos-notebook">Source <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
