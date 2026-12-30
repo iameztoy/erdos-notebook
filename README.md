@@ -2,7 +2,7 @@
 
 **[Open the notebook ↗](https://iameztoy.github.io/erdos-notebook/)** · [Play with consecutive sums](https://iameztoy.github.io/erdos-notebook/#lab) · [Publication journal](https://iameztoy.github.io/erdos-notebook/#journal) · [MathMining profile](https://mathmining.xyz/m/iban-ameztoy/)
 
-**93 verified results across 91 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
+**97 verified results across 95 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
 **[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
@@ -12,6 +12,10 @@ Explore arithmetic progressions, prime coverings, graph colourings, additive bas
 
 | Problem | Contribution | Scope | Published | EPAD review |
 | --- | --- | --- | --- | --- |
+| [#83](https://www.erdosproblems.com/83) | [Three places to look for the largest family](https://iameztoy.github.io/erdos-notebook/83.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/3njhpq) |
+| [#95](https://www.erdosproblems.com/95) | [The second gap in distance energy](https://iameztoy.github.io/erdos-notebook/95.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/omsb6k) |
+| [#143](https://www.erdosproblems.com/143) | [A jump at five halves](https://iameztoy.github.io/erdos-notebook/143.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/r4xwgc) |
+| [#1071](https://www.erdosproblems.com/1071) | [Which disks can unit chords block?](https://iameztoy.github.io/erdos-notebook/1071.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/i2g5lt) |
 | [#94](https://www.erdosproblems.com/94) | [When repeated chord lengths reach the energy bound](https://iameztoy.github.io/erdos-notebook/94.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/6ftxsh) |
 | [#88](https://www.erdosproblems.com/88) | [Forcing a set of vertices to span exactly five edges](https://iameztoy.github.io/erdos-notebook/88.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/oe225n) |
 | [#13](https://www.erdosproblems.com/13) | [Counting sets in the upper half by their size](https://iameztoy.github.io/erdos-notebook/13.html) | Partial result | 28 Dec 2026 | [VERIFIED](https://erdosproblemaday.com/submission/fb1owm) |

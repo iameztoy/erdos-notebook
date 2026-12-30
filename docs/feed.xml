@@ -4,6 +4,22 @@
   <link rel="self" href="https://iameztoy.github.io/erdos-notebook/feed.xml"/><author><name>Iban Ameztoy</name></author>
   <updated>2026-12-28T00:00:00Z</updated>
   <entry>
+    <title>#83 · Three places to look for the largest family</title><id>https://iameztoy.github.io/erdos-notebook/83.html</id><link href="https://iameztoy.github.io/erdos-notebook/83.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For 2k ≥ n + t, the largest truncated standard family occurs at one of at most three candidate indices.</summary>
+  </entry>
+  <entry>
+    <title>#95 · The second gap in distance energy</title><id>https://iameztoy.github.io/erdos-notebook/95.html</id><link href="https://iameztoy.github.io/erdos-notebook/95.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For n ≥ 5 points on a line, the next deficit after 2(n − 2) is exactly 4(n − 3).</summary>
+  </entry>
+  <entry>
+    <title>#143 · A jump at five halves</title><id>https://iameztoy.github.io/erdos-notebook/143.html</id><link href="https://iameztoy.github.io/erdos-notebook/143.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For target sizes from 229n + 2 to 243n + 1, a finite separated set under the stated size constraints exists exactly when its prescribed minimum reaches 5/2 or more.</summary>
+  </entry>
+  <entry>
+    <title>#1071 · Which disks can unit chords block?</title><id>https://iameztoy.github.io/erdos-notebook/1071.html</id><link href="https://iameztoy.github.io/erdos-notebook/1071.html"/>
+    <updated>2026-12-28T00:00:00Z</updated><summary>For squared radius s &gt; 1/4, a finite family of disjoint open unit chords blocking all open unit segments exists exactly at s = 1/3.</summary>
+  </entry>
+  <entry>
     <title>#94 · When repeated chord lengths reach the energy bound</title><id>https://iameztoy.github.io/erdos-notebook/94.html</id><link href="https://iameztoy.github.io/erdos-notebook/94.html"/>
     <updated>2026-12-28T00:00:00Z</updated><summary>The Lean proof gives an equality test for the circle bound. The note credits Yi Yu’s rotation argument and identifies the geometric description added by EPAD.</summary>
   </entry>
