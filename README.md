@@ -4,7 +4,7 @@
 
 **97 verified results across 95 Erdős problems** · [Latest review · 28 Dec 2026](https://iameztoy.github.io/erdos-notebook/#journal)
 
-**[4 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
+**[3 submissions pending verification](https://iameztoy.github.io/erdos-notebook/submissions.html)** · [View the full list](#pending-submissions)
 
 Explore arithmetic progressions, prime coverings, graph colourings, additive bases and geometry. The [online index](https://iameztoy.github.io/erdos-notebook/#results) offers illustrated cards and a compact list. Each entry links to the original question, the research note and the individual review.
 
@@ -116,18 +116,17 @@ VERIFIED is the AI review verdict of [Erdős Problem a Day](https://erdosproblem
 
 ## Pending submissions
 
-These 4 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. This list reflects the public submission index on 27 December 2026.
+These 3 submissions by Iban Ameztoy await final verification by [Erdős Problem a Day](https://erdosproblemaday.com/). They are excluded from the verified total and publication feed. Each row links to the public question and gives the original submission date. Last checked on 30 December 2026.
 
 [Search by number or topic](https://iameztoy.github.io/erdos-notebook/submissions.html)
 
 <details>
-<summary>View all 4 submissions by problem number</summary>
+<summary>View all 3 submissions by problem number</summary>
 
 | Problem | Topic | Sent (CET) |
 | --- | --- | --- |
 | [#385](https://erdosproblemaday.com/problem/385) | Adding the least prime factor to a composite number | 27 Dec 2026 |
 | [#463](https://erdosproblemaday.com/problem/463) | Composite numbers with a least prime factor larger than their distance from n | 27 Dec 2026 |
-| [#669](https://erdosproblemaday.com/problem/669) | Counting lines through several points in the plane | 20 Dec 2026 |
 | [#901](https://erdosproblemaday.com/problem/901) | Edge counts in uniform hypergraphs requiring three colours | 26 Dec 2026 |
 
 </details>

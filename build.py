@@ -110,7 +110,7 @@ def submission_index():
         total = sum(p["submitted"] == day for p in pending)
         filters.append(f'<button type="button" data-date="{day}" aria-pressed="false">'
                        f'{display_date(day)[:-5]} <span>{total}</span></button>')
-    note = "This list reflects the public submission index on 27 December 2026."
+    note = "Last checked on 30 December 2026."
     body = template("submissions.html", total=len(pending), period=period, items="\n".join(links),
                     dates="\n".join(filters), followup=note)
     return page("submissions.html", "Pending submissions · The Erdős Notebook",
